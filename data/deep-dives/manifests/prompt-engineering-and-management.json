@@ -1,0 +1,95 @@
+{
+ "theme": "Prompt Engineering and Management",
+ "eligible_for_agreement": false,
+ "n_works": 19,
+ "oa_pool": 7,
+ "works": [
+  {
+   "id": "W4399912456",
+   "title": "APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts",
+   "date": "2024-06-19",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4399912456.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4399912456/W4399912456.p01.L0001-0439.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399912456/W4399912456.p02.L0440-1010.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399912456/W4399912456.p03.L1011-1592.txt"
+   ]
+  },
+  {
+   "id": "W4416872478",
+   "title": "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning",
+   "date": "2025-04-24",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416872478.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p01.L0001-0435.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p02.L0436-0884.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p03.L0885-1419.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p04.L1420-2100.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p05.L2101-2869.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p06.L2870-3657.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p07.L3658-4384.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416872478/W4416872478.p08.L4385-4918.txt"
+   ]
+  },
+  {
+   "id": "W7134893399",
+   "title": "Prompt Volatility: An Empirical Study of Identity Drift in Large Language Model Agents",
+   "date": "2026-03-11",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7134893399.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7134893399/W7134893399.p01.L0001-0400.txt"
+   ]
+  },
+  {
+   "id": "W7127070812",
+   "title": "Socially Grounded Exemplars Improve Synthetic Conversations for Health-Related Social Needs Navigation",
+   "date": "2026-02-02",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7127070812.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7127070812/W7127070812.p01.L0001-0480.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7127070812/W7127070812.p02.L0481-0977.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7127070812/W7127070812.p03.L0978-1009.txt"
+   ]
+  },
+  {
+   "id": "W4416960184",
+   "title": "A Flexible Multi-Agent LLM-Human Framework for Fast Human Validated Tool Building",
+   "date": "2025-12-01",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416960184.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416960184/W4416960184.p01.L0001-0316.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416960184/W4416960184.p02.L0317-0482.txt"
+   ]
+  },
+  {
+   "id": "W4416968708",
+   "title": "Agentic Policy Optimization via Instruction-Policy Co-Evolution",
+   "date": "2025-12-01",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416968708.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416968708/W4416968708.p01.L0001-0323.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416968708/W4416968708.p02.L0324-0814.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416968708/W4416968708.p03.L0815-1234.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416968708/W4416968708.p04.L1235-1396.txt"
+   ]
+  }
+ ]
+}

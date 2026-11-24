@@ -1,0 +1,19 @@
+{
+ "theme": "Observability and Debugging",
+ "extractions": [
+  {
+   "id": "W4415067857",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "Design patterns for telemetry-aware IDEs using the Model Context Protocol (MCP) to connect IDEs with prompt metrics, trace logs, and versioned control, supporting local iteration, CI-based optimization, and autonomous agent adaptation.",
+   "experimental_setup": "Demonstrated through Opik, an open source MCP server for LLM telemetry. No specific benchmark, number of instances, or comparative baseline is stated in the abstract.",
+   "results": null,
+   "takeaways": "MCP can be used to enable observability-first IDEs that integrate real-time telemetry and prompt traces into the developer workflow, supporting autonomous agents that adapt behavior based on telemetry data.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

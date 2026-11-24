@@ -1,0 +1,141 @@
+\input{preamble}
+
+\title{Mapping LLM-Agent Engineering Decisions from the Literature with an Autonomous Research System}
+\author{%
+  \textbf{the authors L. M. de the authors} \And \textbf{Daniel M. Pedrozo} \AND
+  \textbf{Luana G. B. Martins} \And \textbf{Telma W. de L. Soares} \AND
+  {\normalfont Center of Excellence in Artificial Intelligence (CEIA)} \\
+  Institute of Informatics, Federal University of Goiás (UFG), Brazil \\
+  \texttt{bryanoliveira@discente.ufg.br}
+}
+
+\begin{document}
+\maketitle
+
+
+
+
+\begin{abstract}
+Building a system around a large language model means making engineering decisions --- how control flows, what memory persists, which tools the agent may call --- that current survey coverage does not organize. We present a decision-level map of how these systems are engineered: \fact{F-143} leaf engineering decisions organized into \fact{F-140} themes over a corpus of \fact{F-120} distinct works, each carrying its options, its placed works and a status from its option distribution --- \fact{F-221} dominant, \fact{F-222} contested, \fact{F-223} open and \fact{F-224} thin. The named examples include dominant interface conventions and open architecture questions, with counterexamples to both patterns. An autonomous agent ran the investigation end to end, from one OpenAlex query (\fact{F-017} records over the window; \fact{F-001} under the academic filter, all fetched) through deduplication, screening of \fact{F-125} distinct works, taxonomy induction, synthesis of all \fact{F-220} decision nodes and \fact{F-280} full-text readings, to a manuscript draft. An audit of the abstract-level extractions, frozen before any full text was read, against the full texts finds pooled agreement of \fact{F-289} (\fact{F-309} of \fact{F-310} eligible readings), a finding about how papers in this corpus frame their contributions. For builders, the map names the conventions to inspect and the works behind them; for researchers, it names the comparisons that would settle what the corpus leaves open. %
+\end{abstract}
+
+
+
+
+
+
+
+
+
+
+
+
+\input{sections/part1_result}
+
+
+
+
+
+
+\input{sections/part2_system}
+
+
+
+
+\section{Broader Impact}\label{sec:part3}
+\input{sections/part3_impact}
+
+\begin{ack}
+This work has been funded by P\&D CEMIG/ANEEL PD-04950-D0677/2023 supported by the Center of Excellence in
+Artificial Intelligence (CEIA), with financial resources from the MCTI grant number 057/2023, signed with EMBRAPII.
+\end{ack}
+
+
+\bibliography{references,foundations}
+
+\clearpage
+\appendix
+
+\section{Reproducibility Statement}\label{sec:app_repro}
+\input{sections/appA_reproducibility}
+
+\section{Disclosure Statement}\label{sec:app_disclosure}
+\input{sections/appB_disclosure}
+
+\clearpage
+
+\section{Status, Theme Sizes and Reading Agreement}\label{sec:app_figs}
+
+\begin{figure}[h]
+\centering
+\begin{minipage}{0.62\linewidth}\centering\input{figs/status}\end{minipage}
+\caption{Status across all \fact{F-220} decision nodes in the synthesized taxonomy. The colors identify the status: dominant (green), contested (orange), open (blue) and thin (gray).}\label{fig:status}
+\end{figure}
+
+\paragraph{Status thresholds.} The status rule has declared thresholds: a decision is \thin below a 3-work floor, \settled when its leading option reaches a 0.5-share, and \contested when its top two options each reach a 0.25-share. \Cref{tab:sensitivity} moves one threshold at a time. The \settled class is the sensitive one: it shrinks from \fact{F-221} to \fact{F-3608} decisions as its threshold rises to a 0.8-share, and \fact{F-3628} of the \fact{F-221} \settled decisions draw fewer works than a 5-work floor would require. The \openstatus class barely moves with the \settled threshold (from \fact{F-223} to \fact{F-3610}), because decisions that lose the \settled label move mostly to \contested. The split between \contested and \openstatus depends on the contested threshold, but their sum does not.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Status counts over all \fact{F-220} decisions when one threshold of the status rule moves and the others keep their declared values (first row).}\label{tab:sensitivity}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Variant & dominant & contested & open & thin \\
+\midrule
+declared rule & \fact{F-221} & \fact{F-222} & \fact{F-223} & \fact{F-224} \\
+dominant at a 0.6-share & \fact{F-3600} & \fact{F-3601} & \fact{F-3602} & \fact{F-3603} \\
+dominant at a 0.7-share & \fact{F-3604} & \fact{F-3605} & \fact{F-3606} & \fact{F-3607} \\
+dominant at a 0.8-share & \fact{F-3608} & \fact{F-3609} & \fact{F-3610} & \fact{F-3611} \\
+contested at a 0.2-share & \fact{F-3612} & \fact{F-3613} & \fact{F-3614} & \fact{F-3615} \\
+contested at a 0.3-share & \fact{F-3616} & \fact{F-3617} & \fact{F-3618} & \fact{F-3619} \\
+thin below a 5-work floor & \fact{F-3620} & \fact{F-3621} & \fact{F-3622} & \fact{F-3623} \\
+thin below a 10-work floor & \fact{F-3624} & \fact{F-3625} & \fact{F-3626} & \fact{F-3627} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\resizebox{\linewidth}{!}{\input{figs/themes}}
+\caption{Distribution of works placed under each of the \fact{F-140} taxonomy themes (a work may sit under multiple themes).}\label{fig:themes}
+\end{figure}
+
+\clearpage
+
+The full-text readings report measured comparisons where a theme supplies a curated environment, a trained policy or a harness, and each result carries the setup it was measured under. MetaGPT encodes procedures into role-specialized agents. Its evaluation covers \fact{F-611}; on those benchmarks it reaches \fact{F-500} \citeread{W4385963839}. ExpeL gathers trial trajectories into an experience pool and acts through gpt-3.5-turbo-0613 in every arm, baselines included. Its evaluation covers \fact{F-608}; on HotpotQA the scores are \fact{F-530} \citeread{W4393160747}. Biomni mines a biomedical tool environment and runs on \fact{F-612}. Its evaluation covers \fact{F-605}; on those it reaches \fact{F-571} \citeread{W4411005431}. LATS adds explicit tree search with GPT-3.5 agents and GPT-4. Its evaluation covers \fact{F-606}; on those it reaches \fact{F-580} \citeread{W4389422760}. Every one of these results except Biomni's was measured on the GPT-3.5 and GPT-4 generation, and Biomni's on a later Claude generation, so newer base models may supersede them.
+
+\begin{figure}[h]
+\centering
+\resizebox{\linewidth}{!}{\begin{minipage}{470pt}%
+\pgfplotsset{every axis post/.append style={width=\dimexpr\linewidth-95pt\relax}}%
+\input{figs/agreement}\end{minipage}}
+\caption{Agreement between full-text close readings and abstract-level extractions across taxonomy themes, showing percentages for the \fact{F-290} themes above the open-access reporting floor and counts for the \fact{F-291} themes below. The bar shade repeats the plotted rate: the darker the bar, the higher the agreement.}\label{fig:agreement}
+\end{figure}
+
+\paragraph{Field-wise agreement.} The agreement audit in \cref{fig:agreement} compares only an extraction's claim fields, its takeaways and results, with the full text. The fields that build the map are different: the decision a work is placed at and the option it is filed under. A model judge, claude-opus-5.5, re-read each of the \fact{F-3631} audited papers against every place the map files it, \fact{F-3630} placements in total. For each placement it asked two questions. Does the paper address the decision? Does the option label describe the paper's own approach? Before any \emph{partly} or \emph{no} verdict it checked the full text. \Cref{tab:fieldwise} gives the counts. Wrong decisions are rare. Option labels are the weaker field: \fact{F-3636} hold only in part, most often because a label generalizes beyond what the paper does or answers a neighboring question. The same judge coded the source of each of the \fact{F-3647} claim-field disagreements by comparing the sealed extraction with the abstract before the body. \fact{F-3648} trace to the abstract's framing alone, \fact{F-3649} to an extraction error, \fact{F-3650} to both and \fact{F-3651} to neither clearly. The judge saw the audit's own disagreement notes, so this coding is not independent of the audit. The judge is also a model and a successor of one of the \fact{F-460} reader models, so this is a model validation. It covers only papers that were sampled for full-text reading and are open access.
+
+\begin{table}[h]
+\centering\footnotesize
+\caption{Field-wise verdicts over the \fact{F-3630} placements of the \fact{F-3631} audited papers.}\label{tab:fieldwise}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Field & yes & partly & no & cannot tell \\
+\midrule
+decision addressed & \fact{F-3632} & \fact{F-3633} & \fact{F-3634} & --- \\
+option held & \fact{F-3635} & \fact{F-3636} & \fact{F-3637} & \fact{F-3638} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+
+\section{Decision Map}\label{sec:app_map}
+\input{decision-map}
+
+\clearpage
+
+\section{Search Query and Recall}\label{sec:app_queries}
+\input{facets}
+
+\paragraph{Query recall.} To estimate the recall of this query we built an anchor set of known LLM-agent papers from existing surveys. We took the reference lists of existing LLM-agent surveys, most of them cited in \cref{sec:p1-hypothesis}: \fact{F-3676} distinct works, \fact{F-3677} of them inside the publication window. A model judge, claude-opus-5.5, then read each title and abstract and kept the LLM-agent papers: an LLM acting as an agent that plans, uses tools, keeps memory, coordinates with other agents or acts in an environment. This gives \fact{F-3660} anchor papers. The judgment ignored whether a paper uses the query's own phrases, so the test is not circular. \fact{F-3661} of the \fact{F-3660} match the query (\fact{F-3664}), \fact{F-3662} are admitted (\fact{F-3665}) and \fact{F-3663} are placed at a decision (\fact{F-3666}). Surveys are never placed by design; setting aside the anchor papers judged to be surveys or position papers leaves \fact{F-3667}, of which \fact{F-3668} are placed. Almost all of the loss is at the query: \fact{F-3669} anchor papers carry none of its phrases in their title or abstract. Of those, \fact{F-3670} name an agent and a language model in other words, such as \emph{language agents} or \emph{embodied agents}, and \fact{F-3671} use no form of the word agent (MRKL and WebGPT are examples). Recall rises with recency: the query reaches \fact{F-3673} of the anchor papers published before 2024 and \fact{F-3675} of those published later. Two anchor papers, ReAct and ToolLLM, were retrieved under their own identifiers but with another work's title and abstract in the stored record. The anchor set leans toward early, highly cited work, and one model made the inclusion judgment, so these figures bound the query's vocabulary coverage rather than estimate its recall over the whole field. OpenAlex has also changed since retrieval: the same query now returns fewer records, so a paper counts as matched if it matches today or if a retrieved record matches it.
+
+\end{document}

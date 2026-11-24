@@ -1,0 +1,3 @@
+{"group": 2, "members": ["Deployment and Infrastructure", "Model Adaptation and Deployment"], "same_question": false, "canonical": "Deployment and Infrastructure", "outliers": ["Model Adaptation and Deployment"]}
+{"group": 1, "members": ["Input and Interface Design", "Input Interpretation and Intent Handling"], "same_question": false, "canonical": "Input and Interface Design", "outliers": ["Input Interpretation and Intent Handling"]}
+{"group": 0, "members": ["Agent Control Flow and Orchestration", "Agent Autonomy and Control", "Agent Capability and Specialization"], "same_question": false, "canonical": "Agent Control Flow and Orchestration", "outliers": ["Agent Autonomy and Control", "Agent Capability and Specialization"]}

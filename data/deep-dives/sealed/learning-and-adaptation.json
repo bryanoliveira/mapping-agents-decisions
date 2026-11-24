@@ -1,0 +1,142 @@
+{
+ "theme": "Learning and Adaptation",
+ "extractions": [
+  {
+   "id": "W4364384540",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "An open-source platform (OpenAGI) that uses an LLM to select and execute external models, tools, or APIs for multi-step tasks, and includes a Reinforcement Learning from Task Feedback (RLTF) mechanism to improve the LLM based on task outcomes.",
+   "experimental_setup": "The abstract mentions a dual strategy using standard benchmark tasks and open-ended tasks, but specific benchmarks, base models, number of instances, and baselines are unstated.",
+   "results": null,
+   "takeaways": "Integrating LLMs with domain-specific expert models and using task feedback for reinforcement learning offers a promising approach for building self-improving AI agents towards AGI.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4399205331",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A three-stage multi-agent framework (COLA) where LLMs are assigned distinct roles: (1) multidimensional analysis by linguistic, domain, and social media expert agents; (2) reasoning-enhanced debating where agents advocate for specific stances; and (3) a final decision-maker agent that consolidates insights.",
+   "experimental_setup": "Evaluated on multiple stance detection datasets (names unstated). Baselines unstated. Base LLMs unstated. Includes ablation studies on role design. No specific metrics or N reported in abstract.",
+   "results": "Claims state-of-the-art performance across multiple datasets. Ablation studies validate effectiveness of each role. Demonstrates explainability and versatility. No specific numerical metrics provided in abstract.",
+   "takeaways": "Assigning distinct expert roles to LLM agents in a collaborative debate framework can improve stance detection accuracy and explainability without requiring fine-tuning or additional annotated data.",
+   "has_evaluation": true,
+   "controls": [
+    "ablation"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4393160097",
+   "stratum": "seminal",
+   "context": "robotics-embodied",
+   "mechanism": "An embodied LLM agent that uses a verbalized trajectory and visual observations (landmarks extracted from instructions and checked for visibility via CLIP) as contextual prompts for incremental action selection.",
+   "experimental_setup": "Two VLN datasets (names unstated), evaluated against previous state-of-the-art. Base LLM model unstated. Uses in-context learning (2 examples) and fine-tuning on a few thousand examples.",
+   "results": "Achieves around 25% relative improvement in task completion over previous state-of-the-art on two datasets after fine-tuning.",
+   "takeaways": "Verbalizing visual observations and trajectory history as text prompts allows an LLM agent to effectively perform incremental navigation in visual environments, significantly improving task completion rates when fine-tuned.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7165673607",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A progression of LLM-agent architectures for cybersecurity: PentestGPT (externalizing security expertise into natural language guidance), Cybersecurity AI (automated expert-level performance), and Generative Cut-the-Rope (neurosymbolic architecture embedding game-theoretic reasoning into LLM agents).",
+   "experimental_setup": "Evaluation includes penetration testing tasks, international competitions (including Neurogrid CTF), and Attack & Defense scenarios. Baselines include 'baseline models' and 'non-strategic AI'. Specific N and base models are unstated.",
+   "results": "PentestGPT: 228.6% improvement over baseline models. CAI: 3,600x faster than humans, 156-fold cost reduction, #1 rankings in competitions. G-CTR: doubled success rates, 5.2x reduction in behavioral variance, 2:1 advantage over non-strategic AI.",
+   "takeaways": "Integrating neurosymbolic game-theoretic reasoning into LLM agents can significantly improve strategic performance and reduce variance in cybersecurity scenarios compared to non-strategic baselines.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7165950301",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM-agent framework based on the ReAct paradigm that integrates a two-layer Revit interface function library, dialogue history management, and structured prompt engineering to enable multi-step BIM design tasks.",
+   "experimental_setup": "A custom agent-oriented BIM benchmark covering querying, visualization, modification, and deletion tasks. Evaluated on three representative LLMs (specific models unstated). Baselines unstated. N (number of instances) unstated. Judging method unstated.",
+   "results": "High-performance models achieved up to 90% task accuracy on the proposed benchmark.",
+   "takeaways": "LLM agents can reliably serve as BIM design assistants when provided with a structured tool interface and ReAct-based reasoning, achieving high accuracy on defined BIM tasks.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7165192912",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "An agentic framework that decomposes LLM outputs into atomic scientific claims and validates them via a pipeline of literature retrieval, DOI verification, RDKit molecular validation, and consensus critique.",
+   "experimental_setup": "32-claim audit benchmark, 32-molecule RDKit validation benchmark, and a 1,017-molecule ChEMBL Free-Wilson pilot. Base model unstated. Compared against a 'plain LLM arm'. Judged by automated metrics (validity, support scores) and human-in-the-loop review.",
+   "results": "Reduced hallucinated claims from 62.5% to 0.0% and increased claim-support scores to 1.000 on the 32-claim benchmark. Increased molecular validity from 50.0% to 100.0% on the 32-molecule benchmark. Achieved MAE of 0.430 +/- 0.038 and R2 of 0.737 +/- 0.015 on the ChEMBL pilot.",
+   "takeaways": "Decomposing LLM outputs into verifiable atomic claims and applying domain-specific validators (like RDKit) can eliminate hallucinations in controlled prototype settings.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7166010731",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "Proposes an architecture for an AI-based disinformation detection tool comprising query processing modules, a database, web resource interaction, and results analytics.",
+   "experimental_setup": "null",
+   "results": "null",
+   "takeaways": "An architecture for LLM-based fact-checking can be structured around query processing, database integration, web retrieval, and analytics to improve verification efficiency.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415084824",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A framework named RetroAct that uses a two-stage joint optimization process (imitation learning and reinforcement learning) and an off-policy joint policy gradient algorithm to optimize task-planning and self-reflective evolution capabilities in language agents.",
+   "experimental_setup": "Extensive experiments across various testing environments; specific benchmarks, number of instances, base models, and baselines are unstated.",
+   "results": "Substantial improvements in task performance and decision-making processes; specific metrics and numbers are unstated.",
+   "takeaways": "Jointly optimizing planning and self-reflection via policy gradient can improve open-source agent models and reduce reliance on closed-source LLMs.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416744807",
+   "stratum": "typical",
+   "context": "education",
+   "mechanism": "A multi-agent LLM architecture where specialized agents operate in an iterative review workflow (semantic evaluation, improvement recommendations, rewriting, final decision) sharing a common context to moderate customer service responses.",
+   "experimental_setup": "Real-world data from a multilingual e-commerce platform; base models are Qwen3-32B and Qwen3-30B-A3B; specific benchmark name, number of instances, and baseline comparison details are unstated.",
+   "results": "Average gains of more than two points on an evaluation scale; correction of over 60% of initially inadequate responses.",
+   "takeaways": "A coordinated multi-agent workflow with specialized roles for evaluation and rewriting can improve the quality and reliability of LLM-generated customer service responses in a production-like e-commerce setting.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [
+    "Qwen3-32B",
+    "Qwen3-30B-A3B"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

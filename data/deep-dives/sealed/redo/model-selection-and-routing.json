@@ -1,0 +1,55 @@
+{
+ "theme": "Model Selection and Routing",
+ "extractions": [
+  {
+   "id": "W4361866080",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A prompting scheme called Recursively Criticizes and Improves (RCI) where the agent iteratively critiques and refines its own output to execute computer tasks.",
+   "experimental_setup": "MiniWoB++ benchmark, natural language reasoning tasks. Base models: InstructGPT-3+RLHF and other LLMs. Compared against supervised learning, reinforcement learning, and chain of thought prompting. N unstated.",
+   "results": "RCI with InstructGPT-3+RLHF is state-of-the-art on MiniWoB++. It outperforms CoT prompting on reasoning tasks. RCI combined with CoT performs better than either separately.",
+   "takeaways": "A simple recursive self-critique prompting scheme can enable LLMs to solve computer tasks effectively without large amounts of expert demonstrations or task-specific reward functions.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "InstructGPT-3+RLHF"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4403364962",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A unified benchmark (WorfBench) for agentic workflow generation featuring intricate graph structures, and a systemic evaluation protocol (WorfEval) that utilizes subsequence and subgraph matching algorithms to quantify generation capabilities.",
+   "experimental_setup": "Evaluations across different types of LLMs including GPT-4 and two trained open-source models. Baselines unstated. N unstated. Judged by automated subsequence and subgraph matching algorithms.",
+   "results": "GPT-4 exhibits a gap of around 15% between sequence planning and graph planning capabilities. Generated workflows enhance downstream task performance with less inference time.",
+   "takeaways": "LLM agents show distinct capability gaps between linear sequence planning and complex graph-based workflow planning, and generated workflows can improve downstream efficiency.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4416269571",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "Two test-time adaptation strategies: 1) Online Syntactic Alignment (SA) learning a lightweight adaptation vector to bias output distribution for format alignment; 2) Deployment-time Dynamics Grounding (DG) using persona-driven exploration to build an in-context world model of environment dynamics.",
+   "experimental_setup": "Evaluated on diverse agentic benchmarks including function calling and web navigation. Specific baselines and number of instances not stated. Base model not stated.",
+   "results": "On WebArena multi-site split, the Dynamics Grounding method increases success rate from 2% to 23%. Both strategies show effectiveness with minimal computational cost across all benchmarks.",
+   "takeaways": "Test-time adaptation via lightweight parameter updates (SA) and in-context world modeling (DG) can significantly improve LLM agent generalization to novel environments, with DG being particularly effective for complex, unpredictable dynamics.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

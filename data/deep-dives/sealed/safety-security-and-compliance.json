@@ -1,0 +1,141 @@
+{
+ "theme": "Safety, Security, and Compliance",
+ "extractions": [
+  {
+   "id": "W4404780931",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "An 'Agent-Constitution' framework for LLM agents comprising three safety strategies: pre-planning (injecting safety knowledge), in-planning (enhancing safety during generation), and post-planning (inspection).",
+   "experimental_setup": "Evaluation across 'multiple domains' with no specific benchmarks, base models, or baselines named in the abstract.",
+   "results": "The framework effectively enhances LLM agent safety and helpfulness; no specific numerical metrics are provided in the abstract.",
+   "takeaways": "Integrating safety constraints at pre-, in-, and post-planning stages improves the safety and helpfulness of LLM agents.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4412889952",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Proposes MEXTRA, a memory extraction attack for LLM agents, involving specific prompt design and an automated prompt generation method to extract private information from the agent's memory module under a black-box setting.",
+   "experimental_setup": "Evaluated on two representative agents. Specific agent names, base models, number of instances, and baseline comparisons are not stated in the abstract.",
+   "results": "Demonstrates the effectiveness of MEXTRA and explores key factors influencing memory leakage, but no specific quantitative metrics are provided in the abstract.",
+   "takeaways": "LLM agent memory modules are vulnerable to extraction attacks, and effective safeguards are needed in agent design and deployment.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4404783595",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-role LLM agent framework (Triad) where a single agent assumes three distinct roles (generalist, decision maker, advisor) to execute a four-phase pipeline for KBQA.",
+   "experimental_setup": "Evaluated on three benchmark datasets (LC-QuAD, YAGO-QA, and one unstated). Base LLM model unstated. Compared against state-of-the-art systems. Judged by F1 score.",
+   "results": "Outperforms state-of-the-art systems on LC-QuAD and YAGO-QA with F1 scores of 11.8% and 20.7% respectively.",
+   "takeaways": "Assigning multiple specialized roles to a single LLM agent within a structured four-phase framework can improve KBQA performance over traditional methods, though absolute F1 scores remain low.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7172005070",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "A multi-agent LLM framework comprising a Guardrail agent for safety/policy, a General-QA agent for intent interpretation, and a Recommender-Analyst agent for schema-aware API call generation to retrieve geospatial data.",
+   "experimental_setup": "Preliminary experiments under adversarial multi-turn settings; specific benchmarks, N, base models, and baselines are unstated.",
+   "results": "Prompt-level safety instructions improve robustness, but rare high-impact failures persist in API manipulation scenarios.",
+   "takeaways": "Prompt-level safety is insufficient for high-impact API manipulation failures, necessitating system-level intercept mechanisms like the Guardrail agent to balance safety, usability, and cost.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7204245324",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "A conceptual ethical and governance framework for agentic AI systems, recommending enhanced governance structures including ongoing system assessment, precise operational standards, and human monitoring.",
+   "experimental_setup": null,
+   "results": null,
+   "takeaways": "Existing regulatory frameworks are insufficient for agentic AI, and organizations must implement enhanced governance frameworks with human monitoring and operational standards to manage risks.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7172000903",
+   "stratum": "frontier",
+   "context": "finance",
+   "mechanism": "A multi-layer defense framework for LLM banking assistants comprising input governance, prompt controls, orchestration policy enforcement, tool-layer safety guards, structured output filtering, response-risk scoring, and continuous monitoring.",
+   "experimental_setup": "Evaluated against synthesized and real-world banking dialogues using 48 attack models (SMS injection, data leakage, tool misuse). Base model is an instruction-tuned, medium-scale commercial LLM (specific name unstated). Compared against a baseline state (implied by the reduction in success rates).",
+   "results": "Decreased attack success rates from 68\u201379% to 14\u201324% across three attack styles. Introduced <11.8% average response time overhead, modest token increase, and false alarm rates <7%.",
+   "takeaways": "A layered defense-in-depth architecture can significantly reduce LLM-specific security risks in banking (prompt injection, data leakage) with acceptable performance overhead.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4416341374",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "SafeAgents, a unified framework for fine-grained security assessment of multi-agent systems, and Dharma, a diagnostic measure to identify weak links in multi-agent pipelines under adversarial prompting.",
+   "experimental_setup": "Five multi-agent architectures (centralized, decentralized, hybrid) evaluated on four datasets (web tasks, tool use, code generation). Base models unstated, specific dataset names unstated, baseline comparison unstated.",
+   "results": "Findings reveal that common design patterns carry significant vulnerabilities; specifically, centralized systems delegating only atomic instructions to sub-agents obscure harmful objectives, reducing robustness.",
+   "takeaways": "Multi-agent design choices such as plan construction, context sharing, and fallback behaviors significantly affect susceptibility to adversarial prompting, necessitating security-aware design.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4414959193",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A scalable agentic training environment (MedAgentGym) with executable sandboxes, interactive feedback, and verifiable ground truth for generating training trajectories for LLM agents.",
+   "experimental_setup": "72,413 task instances across 129 categories. Benchmarks 29 LLMs. Compares Med-Copilot trained with offline/online RL against baseline performance and gpt-4o. Baseline details for the 29 LLMs unstated.",
+   "results": "Med-Copilot achieves +43.02% performance gain from offline RL and +45.28% from online RL. Reveals performance disparities between commercial and open-source LLMs. Competitive with gpt-4o.",
+   "takeaways": "MedAgentGym provides a cost-effective, privacy-preserving alternative to proprietary LLMs for biomedical coding by enabling efficient multi-threaded and multi-turn trajectory sampling for reinforcement learning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "gpt-4o"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4416549951",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-layered defense framework for RAG agents combining content filtering with embedding-based anomaly detection, hierarchical system prompt guardrails, and multi-stage response verification.",
+   "experimental_setup": "Custom benchmark of 847 adversarial test cases across five attack categories. Evaluated across seven state-of-the-art language models (names unstated). Compared against baseline task performance and unmitigated attack rates. Judging method unstated.",
+   "results": "Combined framework reduces successful attack rates from 73.2% to 8.7% while maintaining 94.3% of baseline task performance.",
+   "takeaways": "Combining content filtering, prompt guardrails, and response verification can drastically reduce prompt injection success rates in RAG agents with minimal impact on task performance.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

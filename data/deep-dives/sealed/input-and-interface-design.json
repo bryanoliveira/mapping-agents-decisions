@@ -1,0 +1,145 @@
+{
+ "theme": "Input and Interface Design",
+ "extractions": [
+  {
+   "id": "W4411005431",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "A general-purpose agentic architecture that integrates LLM reasoning with retrieval-augmented planning and code-based execution, supported by an 'action discovery agent' that mines tools, databases, and protocols from publications to create a unified agentic environment.",
+   "experimental_setup": "Systematic benchmarking on heterogeneous biomedical tasks (causal gene prioritization, drug repurposing, rare disease diagnosis, microbiome analysis, molecular cloning) and real-world case studies. Specific baselines, dataset sizes, and judge metrics are not stated in the abstract.",
+   "results": "The abstract claims Biomni achieves 'strong generalization' across the listed tasks without task-specific prompt tuning and can autonomously generate testable protocols. No specific numerical metrics are provided.",
+   "takeaways": "A unified agentic environment constructed by mining literature for tools and protocols allows a generalist LLM agent to handle diverse biomedical workflows without rigid templates or task-specific tuning.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4364384540",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "An open-source platform (OpenAGI) that uses an LLM to select and execute external models, tools, or APIs for multi-step tasks, and includes a Reinforcement Learning from Task Feedback (RLTF) mechanism to improve the LLM based on task outcomes.",
+   "experimental_setup": "The abstract mentions a dual strategy using standard benchmark tasks and open-ended tasks, but specific benchmarks, base models, number of instances, and baselines are unstated.",
+   "results": null,
+   "takeaways": "Integrating LLMs with domain-specific expert models and using task feedback for reinforcement learning offers a promising approach for building self-improving AI agents towards AGI.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4402671013",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "An LLM-based agent framework (CodeAgent) that integrates five external programming tools for information retrieval, code implementation, and testing, employing four distinct agent strategies to optimize tool usage for repository-level tasks.",
+   "experimental_setup": "Evaluated on a newly designed benchmark (CodeAgentBench) and the HumanEval benchmark. Base models are not explicitly named in the abstract. Compared against commercial products like GitHub Copilot. Judging metric is pass rate.",
+   "results": "Improvements in pass rate ranging from 2.0 to 15.8 on CodeAgentBench. Outperforms GitHub Copilot in accuracy and efficiency on HumanEval and other tasks.",
+   "takeaways": "Integrating external tools and specific agent strategies enables LLMs to handle complex, dependency-heavy repository-level coding tasks more effectively than standalone generation or commercial assistants like Copilot.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7169581588",
+   "stratum": "frontier",
+   "context": "industry",
+   "mechanism": "A reference framework proposing a hybrid, multi-layered workflow where an LLM cognitive layer interprets user intent and delegates multi-step tasks to a library of deterministic, verified algorithms, prioritizing pre-processed data ingestion.",
+   "experimental_setup": null,
+   "results": null,
+   "takeaways": "Future SHM system designs should prioritize Pre-Processed Data Ingestion to mitigate integration risks and enable the transition from manual data wrangling to conversational, actionable insights by using LLMs as a bridge to deterministic algorithms.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7204464530",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "An architecture using the Model Context Protocol (MCP) as a unified transport and schema layer to expose ARIA-aligned accessibility tree data from platform-specific APIs to LLM agents, along with an MCP resource model for persisting user accessibility preferences.",
+   "experimental_setup": "No empirical implementation or benchmark is presented. The work is a conceptual framework supported by comparative analysis of accessibility APIs, GUI agent architectures, and the MCP specification.",
+   "results": null,
+   "takeaways": "A standardized MCP accessibility layer can reduce platform-specific integration complexity while preserving the semantic information required for accessible AI agents, providing a foundation for future implementation.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7167502501",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "Empirical comparison of four prompting strategies (zero-shot, few-shot, CoT, ReAct) across four LLM backbones, benchmarked against classical ML baselines under identical temporal splits.",
+   "experimental_setup": "Two public datasets (ULB, BAF-Base). 32 agent configurations (4 prompting x 4 models). Compared against logistic regression, random forest, XGBoost, LightGBM. Judged by AUC-PR and accuracy. 400 manually coded errors analyzed.",
+   "results": "XGBoost AUC-PR 0.847 (ULB) and 0.196 (BAF). Strongest agent config AUC-PR 0.412 (ULB) and 0.153 (BAF). Tool-augmented prompting yielded +0.040 AUC-PR over CoT on anonymised features. Agent inference cost 3-4 orders of magnitude higher.",
+   "takeaways": "Gradient-boosted trees outperform LLM agents on tabular fraud detection. Tool-augmented prompting helps most when features are anonymised. Agents struggle with fraud expressed through combinations of weak signals.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4o-mini",
+    "Claude-3.5-Haiku",
+    "Llama-3.1-8B-Instruct",
+    "Qwen-2.5-7B-Instruct"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7154499518",
+   "stratum": "typical",
+   "context": "finance",
+   "mechanism": "An LLM-based agent workflow that interprets natural language queries, maps them to a hierarchical dictionary of semantic labels for financial data categories, and executes sequential collaborative steps for retrieval and analytical reasoning.",
+   "experimental_setup": "Illustrative example only; no formal benchmark, no base models stated, no comparison systems stated, no quantitative evaluation metrics stated.",
+   "results": null,
+   "takeaways": "A hierarchical semantic label structure combined with sequential LLM agent components can bridge natural language queries and structured financial databases for decision support.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4411120300",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "A teacher-student framework called SKT-Tool that uses knowledge tracing to help LLM agents assess their capabilities and optimize API/tool usage decisions in real-time without fine-tuning.",
+   "experimental_setup": "Multiple datasets (names unstated), baseline unstated, N unstated, base models unstated, judge unstated.",
+   "results": "Significant reduction in API calls while maintaining accuracy (specific metrics and values unstated).",
+   "takeaways": "Using knowledge tracing to model an agent's capability allows for real-time optimization of tool calls, reducing cost without sacrificing accuracy.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7155722978",
+   "stratum": "typical",
+   "context": "enterprise",
+   "mechanism": "A reference architecture named Nexus featuring an adaptive reasoning strategy selector (choosing between Direct, ReAct, and Plan-and-Execute), formalized reliability semantics for LLM tool execution, and a hierarchical memory system with explicit operational semantics.",
+   "experimental_setup": "500 real enterprise tasks; compared against fixed-strategy baselines; specific base LLMs unstated; ablation studies performed on individual components.",
+   "results": "87.6% end-to-end task completion rate; median latency of 1.2 seconds; statistically significant improvements over fixed-strategy baselines (p < 0.01).",
+   "takeaways": "Dynamic selection of reasoning strategies based on task complexity and explicit reliability semantics for tool execution significantly improve task completion and latency in production enterprise agent pipelines compared to fixed strategies.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "ablation"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

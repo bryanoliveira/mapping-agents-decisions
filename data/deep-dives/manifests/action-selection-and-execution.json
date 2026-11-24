@@ -1,0 +1,21 @@
+{
+ "theme": "Action Selection and Execution",
+ "eligible_for_agreement": false,
+ "n_works": 12,
+ "oa_pool": 1,
+ "works": [
+  {
+   "id": "W4407029652",
+   "title": "Physical AI Agents: Integrating Cognitive Intelligence with Real-World Action",
+   "date": "2025-01-31",
+   "cites": 11,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4407029652.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4407029652/W4407029652.p01.L0001-0899.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4407029652/W4407029652.p02.L0900-1359.txt"
+   ]
+  }
+ ]
+}

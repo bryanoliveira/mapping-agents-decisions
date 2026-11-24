@@ -1,0 +1,10 @@
+{
+ "fetched_gap_records": 12396,
+ "drops": {
+  "already screened (title)": 131,
+  "no usable abstract": 21,
+  "self duplicate": 4057
+ },
+ "total_dropped": 4209,
+ "to_screen": 8187
+}

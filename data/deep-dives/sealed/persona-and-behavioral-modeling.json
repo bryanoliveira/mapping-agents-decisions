@@ -1,0 +1,78 @@
+{
+ "theme": "Persona and Behavioral Modeling",
+ "extractions": [
+  {
+   "id": "W4417346886",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM agent integrating 137 external chemical tools using a Hierarchical Evolutionary Monte Carlo Tree Search (HE-MCTS) framework for independent optimization of tool planning and execution, combined with a dataset curation pipeline (ChemToolBench) and step-level fine-tuning of the policy model.",
+   "experimental_setup": "Benchmark: ChemToolBench (proposed). Base models: Policy model (fine-tuned), GPT-4o (for comparison of PRM/ORM). Comparisons: Baselines unstated, N unstated. Judged by: Automated metrics (implied by 'performance' and 'surpass').",
+   "results": "Significantly improves performance in Chemistry QA and discovery tasks. Task-adaptive PRM and ORM surpass GPT-4o. Specific numerical metrics are not provided in the abstract.",
+   "takeaways": "Integrating a large number of specialized tools with a hierarchical search strategy (HE-MCTS) and step-level fine-tuning on curated data can significantly enhance LLM performance in specialized scientific domains like chemistry.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4o"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417095564",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An evaluation framework using causal discovery and sociocognitive lexical measures to assess how personality traits and AI agent characteristics (transparency, competence, adaptability) influence negotiation outcomes in LLM-simulated social interactions.",
+   "experimental_setup": "Two experiments on the Sotopia testbed: Experiment 1 measures personality impacts on price bargaining; Experiment 2 evaluates human-AI job negotiations by manipulating simulated human personality and AI system characteristics. Base models unstated, specific metrics for 'outcomes' (believability, goal achievement, etc.) are named but numerical baselines or comparison systems are not detailed in the",
+   "results": "Experiment 1 found that Agreeableness and Extraversion significantly affect believability, goal achievement, and knowledge acquisition. Sociocognitive lexical measures detected fine-grained differences in empathic communication, moral foundations, and opinion patterns. Experiment 2 demonstrated that AI agent trustworthiness impacts mission effectiveness. Specific numerical values are not provided in the abstract.",
+   "takeaways": "Personality traits of simulated humans and specific AI characteristics (like transparency) significantly influence negotiation outcomes and trust, suggesting that agentic AI evaluation must incorporate social dynamics beyond standard performance metrics.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417537735",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent system with a host-expert architecture where agents simulate experts with specialized personas and reasoning strategies grounded in multimedia sources, enabling dynamic recall and contribution to the discussion.",
+   "experimental_setup": "Technical evaluation and user study with university students. Specific metrics, number of participants, and baseline comparisons are not stated in the abstract.",
+   "results": "SimuPanel simulated more in-depth discussions and engaged participants to interact with and reflect on the discussions.",
+   "takeaways": "Modeling reasoning strategies and personas grounded in multimedia sources allows LLM agents to simulate authentic panel dynamics and support deeper interactive learning.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7138121464",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A collaborative multi-agent system with three sequential modules: a Nodule Spotter for detection, a Radiologist for localized image description, and a Doctor Agent System for malignancy reasoning supported by a pathology knowledge base.",
+   "experimental_setup": "Evaluated on two private datasets and the public LIDC-IDRI dataset. Compared against mainstream vision-language models, agent systems, and expert models including GPT-4o, Claude 3.7 Sonnet, LLaMA-3.2 Vision, Qwen2.5-VL, Med-R1, MedGemma, MedAgent-Pro, MedAgents, MDAgent, and LLaVA-Med. Specific metrics and sample sizes are not stated in the abstract.",
+   "results": "LungNoduleAgent surpasses the listed baseline models and agent systems on the specified datasets. Specific performance metrics (e.g., accuracy, F1-score) are not provided in the abstract.",
+   "takeaways": "Region-level semantic alignment and multi-agent collaboration are critical for improving the reliability of lung nodule diagnosis in clinical settings.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4o",
+    "Claude 3.7 Sonnet",
+    "LLaMA-3.2 Vision",
+    "Qwen2.5-VL",
+    "Med-R1",
+    "MedGemma",
+    "MedAgent-Pro",
+    "MedAgents",
+    "MDAgent",
+    "LLaVA-Med"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

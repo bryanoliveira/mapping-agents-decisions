@@ -1,0 +1,136 @@
+{
+ "theme": "Uncertainty and Error Management",
+ "eligible_for_agreement": true,
+ "n_works": 32,
+ "oa_pool": 17,
+ "works": [
+  {
+   "id": "W4399198544",
+   "title": "Can Graph Learning Improve Planning in LLM-based Agents?",
+   "date": "2024-05-29",
+   "cites": 2,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4399198544.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4399198544/W4399198544.p01.L0001-0450.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399198544/W4399198544.p02.L0451-0912.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399198544/W4399198544.p03.L0913-1437.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399198544/W4399198544.p04.L1438-1887.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399198544/W4399198544.p05.L1888-2337.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399198544/W4399198544.p06.L2338-2521.txt"
+   ]
+  },
+  {
+   "id": "W4399399983",
+   "title": "Large Language Model Assisted Optimal Bidding of BESS in FCAS Market: An AI-agent based Approach",
+   "date": "2024-06-03",
+   "cites": 2,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4399399983.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4399399983/W4399399983.p01.L0001-0338.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399399983/W4399399983.p02.L0339-0700.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399399983/W4399399983.p03.L0701-0862.txt"
+   ]
+  },
+  {
+   "id": "W4404784209",
+   "title": "Athena: Safe Autonomous Agents with Verbal Contrastive Learning",
+   "date": "2024-01-01",
+   "cites": 1,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4404784209.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4404784209/W4404784209.p01.L0001-0395.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404784209/W4404784209.p02.L0396-0648.txt"
+   ]
+  },
+  {
+   "id": "W7166815286",
+   "title": "WebUncertainty: Dual-Level Uncertainty Driven Planning and Reasoning For Autonomous Web Agent",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7166815286.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7166815286/W7166815286.p01.L0001-0400.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166815286/W7166815286.p02.L0401-0672.txt"
+   ]
+  },
+  {
+   "id": "W4416056110",
+   "title": "Probabilistic Modeling of Intentions in Socially Intelligent LLM Agents",
+   "date": "2025-10-21",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416056110.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416056110/W4416056110.p01.L0001-0400.txt"
+   ]
+  },
+  {
+   "id": "W4416050519",
+   "title": "Flexible Agent Alignment with Goal Inference from Open-Ended Dialog",
+   "date": "2025-08-20",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416050519.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416050519/W4416050519.p01.L0001-0446.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416050519/W4416050519.p02.L0447-0920.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416050519/W4416050519.p03.L0921-1464.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416050519/W4416050519.p04.L1465-1876.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416050519/W4416050519.p05.L1877-2463.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416050519/W4416050519.p06.L2464-2672.txt"
+   ]
+  },
+  {
+   "id": "W4394867659",
+   "title": "Do LLMs Play Dice? Exploring Probability Distribution Sampling in Large Language Models for Behavioral Simulation",
+   "date": "2024-04-13",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4394867659.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4394867659/W4394867659.p01.L0001-0350.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4394867659/W4394867659.p02.L0351-0775.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4394867659/W4394867659.p03.L0776-1096.txt"
+   ]
+  },
+  {
+   "id": "W4403966788",
+   "title": "UNMuTe: Unifying Navigation and Multimodal Dialogue-like Text Generation",
+   "date": "2024-08-08",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4403966788.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4403966788/W4403966788.p01.L0001-0326.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403966788/W4403966788.p02.L0327-0667.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403966788/W4403966788.p03.L0668-0741.txt"
+   ]
+  },
+  {
+   "id": "W4416032590",
+   "title": "Multi-Agent LLM Actor-Critic Framework for Social Robot Navigation",
+   "date": "2025-03-12",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416032590.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416032590/W4416032590.p01.L0001-0314.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416032590/W4416032590.p02.L0315-0637.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416032590/W4416032590.p03.L0638-0657.txt"
+   ]
+  }
+ ]
+}

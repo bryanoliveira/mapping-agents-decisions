@@ -1,0 +1,153 @@
+{
+ "theme": "Failure Handling and Recovery",
+ "eligible_for_agreement": true,
+ "n_works": 1137,
+ "oa_pool": 352,
+ "works": [
+  {
+   "id": "W4402952666",
+   "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+   "date": "2024-08-12",
+   "cites": 112,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4402952666.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p01.L0001-0443.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p02.L0444-0932.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p03.L0933-1439.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p04.L1440-2184.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p05.L2185-2894.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p06.L2895-3653.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p07.L3654-4557.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p08.L4558-5430.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p09.L5431-6266.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p10.L6267-7120.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p11.L7121-7953.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p12.L7954-8793.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p13.L8794-9622.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p14.L9623-10461.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p15.L10462-11366.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p16.L11367-12242.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p17.L12243-13090.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p18.L13091-13984.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402952666/W4402952666.p19.L13985-14366.txt"
+   ]
+  },
+  {
+   "id": "W4404641323",
+   "title": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+   "date": "2024-11-23",
+   "cites": 110,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4404641323.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p01.L0001-0323.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p02.L0324-0860.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p03.L0861-1223.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p04.L1224-1518.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p05.L1519-1803.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p06.L1804-1850.txt"
+   ]
+  },
+  {
+   "id": "W4402671013",
+   "title": "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges",
+   "date": "2024-01-01",
+   "cites": 76,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4402671013.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671013/W4402671013.p01.L0001-0348.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671013/W4402671013.p02.L0349-0711.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671013/W4402671013.p03.L0712-1028.txt"
+   ]
+  },
+  {
+   "id": "W7203699722",
+   "title": "Belayer: Efficient Fault Tolerance for LLM Agentic RL Training",
+   "date": "2026-07-28",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7203699722.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7203699722/W7203699722.p01.L0001-0285.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203699722/W7203699722.p02.L0286-0622.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203699722/W7203699722.p03.L0623-0876.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203699722/W7203699722.p04.L0877-1132.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203699722/W7203699722.p05.L1133-1166.txt"
+   ]
+  },
+  {
+   "id": "W7171328348",
+   "title": "TrafCopAgent: synergizing reinforcement learning and multi-agent collaboration for adaptive emergency traffic control",
+   "date": "2026-07-27",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171328348.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171328348/W7171328348.p01.L0001-0519.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171328348/W7171328348.p02.L0520-1096.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171328348/W7171328348.p03.L1097-1638.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171328348/W7171328348.p04.L1639-1815.txt"
+   ]
+  },
+  {
+   "id": "W7172408172",
+   "title": "Metamorphic testing and AI agents in ensuring the reliability of corporate software",
+   "date": "2026-07-25",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7172408172.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7172408172/W7172408172.p01.L0001-0454.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172408172/W7172408172.p02.L0455-0472.txt"
+   ]
+  },
+  {
+   "id": "W7166553275",
+   "title": "Small Language Models and Spec-Driven Development for High-Accuracy Agentic AI Systems",
+   "date": "2026-06-29",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7166553275.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7166553275/W7166553275.p01.L0001-0554.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166553275/W7166553275.p02.L0555-0671.txt"
+   ]
+  },
+  {
+   "id": "W7163565354",
+   "title": "Inference Cost Attacks for Retrieval-Augmented Large Language Models",
+   "date": "2026-05-31",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7163565354.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7163565354/W7163565354.p01.L0001-0273.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7163565354/W7163565354.p02.L0274-0541.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7163565354/W7163565354.p03.L0542-0848.txt"
+   ]
+  },
+  {
+   "id": "W4416023392",
+   "title": "PEFA-AI: Advancing Open-source LLMs for RTL generation using Progressive Error Feedback Agentic-AI",
+   "date": "2025-11-06",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416023392.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416023392/W4416023392.p01.L0001-0293.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416023392/W4416023392.p02.L0294-0532.txt"
+   ]
+  }
+ ]
+}

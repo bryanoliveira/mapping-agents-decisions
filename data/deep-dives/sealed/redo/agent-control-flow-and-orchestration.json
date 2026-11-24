@@ -1,0 +1,35 @@
+{
+ "theme": "Agent Control Flow and Orchestration",
+ "extractions": [
+  {
+   "id": "W7171776266",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A compliance-first Agentic AI pattern catalogue and orchestration framework for HIMS, featuring a taxonomy of agent roles (conversational, orchestration, reconciliation, auditing, decision-support), a formal risk-stratification model with human-in-the-loop checkpoints, and a unified orchestration runtime coordinating multi-agent workflows across EHR systems using vLLM, optimized paging memory, and",
+   "experimental_setup": "Synthetic hospital data generated using Synthea and a controlled pilot deployment. Baselines unstated, specific metrics unstated, N unstated.",
+   "results": "The framework is capable and efficient to reduce documentation time, integration effort, and AI pilot attrition while constraining governance and auditability. No specific numerical results provided.",
+   "takeaways": "A structured, compliance-first orchestration framework with risk-stratified agent roles can bridge the gap between fragmented AI pilots and production-ready, governed multi-agent ecosystems in hospital settings.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4406031118",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A training-free multi-agent RAG framework where multiple LLM agents collaboratively filter and score retrieved documents using an adaptive filtering mechanism that dynamically adjusts relevance thresholds based on score distributions and inter-agent consensus.",
+   "experimental_setup": "Evaluated on four QA benchmarks against traditional RAG approaches. Specific benchmark names, base models, and number of instances are unstated.",
+   "results": "Achieved a 2-11% improvement in answer accuracy and reduced the number of irrelevant retrieved documents compared to traditional RAG approaches.",
+   "takeaways": "Using multiple LLM agents for collaborative document filtering with adaptive thresholds can improve RAG accuracy and reduce noise without requiring model fine-tuning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

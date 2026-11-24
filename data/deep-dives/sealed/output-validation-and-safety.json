@@ -1,0 +1,150 @@
+{
+ "theme": "Output Validation and Safety",
+ "extractions": [
+  {
+   "id": "W4361866080",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A prompting scheme called Recursively Criticizes and Improves (RCI) where the agent iteratively critiques and refines its own output to execute computer tasks.",
+   "experimental_setup": "MiniWoB++ benchmark, natural language reasoning tasks. Base models: InstructGPT-3+RLHF and other LLMs. Compared against supervised learning, reinforcement learning, and chain of thought prompting. N unstated.",
+   "results": "RCI with InstructGPT-3+RLHF is state-of-the-art on MiniWoB++. It outperforms CoT prompting on reasoning tasks. RCI combined with CoT performs better than either separately.",
+   "takeaways": "A simple recursive self-critique prompting scheme can enable LLMs to solve computer tasks effectively without large amounts of expert demonstrations or task-specific reward functions.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "InstructGPT-3+RLHF"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4402671543",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent framework where diverse LLMs engage in multi-round discussions using a 'discussion prompt' containing previous answers, confidence scores, and human demonstrations to convince others, followed by a confidence-weighted voting mechanism for consensus.",
+   "experimental_setup": "Seven benchmarks, base models include API-based, open-source, and domain-specific LLMs, compared against single-agent and multi-agent baselines, N unstated, judge unstated.",
+   "results": "Surpasses prior single-agent and multi-agent baselines by up to 11.4%, outperforms GPT-4 on three datasets, and achieves an 8% improvement on MATH with flexible agent combinations.",
+   "takeaways": "Diversity among LLM agents is critical for superior reasoning performance in multi-agent consensus frameworks, and structured discussion with confidence-weighted voting can significantly enhance reasoning accuracy.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "ablation"
+   ],
+   "base_models": [
+    "GPT-4",
+    "API-based models",
+    "open-source models",
+    "domain-specific models"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4404781701",
+   "stratum": "seminal",
+   "context": "education",
+   "mechanism": "LACAT, an LLM-agent system for CAT comprising three modules: a Summarizer for interpretable student profiles, a Reasoner for personalized question selection with explanations, and a Critic for optimizing future selection based on past choices.",
+   "experimental_setup": "Three real-world educational datasets. Compared against traditional CAT methods. Human evaluations performed for explanation quality. Specific model names, dataset sizes, and baseline details are unstated.",
+   "results": "LACAT performs comparably or superior to traditional CAT methods in accuracy. It significantly improves transparency and acceptability. Human evaluations confirm high-quality, understandable explanations that enhance student trust and satisfaction.",
+   "takeaways": "Integrating LLM agents into CAT systems can maintain or improve measurement accuracy while providing the human-readable explanations necessary for user trust and system acceptance.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "human-agreement"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7164316657",
+   "stratum": "frontier",
+   "context": "education",
+   "mechanism": "The IAVRO framework, a five-stage methodological structure (Identification, Agents in Development, Validation, Refinement, Onboarding Workshop) for developing, validating, and incorporating generative AI agents into education, guided by principles of human supervision, knowledge explicitation, collaborative validation, and cyclicity.",
+   "experimental_setup": "No experimental evaluation is described. The work presents a framework and a spreadsheet template. Base models are unstated (only 'commercially available GPT creation platforms' mentioned). No specific benchmark or task instances are defined.",
+   "results": null,
+   "takeaways": "The development of educationally relevant AI agents depends on the explicitation of specialized pedagogical knowledge, collaborative validation by end-users, and team training, rather than solely on technical implementation.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7150079490",
+   "stratum": "frontier",
+   "context": "software-engineering",
+   "mechanism": "A four-layer AI agent architecture integrating LLM reasoning (ReAct loop) with a hybrid CNN-LSTM detection engine for autonomous web security testing, featuring human-in-the-loop validation.",
+   "experimental_setup": "Evaluated on 50 web applications from OWASP WebGoat, DVWA, and custom environments over six months. Compared against 'traditional automated methods'. Base LLM model unstated. Specific details of the CNN-LSTM training data and architecture unstated.",
+   "results": "Overall detection accuracy of 89.2% (95% CI: 86.4-92.0%) vs 67.4% for traditional methods (p < 0.001). Mean Time to Remediation (MTTR) reduced from 74.3 to 28.5 days. False positive rate reduced from 24.3% to 4.8%.",
+   "takeaways": "Integrating LLM-based ReAct reasoning with specialized detection models in a layered architecture can significantly improve detection accuracy and reduce remediation time in web security testing compared to traditional automation.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7131319040",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A stateful simulation environment (Gecko) that combines rules and LLMs to validate tool calls, synthesize schema-conforming responses, and judge task completion, enabling iterative refinement of tool calls (GATS) before real execution.",
+   "experimental_setup": "Evaluated on BFCLv3 and tau^2-bench. Base models are described as 'various LLMs' but specific model names are unstated. Baselines are unstated. Number of instances is unstated. Judging is performed by the system's own completion check.",
+   "results": "GATS consistently improves the performance of various LLMs on BFCLv3 and tau^2-bench. No specific numerical metrics are provided in the abstract.",
+   "takeaways": "Simulating tool execution with stateful feedback allows LLM agents to refine tool calls iteratively at test time, reducing reliance on expensive and potentially unsafe real-world tool execution.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4403344755",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "PREDICT is a method for inferring human preferences from candidate trajectories that uses iterative refinement, decomposition of preferences into constituent components, and validation across multiple trajectories.",
+   "experimental_setup": "Evaluated on a gridworld environment and a text-domain environment (PLUME). Compared against existing baselines. Base models unstated. N unstated. Judging method unstated.",
+   "results": "PREDICT improves over existing baselines by 66.2% in the gridworld environment and 41.0% in the PLUME environment.",
+   "takeaways": "Decomposing and iteratively refining preferences inferred from trajectories significantly improves the precision of preference inference compared to generic methods.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4405767476",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM agent (FoamPilot) with three functional modules: RAG-based code insight, natural language-driven case configuration, and HPC job execution with preliminary result analysis.",
+   "experimental_setup": "Proof-of-concept evaluation on FireFOAM tasks. Specific benchmarks, number of instances, base models, and baselines are unstated.",
+   "results": "Promising results for simple tasks; opportunities for improvement identified for complex tasks. No specific metrics or numbers reported.",
+   "takeaways": "Integrating RAG, configuration generation, and HPC execution into a single LLM agent can enhance the usability of specialized CFD solvers, though performance degrades on complex tasks.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415903159",
+   "stratum": "typical",
+   "context": "education",
+   "mechanism": "A hybrid system that uses logic-based techniques to encode scheduling constraints and generate provably correct explanations, while an LLM processes natural language queries and refines logical explanations into user-friendly responses.",
+   "experimental_setup": null,
+   "results": null,
+   "takeaways": "Combining symbolic knowledge representation with LLMs can create explainable AI agents that balance logical correctness with natural language accessibility in scheduling tasks.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

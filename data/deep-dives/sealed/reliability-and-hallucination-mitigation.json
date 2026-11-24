@@ -1,0 +1,36 @@
+{
+ "theme": "Reliability and Hallucination Mitigation",
+ "extractions": [
+  {
+   "id": "W4387635262",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "A multi-agent collaborative framework (GameGPT) that uses dual collaboration, layered approaches with in-house lexicons, and a decoupling strategy to mitigate hallucination and redundancy in planning, task identification, and code generation.",
+   "experimental_setup": "null",
+   "results": "null",
+   "takeaways": "LLM-based game development agents suffer from redundancy in addition to hallucination, and these can be mitigated through specific multi-agent coordination structures and lexicon-based planning.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417474898",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "An ontology-driven LLM agent framework (SAFE-AI) that integrates clinical expert knowledge via strict rules to constrain LLM inference and minimize hallucinations during the review of clinical records.",
+   "experimental_setup": "18,402 lines of clinical information from 300 EMS charts. Ground truth established by dual review by two expert physicians (96% inter-rater agreement). Compared against baseline LLM models. Specific LLM base models and baseline configurations are not named in the abstract.",
+   "results": "97.9% accuracy in detecting epinephrine overdoses and 91.6% accuracy in identifying delays in epinephrine administration. The system outperformed baseline LLM models.",
+   "takeaways": "Combining LLMs with strict, ontology-driven clinical rules can significantly reduce hallucinations and achieve high accuracy in detecting rare, high-stakes medical errors compared to probabilistic pattern recognition alone.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "human-agreement"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

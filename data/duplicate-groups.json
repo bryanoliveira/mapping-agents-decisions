@@ -1,0 +1,838 @@
+[
+ {
+  "canonical": "W4401615752",
+  "duplicates": [
+   "W4399272016"
+  ],
+  "titles": [
+   "Nadine: A large language model‐driven intelligent social robot with affective capabilities and human‐like memory",
+   "Nadine: An LLM-driven Intelligent Social Robot with Affective Capabilities and Human-like Memory"
+  ],
+  "peer_reviewed": {
+   "W4401615752": true,
+   "W4399272016": false
+  },
+  "cited_by": {
+   "W4401615752": 21,
+   "W4399272016": 2
+  }
+ },
+ {
+  "canonical": "W4402683938",
+  "duplicates": [
+   "W4392019718"
+  ],
+  "titles": [
+   "Soft Self-Consistency Improves Language Models Agents",
+   "Soft Self-Consistency Improves Language Model Agents"
+  ],
+  "peer_reviewed": {
+   "W4402683938": true,
+   "W4392019718": false
+  },
+  "cited_by": {
+   "W4402683938": 8,
+   "W4392019718": 0
+  }
+ },
+ {
+  "canonical": "W4402727710",
+  "duplicates": [
+   "W4390092766"
+  ],
+  "titles": [
+   "AssistGUI: Task-Oriented PC Graphical User Interface Automation",
+   "ASSISTGUI: Task-Oriented Desktop Graphical User Interface Automation"
+  ],
+  "peer_reviewed": {
+   "W4402727710": true,
+   "W4390092766": false
+  },
+  "cited_by": {
+   "W4402727710": 10,
+   "W4390092766": 0
+  }
+ },
+ {
+  "canonical": "W4404134046",
+  "duplicates": [
+   "W4389156677"
+  ],
+  "titles": [
+   "RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Model",
+   "RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models"
+  ],
+  "peer_reviewed": {
+   "W4404134046": true,
+   "W4389156677": false
+  },
+  "cited_by": {
+   "W4404134046": 92,
+   "W4389156677": 10
+  }
+ },
+ {
+  "canonical": "W4406461112",
+  "duplicates": [
+   "W4396813920"
+  ],
+  "titles": [
+   "ERATTA: Extreme RAG for enterprise-Table To Answers with Large Language Models",
+   "ERATTA: Extreme RAG for Table To Answers with Large Language Models"
+  ],
+  "peer_reviewed": {
+   "W4406461112": true,
+   "W4396813920": false
+  },
+  "cited_by": {
+   "W4406461112": 8,
+   "W4396813920": 0
+  }
+ },
+ {
+  "canonical": "W4407126681",
+  "duplicates": [
+   "W4407683610"
+  ],
+  "titles": [
+   "Stop Acting Like Language Model Agents Are Normal Agents",
+   "Position: Stop Acting Like Language Model Agents Are Normal Agents"
+  ],
+  "peer_reviewed": {
+   "W4407126681": false,
+   "W4407683610": false
+  },
+  "cited_by": {
+   "W4407126681": 2,
+   "W4407683610": 0
+  }
+ },
+ {
+  "canonical": "W4407901897",
+  "duplicates": [
+   "W4408868790"
+  ],
+  "titles": [
+   "Prompt Engineering an Informational Chatbot for Education on Mental Health Using a Multiagent Approach for Enhanced Compliance With Prompt Instructions: Algorithm Development and Validation",
+   "Prompt Engineering an Informational Chatbot for Education on Mental Health Using a Multiagent Approach for Enhanced Compliance With Prompt Instructions: Algorithm Development and Validation (Preprint)"
+  ],
+  "peer_reviewed": {
+   "W4407901897": true,
+   "W4408868790": false
+  },
+  "cited_by": {
+   "W4407901897": 10,
+   "W4408868790": 1
+  }
+ },
+ {
+  "canonical": "W4407904831",
+  "duplicates": [
+   "W4406112677"
+  ],
+  "titles": [
+   "Agentic Workflows for Improving Large Language Model Reasoning in Robotic Object-Centered Planning",
+   "Agentic Workflows for Improving LLM Reasoning in Robotic Object-Centered Planning"
+  ],
+  "peer_reviewed": {
+   "W4407904831": true,
+   "W4406112677": false
+  },
+  "cited_by": {
+   "W4407904831": 16,
+   "W4406112677": 3
+  }
+ },
+ {
+  "canonical": "W4411207733",
+  "duplicates": [
+   "W4405033436"
+  ],
+  "titles": [
+   "AutoBnB: Multi-Agent Incident Response with Large Language Models",
+   "Multi-Agent Collaboration in Incident Response with Large Language Models"
+  ],
+  "peer_reviewed": {
+   "W4411207733": true,
+   "W4405033436": false
+  },
+  "cited_by": {
+   "W4411207733": 9,
+   "W4405033436": 0
+  }
+ },
+ {
+  "canonical": "W4411449940",
+  "duplicates": [
+   "W4400337928"
+  ],
+  "titles": [
+   "Demystifying LLM-Based Software Engineering Agents",
+   "Agentless: Demystifying LLM-based Software Engineering Agents"
+  ],
+  "peer_reviewed": {
+   "W4411449940": true,
+   "W4400337928": false
+  },
+  "cited_by": {
+   "W4411449940": 69,
+   "W4400337928": 17
+  }
+ },
+ {
+  "canonical": "W4411549450",
+  "duplicates": [
+   "W4407128520"
+  ],
+  "titles": [
+   "PlotGen: Multi-Agent LLM-based Scientific Data Visualization via Multimodal Retrieval Feedback",
+   "PlotGen: Multi-Agent LLM-based Scientific Data Visualization via Multimodal Feedback"
+  ],
+  "peer_reviewed": {
+   "W4411549450": true,
+   "W4407128520": false
+  },
+  "cited_by": {
+   "W4411549450": 14,
+   "W4407128520": 1
+  }
+ },
+ {
+  "canonical": "W4411549463",
+  "duplicates": [
+   "W4407128524"
+  ],
+  "titles": [
+   "ChartCitor: Answer Citations for ChartQA via Multi-Agent LLM Retrieval",
+   "ChartCitor: Multi-Agent Framework for Fine-Grained Chart Visual Attribution"
+  ],
+  "peer_reviewed": {
+   "W4411549463": true,
+   "W4407128524": false
+  },
+  "cited_by": {
+   "W4411549463": 0,
+   "W4407128524": 0
+  }
+ },
+ {
+  "canonical": "W4413785812",
+  "duplicates": [
+   "W4404351366"
+  ],
+  "titles": [
+   "AutoPT: How Far Are We From the Fully Automated Web Penetration Testing?",
+   "AutoPT: How Far Are We from the End2End Automated Web Penetration Testing?"
+  ],
+  "peer_reviewed": {
+   "W4413785812": true,
+   "W4404351366": false
+  },
+  "cited_by": {
+   "W4413785812": 5,
+   "W4404351366": 3
+  }
+ },
+ {
+  "canonical": "W4413801638",
+  "duplicates": [
+   "W4407629689"
+  ],
+  "titles": [
+   "MedAgentBench: A Virtual EHR Environment to Benchmark Medical LLM Agents",
+   "MedAgentBench: A Realistic Virtual EHR Environment to Benchmark Medical LLM Agents"
+  ],
+  "peer_reviewed": {
+   "W4413801638": true,
+   "W4407629689": false
+  },
+  "cited_by": {
+   "W4413801638": 50,
+   "W4407629689": 3
+  }
+ },
+ {
+  "canonical": "W4416034168",
+  "duplicates": [
+   "W4415308862"
+  ],
+  "titles": [
+   "Judging with Many Minds: Do More Perspectives Mean Less Prejudice? On Bias Amplification and Resistance in Multi-Agent Based LLM-as-Judge",
+   "Judging with Many Minds: Do More Perspectives Mean Less Prejudice? On Bias Amplifications and Resistance in Multi-Agent Based LLM-as-Judge"
+  ],
+  "peer_reviewed": {
+   "W4416034168": true,
+   "W4415308862": false
+  },
+  "cited_by": {
+   "W4416034168": 2,
+   "W4415308862": 0
+  }
+ },
+ {
+  "canonical": "W4416034461",
+  "duplicates": [
+   "W4415110275"
+  ],
+  "titles": [
+   "AGENTVIGIL: Automatic Black-Box Red-teaming for Indirect Prompt Injection against LLM Agents",
+   "AgentVigil: Generic Black-Box Red-teaming for Indirect Prompt Injection against LLM Agents"
+  ],
+  "peer_reviewed": {
+   "W4416034461": true,
+   "W4415110275": false
+  },
+  "cited_by": {
+   "W4416034461": 4,
+   "W4415110275": 0
+  }
+ },
+ {
+  "canonical": "W4416037886",
+  "duplicates": [
+   "W4417432156"
+  ],
+  "titles": [
+   "The Dangers of Indirect Prompt Injection Attacks on LLM-based Autonomous Web Navigation Agents: A Demonstration",
+   "Manipulating LLM Web Agents with Indirect Prompt Injection Attack via HTML Accessibility Tree"
+  ],
+  "peer_reviewed": {
+   "W4416037886": true,
+   "W4417432156": false
+  },
+  "cited_by": {
+   "W4416037886": 1,
+   "W4417432156": 0
+  }
+ },
+ {
+  "canonical": "W4416085123",
+  "duplicates": [
+   "W7162264324"
+  ],
+  "titles": [
+   "Parallelized Planning-Acting for Efficient LLM-based Multi-Agent Systems in Minecraft",
+   "Parallelized Planning-Acting for Multi-Agent LLM Systems in Minecraft"
+  ],
+  "peer_reviewed": {
+   "W4416085123": false,
+   "W7162264324": false
+  },
+  "cited_by": {
+   "W4416085123": 0,
+   "W7162264324": 0
+  }
+ },
+ {
+  "canonical": "W7106319507",
+  "duplicates": [
+   "W7107873012"
+  ],
+  "titles": [
+   "A Trust Architecture for Safe and Scalable AI Agents in Large-Scale Retail Fulfillment Systems",
+   "Trust Architecture for AI Agents in Large-Scale Retail Fulfillment Systems"
+  ],
+  "peer_reviewed": {
+   "W7106319507": false,
+   "W7107873012": false
+  },
+  "cited_by": {
+   "W7106319507": 0,
+   "W7107873012": 0
+  }
+ },
+ {
+  "canonical": "W7118190101",
+  "duplicates": [
+   "W4403746942"
+  ],
+  "titles": [
+   "Adaptive Information Modulation: Designing Governance Mechanisms for Multi-Agent Artificial Intelligence Systems",
+   "Integrated Design and Governance of Agentic AI Systems through Adaptive Information Modulation"
+  ],
+  "peer_reviewed": {
+   "W7118190101": true,
+   "W4403746942": false
+  },
+  "cited_by": {
+   "W7118190101": 1,
+   "W4403746942": 2
+  }
+ },
+ {
+  "canonical": "W7126015449",
+  "duplicates": [
+   "W7161384578"
+  ],
+  "titles": [
+   "How continuity distinguishes autonomy from agency in agentic AI",
+   "Autonomy Is Not Agency: A Continuity-Based Diagnosis of 'Agentic AI'"
+  ],
+  "peer_reviewed": {
+   "W7126015449": true,
+   "W7161384578": false
+  },
+  "cited_by": {
+   "W7126015449": 0,
+   "W7161384578": 0
+  }
+ },
+ {
+  "canonical": "W7128527957",
+  "duplicates": [
+   "W7129268659"
+  ],
+  "titles": [
+   "Machine Learning as a Tool (MLAT): A Framework for Integrating Statistical ML Models as Callable Tools within LLM Agent Workfows",
+   "Machine Learning as a Tool (MLAT): A Framework for Integrating Statistical ML Models as Callable Tools within LLM Agent Workflows"
+  ],
+  "peer_reviewed": {
+   "W7128527957": false,
+   "W7129268659": false
+  },
+  "cited_by": {
+   "W7128527957": 0,
+   "W7129268659": 0
+  }
+ },
+ {
+  "canonical": "W7129728849",
+  "duplicates": [
+   "W4417136827"
+  ],
+  "titles": [
+   "A memory fabric for conversational AI agents enabling shared and persistent multiuser memory",
+   "Memory Fabric for Conversational AI Agents: Enabling Shared and Persistent Memory Across Users"
+  ],
+  "peer_reviewed": {
+   "W7129728849": true,
+   "W4417136827": false
+  },
+  "cited_by": {
+   "W7129728849": 0,
+   "W4417136827": 0
+  }
+ },
+ {
+  "canonical": "W7133209403",
+  "duplicates": [
+   "W7130699279"
+  ],
+  "titles": [
+   "Chatten mit 2500 Jahren Dramengeschichte. Der DraCor MCP Server",
+   "How to Chat with the History of European Drama. Connecting DraCor with a Large Language Model Using an MCP Server."
+  ],
+  "peer_reviewed": {
+   "W7133209403": true,
+   "W7130699279": false
+  },
+  "cited_by": {
+   "W7133209403": 0,
+   "W7130699279": 0
+  }
+ },
+ {
+  "canonical": "W7134026966",
+  "duplicates": [
+   "W4416435797"
+  ],
+  "titles": [
+   "Retrieval- and Argumentation-Enhanced Multi-Agent LLMs for Judgmental Forecasting",
+   "Retrieval- and Argumentation-Enhanced Multi-Agent LLMs for Judgmental Forecasting (Extended Version with Supplementary Material)"
+  ],
+  "peer_reviewed": {
+   "W7134026966": true,
+   "W4416435797": false
+  },
+  "cited_by": {
+   "W7134026966": 0,
+   "W4416435797": 0
+  }
+ },
+ {
+  "canonical": "W7134179185",
+  "duplicates": [
+   "W7134202944"
+  ],
+  "titles": [
+   "LLM-Driven DAG Planning with Topological Execution for Multi-Agent AI Orchestration",
+   "DAG and Topological sort to reduce unnecessary reasoning by LLMs"
+  ],
+  "peer_reviewed": {
+   "W7134179185": false,
+   "W7134202944": false
+  },
+  "cited_by": {
+   "W7134179185": 0,
+   "W7134202944": 0
+  }
+ },
+ {
+  "canonical": "W7136039282",
+  "duplicates": [
+   "W7161235659"
+  ],
+  "titles": [
+   "A Two-Dimensional Framework for AI Agent Design Patterns: Cognitive Function × Execution Topology",
+   "A Two-Dimensional Framework for AI Agent Design Patterns: Cognitive Function and Execution Topology"
+  ],
+  "peer_reviewed": {
+   "W7136039282": false,
+   "W7161235659": false
+  },
+  "cited_by": {
+   "W7136039282": 0,
+   "W7161235659": 0
+  }
+ },
+ {
+  "canonical": "W7138189915",
+  "duplicates": [
+   "W4416050246"
+  ],
+  "titles": [
+   "MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers",
+   "MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers"
+  ],
+  "peer_reviewed": {
+   "W7138189915": true,
+   "W4416050246": false
+  },
+  "cited_by": {
+   "W7138189915": 6,
+   "W4416050246": 0
+  }
+ },
+ {
+  "canonical": "W7138948018",
+  "duplicates": [
+   "W7164921373"
+  ],
+  "titles": [
+   "RetailBench: Evaluating Long-Horizon Autonomous Decision-Making and Strategy Stability of LLM Agents in Realistic Retail Environments",
+   "RetailBench: Benchmarking long horizon reasoning and coherent decision making of LLM agents in realistic retail environments"
+  ],
+  "peer_reviewed": {
+   "W7138948018": false,
+   "W7164921373": false
+  },
+  "cited_by": {
+   "W7138948018": 0,
+   "W7164921373": 0
+  }
+ },
+ {
+  "canonical": "W7139934539",
+  "duplicates": [
+   "W4407690134"
+  ],
+  "titles": [
+   "Talk Structurally, Act Hierarchically: A Collaborative Refinement Framework for LLM Multi-Agent Systems",
+   "Talk Structurally, Act Hierarchically: A Collaborative Framework for LLM Multi-Agent Systems"
+  ],
+  "peer_reviewed": {
+   "W7139934539": true,
+   "W4407690134": false
+  },
+  "cited_by": {
+   "W7139934539": 3,
+   "W4407690134": 0
+  }
+ },
+ {
+  "canonical": "W7139971419",
+  "duplicates": [
+   "W7139995609"
+  ],
+  "titles": [
+   "Memory Architecture in Compliance-Critical AI Agent Systems: A Survey",
+   "Memory Architecture in Compliance-Critical AI Agent System: A survey"
+  ],
+  "peer_reviewed": {
+   "W7139971419": false,
+   "W7139995609": false
+  },
+  "cited_by": {
+   "W7139971419": 0,
+   "W7139995609": 0
+  }
+ },
+ {
+  "canonical": "W7140141130",
+  "duplicates": [
+   "W4414930447"
+  ],
+  "titles": [
+   "H-MEM: Hierarchical Memory for High-Efficiency Long-Term Reasoning in LLM Agents",
+   "Hierarchical Memory for High-Efficiency Long-Term Reasoning in LLM Agents"
+  ],
+  "peer_reviewed": {
+   "W7140141130": true,
+   "W4414930447": false
+  },
+  "cited_by": {
+   "W7140141130": 2,
+   "W4414930447": 1
+  }
+ },
+ {
+  "canonical": "W7152730246",
+  "duplicates": [
+   "W7154103415",
+   "W7154206763",
+   "W7154856222"
+  ],
+  "titles": [
+   "Agent Control Protocol (ACP) v1.27 — Admission Control for Agent Actions",
+   "Agent Control Protocol (ACP) v1.28 — Admission Control for Agent Actions",
+   "Agent Control Protocol (ACP) v1.29 — Admission Control for Agent Actions",
+   "Agent Control Protocol (ACP) v1.30 — Admission Control for Agent Actions"
+  ],
+  "peer_reviewed": {
+   "W7152730246": false,
+   "W7154103415": false,
+   "W7154206763": false,
+   "W7154856222": false
+  },
+  "cited_by": {
+   "W7152730246": 0,
+   "W7154103415": 0,
+   "W7154206763": 0,
+   "W7154856222": 0
+  }
+ },
+ {
+  "canonical": "W7159903795",
+  "duplicates": [
+   "W7160166972"
+  ],
+  "titles": [
+   "Розробка багатоагентної генеративної структури конвеєрів для генерації навчальних планів з детермінованою перевіркою обмежень",
+   "Development of multi-agent generative pipelines framework for learning plan generation with deterministic constraint verification"
+  ],
+  "peer_reviewed": {
+   "W7159903795": true,
+   "W7160166972": true
+  },
+  "cited_by": {
+   "W7159903795": 0,
+   "W7160166972": 0
+  }
+ },
+ {
+  "canonical": "W7160147849",
+  "duplicates": [
+   "W7133638590"
+  ],
+  "titles": [
+   "Agentic AI for Price-Only 15 min SDAC Market Diagnostics in Central and Eastern Europe",
+   "Agentic AI for 15-Minute Single Day-Ahead Coupling Market Analytics in Central and Eastern Europe"
+  ],
+  "peer_reviewed": {
+   "W7160147849": true,
+   "W7133638590": false
+  },
+  "cited_by": {
+   "W7160147849": 0,
+   "W7133638590": 0
+  }
+ },
+ {
+  "canonical": "W7160304775",
+  "duplicates": [
+   "W7140310591"
+  ],
+  "titles": [
+   "Model Context Protocol Threat Modeling and Analysis of Vulnerabilities to Prompt Injection with Tool Poisoning",
+   "Model Context Protocol Threat Modeling and Analyzing Vulnerabilities to Prompt Injection with Tool Poisoning"
+  ],
+  "peer_reviewed": {
+   "W7160304775": true,
+   "W7140310591": false
+  },
+  "cited_by": {
+   "W7160304775": 4,
+   "W7140310591": 0
+  }
+ },
+ {
+  "canonical": "W7160832441",
+  "duplicates": [
+   "W7160876523"
+  ],
+  "titles": [
+   "Three Regimes of Capability Attestation for Autonomous Agents",
+   "Three Regimes of Capability Attestation for Autonomous Agents (Zenodo Mirror)"
+  ],
+  "peer_reviewed": {
+   "W7160832441": false,
+   "W7160876523": false
+  },
+  "cited_by": {
+   "W7160832441": 0,
+   "W7160876523": 0
+  }
+ },
+ {
+  "canonical": "W7161741859",
+  "duplicates": [
+   "W7162034706"
+  ],
+  "titles": [
+   "Pramāṇa: A Protocol-Layer Treatment of Claim Verification in Autonomous Agent Networks",
+   "Pramana: A Protocol-Layer Treatment of Claim Verification in Autonomous Agent Networks"
+  ],
+  "peer_reviewed": {
+   "W7161741859": false,
+   "W7162034706": false
+  },
+  "cited_by": {
+   "W7161741859": 0,
+   "W7162034706": 0
+  }
+ },
+ {
+  "canonical": "W7161943619",
+  "duplicates": [
+   "W7147399540"
+  ],
+  "titles": [
+   "AgentFixer: From Failure Detection to Fix Recommendations in Agentic Systems",
+   "AgentFixer: From Failure Detection to Fix Recommendations in LLM Agentic Systems"
+  ],
+  "peer_reviewed": {
+   "W7161943619": true,
+   "W7147399540": false
+  },
+  "cited_by": {
+   "W7161943619": 0,
+   "W7147399540": 0
+  }
+ },
+ {
+  "canonical": "W7162082447",
+  "duplicates": [
+   "W7162637323"
+  ],
+  "titles": [
+   "Does Safety Molt? Evaluating LLM Safety in Multi-Agent Social Environments",
+   "Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems"
+  ],
+  "peer_reviewed": {
+   "W7162082447": true,
+   "W7162637323": false
+  },
+  "cited_by": {
+   "W7162082447": 0,
+   "W7162637323": 0
+  }
+ },
+ {
+  "canonical": "W7164850105",
+  "duplicates": [
+   "W7164943455"
+  ],
+  "titles": [
+   "Let large language models judge each other: multi-agent peer-reviewed reasoning for medical question answering",
+   "Let LLMs Judge Each Other: Multi-Agent Peer-Reviewed Reasoning for Medical Question Answering"
+  ],
+  "peer_reviewed": {
+   "W7164850105": true,
+   "W7164943455": false
+  },
+  "cited_by": {
+   "W7164850105": 0,
+   "W7164943455": 0
+  }
+ },
+ {
+  "canonical": "W7165445438",
+  "duplicates": [
+   "W7165729249"
+  ],
+  "titles": [
+   "DROS for Shielding Prompt Contamination and Hallucination: Runtime Governance Infrastructure for VajraAgent and VajraClaw (防護指令污染與幻覺危害的 DROS:VajraAgent 與 VajraClaw 的執行治理基礎設施)",
+   "Neutralizing Prompt Injection and LLM Hallucinations: The Deterministic Sandboxing of VajraAgent and VajraClaw(防護指令污染與幻覺危害的DROS:VajraAgent 與VajraClaw 的執行治理基礎設施)"
+  ],
+  "peer_reviewed": {
+   "W7165445438": false,
+   "W7165729249": false
+  },
+  "cited_by": {
+   "W7165445438": 0,
+   "W7165729249": 0
+  }
+ },
+ {
+  "canonical": "W7166817712",
+  "duplicates": [
+   "W7155218481"
+  ],
+  "titles": [
+   "SafetyALFRED: Evaluating Safety-Conscious Planning of Vision Language Models",
+   "SafetyALFRED: Evaluating Safety-Conscious Planning of Multimodal Large Language Models"
+  ],
+  "peer_reviewed": {
+   "W7166817712": true,
+   "W7155218481": false
+  },
+  "cited_by": {
+   "W7166817712": 0,
+   "W7155218481": 0
+  }
+ },
+ {
+  "canonical": "W7166836695",
+  "duplicates": [
+   "W4415317052"
+  ],
+  "titles": [
+   "Beyond the Context Window: Scaling Agentic RL via End-to-end Optimized Context Compression",
+   "Scaling LLM Multi-turn RL with End-to-end Summarization-based Context Management"
+  ],
+  "peer_reviewed": {
+   "W7166836695": true,
+   "W4415317052": false
+  },
+  "cited_by": {
+   "W7166836695": 0,
+   "W4415317052": 0
+  }
+ },
+ {
+  "canonical": "W7167721002",
+  "duplicates": [
+   "W7135032091"
+  ],
+  "titles": [
+   "DUCTILE: Agentic Large Language Model Orchestration of Engineering Analysis in Product Development Design Practice",
+   "DUCTILE: Agentic LLM Orchestration of Engineering Analysis in Product Development Practice"
+  ],
+  "peer_reviewed": {
+   "W7167721002": true,
+   "W7135032091": false
+  },
+  "cited_by": {
+   "W7167721002": 0,
+   "W7135032091": 0
+  }
+ },
+ {
+  "canonical": "W7204016057",
+  "duplicates": [
+   "W4416830533"
+  ],
+  "titles": [
+   "UltraHorizon: Benchmarking LLM-Agent Capabilities in Ultra Long-Horizon Scenarios",
+   "UltraHorizon: Benchmarking Agent Capabilities in Ultra Long-Horizon Scenarios"
+  ],
+  "peer_reviewed": {
+   "W7204016057": true,
+   "W4416830533": false
+  },
+  "cited_by": {
+   "W7204016057": 0,
+   "W4416830533": 0
+  }
+ }
+]

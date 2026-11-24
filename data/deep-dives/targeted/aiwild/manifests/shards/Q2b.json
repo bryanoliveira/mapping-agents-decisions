@@ -1,0 +1,104 @@
+{
+ "question": "Q2",
+ "title": "Where the map is *contested*, does anyone measure the alternatives against each other?",
+ "decisions": [
+  "D-0501",
+  "D-0504",
+  "D-0520",
+  "D-0598",
+  "D-0566"
+ ],
+ "mode": "all",
+ "n_works_carrying": 73,
+ "n_oa": 10,
+ "n_readable": 9,
+ "unreadable": [
+  {
+   "id": "W7136075696",
+   "title": "Real User Instruction: Black-Box Instruction Authentication Middleware Against Indirect Prompt Injection",
+   "why": "FAIL HTTPError"
+  }
+ ],
+ "works": [
+  {
+   "id": "W4415332657",
+   "title": "PSG-Agent: Personality-Aware Safety Guardrail for LLM-based Agents",
+   "date": "2025-09-28",
+   "cites": 0,
+   "type": "preprint",
+   "words": 13168,
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415332657.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p01.L0001-0442.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p02.L0443-1064.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p03.L1065-1835.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p04.L1836-2003.txt"
+   ]
+  },
+  {
+   "id": "W7167088649",
+   "title": "Intent-Based Security: Replacing Identity-Centric Trust in Autonomous AI Agentic Systems",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "article",
+   "words": 5672,
+   "decisions": [
+    [
+     "D-0520",
+     "How is the trust and safety of agent actions verified or governed?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7167088649.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7167088649/W7167088649.p01.L0001-0361.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7167088649/W7167088649.p02.L0362-0516.txt"
+   ]
+  },
+  {
+   "id": "W7166348404",
+   "title": "Electronic Governance Controls for AI-Enabled Agentic Large Language Models in Digital Government (Compliance-by-Design and Evidence-Linked Evaluation)",
+   "date": "2026-06-20",
+   "cites": 0,
+   "type": "article",
+   "words": 9265,
+   "decisions": [
+    [
+     "D-0520",
+     "How is the trust and safety of agent actions verified or governed?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7166348404.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p01.L0001-0441.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p02.L0442-0923.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p03.L0924-1284.txt"
+   ]
+  },
+  {
+   "id": "W7170093703",
+   "title": "TRACER-AI: A Multi-Layer Explainable Framework for Prompt Injection, Agent Goal Hijacking, and Tool Misuse Detection in Agentic AI Systems",
+   "date": "2026-07-22",
+   "cites": 0,
+   "type": "article",
+   "words": 6168,
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7170093703.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7170093703/W7170093703.p01.L0001-0433.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7170093703/W7170093703.p02.L0434-0640.txt"
+   ]
+  }
+ ],
+ "shard": "b"
+}

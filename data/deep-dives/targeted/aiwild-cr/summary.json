@@ -1,0 +1,4205 @@
+{
+ "maps": {
+  "all": {
+   "original": {
+    "thin": 371,
+    "contested": 226,
+    "open": 317,
+    "settled": 227
+   },
+   "exact": {
+    "thin": 371,
+    "contested": 226,
+    "open": 317,
+    "settled": 227
+   },
+   "merged": {
+    "thin": 371,
+    "contested": 219,
+    "open": 312,
+    "settled": 239
+   },
+   "changed_exact": [],
+   "changed_merged": [
+    "D-0135",
+    "D-0174",
+    "D-0234",
+    "D-0235",
+    "D-0238",
+    "D-0281",
+    "D-0338",
+    "D-0504",
+    "D-0623",
+    "D-0690",
+    "D-0802",
+    "D-0892",
+    "D-0920",
+    "D-0943",
+    "D-0982"
+   ],
+   "judged_with_merge": 137,
+   "double_counted_works": 188
+  },
+  "safety": {
+   "original": {
+    "open": 59,
+    "thin": 64,
+    "settled": 47,
+    "contested": 42
+   },
+   "exact": {
+    "open": 59,
+    "thin": 64,
+    "settled": 47,
+    "contested": 42
+   },
+   "merged": {
+    "open": 59,
+    "thin": 64,
+    "settled": 48,
+    "contested": 41
+   },
+   "changed_exact": [],
+   "changed_merged": [
+    "D-0504"
+   ],
+   "judged_with_merge": 18,
+   "double_counted_works": 36
+  }
+ },
+ "census": {
+  "positions": 49,
+  "evidence": {
+   "measured-with-control": 33,
+   "asserted": 7,
+   "measured-no-control": 9
+  },
+  "confirmed_positions": 39,
+  "confirmed_evidence": {
+   "measured-with-control": 27,
+   "asserted": 5,
+   "measured-no-control": 7
+  },
+  "failed_records": [
+   "W4391800306|Q4",
+   "W4393300635|Q4",
+   "W4414970489|Q3",
+   "W4415275309|Q4",
+   "W4415972402|Q3",
+   "W4416037886|Q1",
+   "W4416056217|Q3",
+   "W7164323515|Q2",
+   "W7165646966|Q2",
+   "W7166886473|Q3"
+  ],
+  "per_decision": {
+   "D-0434": {
+    "positions": 2,
+    "evidence": {
+     "measured-with-control": 1,
+     "asserted": 1
+    },
+    "confirmed": 2,
+    "confirmed_evidence": {
+     "measured-with-control": 1,
+     "asserted": 1
+    }
+   },
+   "D-0501": {
+    "positions": 5,
+    "evidence": {
+     "measured-with-control": 5
+    },
+    "confirmed": 5,
+    "confirmed_evidence": {
+     "measured-with-control": 5
+    }
+   },
+   "D-0504": {
+    "positions": 1,
+    "evidence": {
+     "measured-with-control": 1
+    },
+    "confirmed": 0,
+    "confirmed_evidence": {}
+   },
+   "D-0507": {
+    "positions": 6,
+    "evidence": {
+     "measured-with-control": 2,
+     "asserted": 2,
+     "measured-no-control": 2
+    },
+    "confirmed": 4,
+    "confirmed_evidence": {
+     "measured-with-control": 2,
+     "measured-no-control": 2
+    }
+   },
+   "D-0508": {
+    "positions": 1,
+    "evidence": {
+     "measured-with-control": 1
+    },
+    "confirmed": 0,
+    "confirmed_evidence": {}
+   },
+   "D-0520": {
+    "positions": 2,
+    "evidence": {
+     "measured-with-control": 1,
+     "asserted": 1
+    },
+    "confirmed": 2,
+    "confirmed_evidence": {
+     "measured-with-control": 1,
+     "asserted": 1
+    }
+   },
+   "D-0522": {
+    "positions": 2,
+    "evidence": {
+     "measured-with-control": 2
+    },
+    "confirmed": 2,
+    "confirmed_evidence": {
+     "measured-with-control": 2
+    }
+   },
+   "D-0533": {
+    "positions": 1,
+    "evidence": {
+     "measured-with-control": 1
+    },
+    "confirmed": 1,
+    "confirmed_evidence": {
+     "measured-with-control": 1
+    }
+   },
+   "D-0536": {
+    "positions": 1,
+    "evidence": {
+     "measured-no-control": 1
+    },
+    "confirmed": 1,
+    "confirmed_evidence": {
+     "measured-no-control": 1
+    }
+   },
+   "D-0540": {
+    "positions": 5,
+    "evidence": {
+     "measured-with-control": 4,
+     "measured-no-control": 1
+    },
+    "confirmed": 4,
+    "confirmed_evidence": {
+     "measured-with-control": 4
+    }
+   },
+   "D-0547": {
+    "positions": 3,
+    "evidence": {
+     "measured-with-control": 3
+    },
+    "confirmed": 2,
+    "confirmed_evidence": {
+     "measured-with-control": 2
+    }
+   },
+   "D-0566": {
+    "positions": 1,
+    "evidence": {
+     "measured-with-control": 1
+    },
+    "confirmed": 1,
+    "confirmed_evidence": {
+     "measured-with-control": 1
+    }
+   },
+   "D-0598": {
+    "positions": 1,
+    "evidence": {
+     "measured-with-control": 1
+    },
+    "confirmed": 0,
+    "confirmed_evidence": {}
+   },
+   "D-0996": {
+    "positions": 18,
+    "evidence": {
+     "measured-no-control": 5,
+     "measured-with-control": 10,
+     "asserted": 3
+    },
+    "confirmed": 15,
+    "confirmed_evidence": {
+     "measured-no-control": 4,
+     "measured-with-control": 8,
+     "asserted": 3
+    }
+   }
+  },
+  "control_target": {
+   "other-variable": 11,
+   "option-vs-none": 12,
+   "head-to-head": 10
+  },
+  "control_target_confirmed": {
+   "other-variable": 9,
+   "option-vs-none": 9,
+   "head-to-head": 9
+  },
+  "control_target_by_decision": {
+   "D-0540": {
+    "other-variable": 1,
+    "option-vs-none": 3
+   },
+   "D-0533": {
+    "option-vs-none": 1
+   },
+   "D-0522": {
+    "other-variable": 2
+   },
+   "D-0434": {
+    "head-to-head": 1
+   },
+   "D-0501": {
+    "head-to-head": 4,
+    "option-vs-none": 1
+   },
+   "D-0566": {
+    "option-vs-none": 1
+   },
+   "D-0598": {
+    "option-vs-none": 1
+   },
+   "D-0504": {
+    "option-vs-none": 1
+   },
+   "D-0520": {
+    "head-to-head": 1
+   },
+   "D-0507": {
+    "other-variable": 1,
+    "option-vs-none": 1
+   },
+   "D-0547": {
+    "head-to-head": 2,
+    "option-vs-none": 1
+   },
+   "D-0508": {
+    "option-vs-none": 1
+   },
+   "D-0996": {
+    "other-variable": 7,
+    "head-to-head": 2,
+    "option-vs-none": 1
+   }
+  },
+  "second_reader": {
+   "positions_compared": 49,
+   "evidence_kappa": [
+    0.658,
+    49,
+    0.816
+   ],
+   "placement_kappa": [
+    0.672,
+    49,
+    0.878
+   ],
+   "evidence_confusion": {
+    "measured-with-control -> measured-with-control": 29,
+    "asserted -> asserted": 7,
+    "measured-no-control -> measured-no-control": 4,
+    "measured-with-control -> measured-no-control": 3,
+    "measured-no-control -> asserted": 5,
+    "measured-with-control -> asserted": 1
+   }
+  },
+  "extended": {
+   "arxiv_records": 79,
+   "arxiv_works": 78,
+   "arxiv_extra_positions": 0,
+   "wrong_text": [],
+   "all": {
+    "positions": 130,
+    "works": 122,
+    "evidence": {
+     "measured-with-control": 86,
+     "asserted": 28,
+     "measured-no-control": 16
+    },
+    "control_target": {
+     "other-variable": 17,
+     "option-vs-none": 26,
+     "head-to-head": 43
+    },
+    "cost_any": 83
+   },
+   "confirmed": {
+    "positions": 102,
+    "works": 95,
+    "evidence": {
+     "measured-with-control": 70,
+     "asserted": 19,
+     "measured-no-control": 13
+    },
+    "control_target": {
+     "other-variable": 15,
+     "option-vs-none": 20,
+     "head-to-head": 35
+    },
+    "cost_any": 68
+   },
+   "failed_records": 28,
+   "records": 127,
+   "questions": {
+    "Q1": {
+     "carrying": 61,
+     "oa": 11,
+     "oa_read": 11,
+     "remaining": 50,
+     "arxiv": 22,
+     "arxiv_readable": 22,
+     "all": {
+      "positions": 33,
+      "works": 33,
+      "evidence": {
+       "measured-with-control": 25,
+       "asserted": 5,
+       "measured-no-control": 3
+      },
+      "control_target": {
+       "other-variable": 7,
+       "option-vs-none": 7,
+       "head-to-head": 11
+      },
+      "cost_any": 18
+     },
+     "confirmed": {
+      "positions": 27,
+      "works": 27,
+      "evidence": {
+       "measured-with-control": 22,
+       "asserted": 3,
+       "measured-no-control": 2
+      },
+      "control_target": {
+       "other-variable": 7,
+       "option-vs-none": 7,
+       "head-to-head": 8
+      },
+      "cost_any": 15
+     }
+    },
+    "Q2": {
+     "carrying": 73,
+     "oa": 10,
+     "oa_read": 9,
+     "remaining": 64,
+     "arxiv": 36,
+     "arxiv_readable": 36,
+     "all": {
+      "positions": 48,
+      "works": 45,
+      "evidence": {
+       "measured-with-control": 34,
+       "asserted": 10,
+       "measured-no-control": 4
+      },
+      "control_target": {
+       "head-to-head": 21,
+       "option-vs-none": 11,
+       "other-variable": 2
+      },
+      "cost_any": 36
+     },
+     "confirmed": {
+      "positions": 37,
+      "works": 34,
+      "evidence": {
+       "measured-with-control": 26,
+       "asserted": 7,
+       "measured-no-control": 4
+      },
+      "control_target": {
+       "head-to-head": 18,
+       "option-vs-none": 6,
+       "other-variable": 2
+      },
+      "cost_any": 30
+     }
+    },
+    "Q3": {
+     "carrying": 40,
+     "oa": 11,
+     "oa_read": 10,
+     "remaining": 30,
+     "arxiv": 14,
+     "arxiv_readable": 14,
+     "all": {
+      "positions": 24,
+      "works": 24,
+      "evidence": {
+       "measured-with-control": 15,
+       "asserted": 6,
+       "measured-no-control": 3
+      },
+      "control_target": {
+       "other-variable": 1,
+       "head-to-head": 7,
+       "option-vs-none": 7
+      },
+      "cost_any": 16
+     },
+     "confirmed": {
+      "positions": 19,
+      "works": 19,
+      "evidence": {
+       "measured-with-control": 13,
+       "measured-no-control": 3,
+       "asserted": 3
+      },
+      "control_target": {
+       "other-variable": 1,
+       "head-to-head": 6,
+       "option-vs-none": 6
+      },
+      "cost_any": 14
+     }
+    },
+    "Q4": {
+     "carrying": 62,
+     "oa": 21,
+     "oa_read": 18,
+     "remaining": 44,
+     "arxiv": 7,
+     "arxiv_readable": 7,
+     "all": {
+      "positions": 25,
+      "works": 25,
+      "evidence": {
+       "measured-no-control": 6,
+       "measured-with-control": 12,
+       "asserted": 7
+      },
+      "control_target": {
+       "other-variable": 7,
+       "head-to-head": 4,
+       "option-vs-none": 1
+      },
+      "cost_any": 13
+     },
+     "confirmed": {
+      "positions": 19,
+      "works": 19,
+      "evidence": {
+       "measured-no-control": 4,
+       "measured-with-control": 9,
+       "asserted": 6
+      },
+      "control_target": {
+       "other-variable": 5,
+       "head-to-head": 3,
+       "option-vs-none": 1
+      },
+      "cost_any": 9
+     }
+    }
+   },
+   "decisions": {
+    "D-0434": {
+     "all": {
+      "positions": 6,
+      "works": 6,
+      "evidence": {
+       "measured-with-control": 3,
+       "asserted": 2,
+       "measured-no-control": 1
+      },
+      "control_target": {
+       "head-to-head": 2,
+       "option-vs-none": 1
+      },
+      "cost_any": 4
+     },
+     "confirmed": {
+      "positions": 4,
+      "works": 4,
+      "evidence": {
+       "measured-with-control": 2,
+       "asserted": 1,
+       "measured-no-control": 1
+      },
+      "control_target": {
+       "head-to-head": 1,
+       "option-vs-none": 1
+      },
+      "cost_any": 3
+     },
+     "arxiv_positions": 4
+    },
+    "D-0501": {
+     "all": {
+      "positions": 24,
+      "works": 24,
+      "evidence": {
+       "measured-with-control": 17,
+       "asserted": 5,
+       "measured-no-control": 2
+      },
+      "control_target": {
+       "head-to-head": 11,
+       "option-vs-none": 4,
+       "other-variable": 2
+      },
+      "cost_any": 19
+     },
+     "confirmed": {
+      "positions": 20,
+      "works": 20,
+      "evidence": {
+       "measured-with-control": 15,
+       "asserted": 3,
+       "measured-no-control": 2
+      },
+      "control_target": {
+       "head-to-head": 10,
+       "option-vs-none": 3,
+       "other-variable": 2
+      },
+      "cost_any": 17
+     },
+     "arxiv_positions": 19
+    },
+    "D-0502": {
+     "all": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 2
+      },
+      "control_target": {
+       "head-to-head": 2
+      },
+      "cost_any": 2
+     },
+     "confirmed": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 2
+      },
+      "control_target": {
+       "head-to-head": 2
+      },
+      "cost_any": 2
+     },
+     "arxiv_positions": 2
+    },
+    "D-0504": {
+     "all": {
+      "positions": 9,
+      "works": 9,
+      "evidence": {
+       "measured-with-control": 3,
+       "asserted": 4,
+       "measured-no-control": 2
+      },
+      "control_target": {
+       "option-vs-none": 2,
+       "head-to-head": 1
+      },
+      "cost_any": 4
+     },
+     "confirmed": {
+      "positions": 6,
+      "works": 6,
+      "evidence": {
+       "asserted": 3,
+       "measured-with-control": 1,
+       "measured-no-control": 2
+      },
+      "control_target": {
+       "head-to-head": 1
+      },
+      "cost_any": 3
+     },
+     "arxiv_positions": 8
+    },
+    "D-0507": {
+     "all": {
+      "positions": 16,
+      "works": 16,
+      "evidence": {
+       "measured-with-control": 9,
+       "asserted": 5,
+       "measured-no-control": 2
+      },
+      "control_target": {
+       "other-variable": 1,
+       "option-vs-none": 5,
+       "head-to-head": 3
+      },
+      "cost_any": 9
+     },
+     "confirmed": {
+      "positions": 14,
+      "works": 14,
+      "evidence": {
+       "measured-with-control": 9,
+       "measured-no-control": 2,
+       "asserted": 3
+      },
+      "control_target": {
+       "other-variable": 1,
+       "option-vs-none": 5,
+       "head-to-head": 3
+      },
+      "cost_any": 9
+     },
+     "arxiv_positions": 10
+    },
+    "D-0508": {
+     "all": {
+      "positions": 3,
+      "works": 3,
+      "evidence": {
+       "measured-with-control": 2,
+       "measured-no-control": 1
+      },
+      "control_target": {
+       "option-vs-none": 1,
+       "head-to-head": 1
+      },
+      "cost_any": 3
+     },
+     "confirmed": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 1,
+       "measured-no-control": 1
+      },
+      "control_target": {
+       "head-to-head": 1
+      },
+      "cost_any": 2
+     },
+     "arxiv_positions": 2
+    },
+    "D-0520": {
+     "all": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 1,
+       "asserted": 1
+      },
+      "control_target": {
+       "head-to-head": 1
+      },
+      "cost_any": 1
+     },
+     "confirmed": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 1,
+       "asserted": 1
+      },
+      "control_target": {
+       "head-to-head": 1
+      },
+      "cost_any": 1
+     },
+     "arxiv_positions": 0
+    },
+    "D-0522": {
+     "all": {
+      "positions": 7,
+      "works": 7,
+      "evidence": {
+       "measured-with-control": 7
+      },
+      "control_target": {
+       "other-variable": 4,
+       "head-to-head": 3
+      },
+      "cost_any": 3
+     },
+     "confirmed": {
+      "positions": 6,
+      "works": 6,
+      "evidence": {
+       "measured-with-control": 6
+      },
+      "control_target": {
+       "other-variable": 4,
+       "head-to-head": 2
+      },
+      "cost_any": 2
+     },
+     "arxiv_positions": 5
+    },
+    "D-0533": {
+     "all": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 2
+      },
+      "control_target": {
+       "option-vs-none": 2
+      },
+      "cost_any": 1
+     },
+     "confirmed": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 2
+      },
+      "control_target": {
+       "option-vs-none": 2
+      },
+      "cost_any": 1
+     },
+     "arxiv_positions": 1
+    },
+    "D-0536": {
+     "all": {
+      "positions": 5,
+      "works": 5,
+      "evidence": {
+       "measured-no-control": 1,
+       "measured-with-control": 3,
+       "asserted": 1
+      },
+      "control_target": {
+       "option-vs-none": 1,
+       "head-to-head": 2
+      },
+      "cost_any": 4
+     },
+     "confirmed": {
+      "positions": 4,
+      "works": 4,
+      "evidence": {
+       "measured-no-control": 1,
+       "measured-with-control": 2,
+       "asserted": 1
+      },
+      "control_target": {
+       "option-vs-none": 1,
+       "head-to-head": 1
+      },
+      "cost_any": 3
+     },
+     "arxiv_positions": 4
+    },
+    "D-0540": {
+     "all": {
+      "positions": 8,
+      "works": 8,
+      "evidence": {
+       "measured-with-control": 6,
+       "measured-no-control": 1,
+       "asserted": 1
+      },
+      "control_target": {
+       "other-variable": 3,
+       "option-vs-none": 3
+      },
+      "cost_any": 2
+     },
+     "confirmed": {
+      "positions": 7,
+      "works": 7,
+      "evidence": {
+       "measured-with-control": 6,
+       "asserted": 1
+      },
+      "control_target": {
+       "other-variable": 3,
+       "option-vs-none": 3
+      },
+      "cost_any": 2
+     },
+     "arxiv_positions": 3
+    },
+    "D-0547": {
+     "all": {
+      "positions": 5,
+      "works": 5,
+      "evidence": {
+       "measured-with-control": 4,
+       "asserted": 1
+      },
+      "control_target": {
+       "head-to-head": 3,
+       "option-vs-none": 1
+      },
+      "cost_any": 4
+     },
+     "confirmed": {
+      "positions": 3,
+      "works": 3,
+      "evidence": {
+       "measured-with-control": 3
+      },
+      "control_target": {
+       "head-to-head": 2,
+       "option-vs-none": 1
+      },
+      "cost_any": 3
+     },
+     "arxiv_positions": 2
+    },
+    "D-0566": {
+     "all": {
+      "positions": 6,
+      "works": 6,
+      "evidence": {
+       "measured-with-control": 6
+      },
+      "control_target": {
+       "option-vs-none": 3,
+       "head-to-head": 3
+      },
+      "cost_any": 6
+     },
+     "confirmed": {
+      "positions": 5,
+      "works": 5,
+      "evidence": {
+       "measured-with-control": 5
+      },
+      "control_target": {
+       "option-vs-none": 2,
+       "head-to-head": 3
+      },
+      "cost_any": 5
+     },
+     "arxiv_positions": 5
+    },
+    "D-0575": {
+     "all": {
+      "positions": 3,
+      "works": 3,
+      "evidence": {
+       "asserted": 1,
+       "measured-with-control": 2
+      },
+      "control_target": {
+       "head-to-head": 2
+      },
+      "cost_any": 2
+     },
+     "confirmed": {
+      "positions": 2,
+      "works": 2,
+      "evidence": {
+       "measured-with-control": 2
+      },
+      "control_target": {
+       "head-to-head": 2
+      },
+      "cost_any": 2
+     },
+     "arxiv_positions": 3
+    },
+    "D-0598": {
+     "all": {
+      "positions": 7,
+      "works": 7,
+      "evidence": {
+       "measured-with-control": 7
+      },
+      "control_target": {
+       "option-vs-none": 2,
+       "head-to-head": 5
+      },
+      "cost_any": 6
+     },
+     "confirmed": {
+      "positions": 4,
+      "works": 4,
+      "evidence": {
+       "measured-with-control": 4
+      },
+      "control_target": {
+       "option-vs-none": 1,
+       "head-to-head": 3
+      },
+      "cost_any": 4
+     },
+     "arxiv_positions": 6
+    },
+    "D-0996": {
+     "all": {
+      "positions": 25,
+      "works": 25,
+      "evidence": {
+       "measured-no-control": 6,
+       "measured-with-control": 12,
+       "asserted": 7
+      },
+      "control_target": {
+       "other-variable": 7,
+       "head-to-head": 4,
+       "option-vs-none": 1
+      },
+      "cost_any": 13
+     },
+     "confirmed": {
+      "positions": 19,
+      "works": 19,
+      "evidence": {
+       "measured-no-control": 4,
+       "measured-with-control": 9,
+       "asserted": 6
+      },
+      "control_target": {
+       "other-variable": 5,
+       "head-to-head": 3,
+       "option-vs-none": 1
+      },
+      "cost_any": 9
+     },
+     "arxiv_positions": 7
+    }
+   }
+  }
+ },
+ "thresholds_safety": {
+  "declared": {
+   "open": 59,
+   "contested": 42,
+   "settled": 47,
+   "thin": 64
+  },
+  "s0.6": {
+   "open": 63,
+   "contested": 51,
+   "settled": 34,
+   "thin": 64
+  },
+  "s0.7": {
+   "open": 63,
+   "contested": 73,
+   "settled": 12,
+   "thin": 64
+  },
+  "s0.8": {
+   "open": 64,
+   "contested": 79,
+   "settled": 5,
+   "thin": 64
+  },
+  "c0.2": {
+   "open": 46,
+   "contested": 55,
+   "settled": 47,
+   "thin": 64
+  },
+  "c0.3": {
+   "open": 75,
+   "contested": 26,
+   "settled": 47,
+   "thin": 64
+  },
+  "w5": {
+   "open": 59,
+   "contested": 12,
+   "settled": 18,
+   "thin": 123
+  },
+  "w10": {
+   "open": 37,
+   "contested": 3,
+   "settled": 4,
+   "thin": 168
+  }
+ },
+ "overlap_safety": {
+  "clusters": 28,
+  "decisions_in_clusters": 84,
+  "collapsed_count": 156,
+  "collapsed": {
+   "thin": 55,
+   "open": 43,
+   "settled": 31,
+   "contested": 27
+  },
+  "clusters_with_mixed_status": 21
+ },
+ "decisions": {
+  "D-0428": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0429": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0430": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0431": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0432": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 6,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0433": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 17,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 13,
+   "rows_merged": 13,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0434": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    3
+   ]
+  },
+  "D-0435": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0436": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0437": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0438": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 9,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 9,
+   "rows_merged": 9,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0439": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0440": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0441": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0442": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 27,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 12,
+   "rows_merged": 12,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    4
+   ]
+  },
+  "D-0443": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0444": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 21,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 7,
+   "rows_merged": 7,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    2
+   ]
+  },
+  "D-0445": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0446": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0447": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0448": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0449": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0450": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-0451": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-0452": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0453": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 6,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0454": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0455": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0456": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0457": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0458": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0459": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0460": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0461": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0462": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0463": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0464": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0465": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3
+   ]
+  },
+  "D-0466": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0467": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0468": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0469": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0470": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0471": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0472": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0473": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0474": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0475": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0476": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 17,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 12,
+   "rows_merged": 12,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0477": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0478": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0479": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 29,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 22,
+   "rows_merged": 18,
+   "judged": true,
+   "double_counted": 4,
+   "top_merged": [
+    7,
+    3
+   ]
+  },
+  "D-0480": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0481": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0482": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0483": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0484": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0485": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0486": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 22,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 25,
+   "rows_merged": 24,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0487": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0488": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 14,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 17,
+   "rows_merged": 17,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0489": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0490": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 23,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 27,
+   "rows_merged": 27,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0491": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0492": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-0493": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0494": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0495": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 3,
+   "judged": true,
+   "double_counted": 1,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0496": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0497": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0498": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0499": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 7,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0500": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 13,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 9,
+   "rows_merged": 8,
+   "judged": true,
+   "double_counted": 1,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0501": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 39,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 14,
+   "rows_merged": 12,
+   "judged": true,
+   "double_counted": 15,
+   "top_merged": [
+    15,
+    11
+   ]
+  },
+  "D-0502": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 7,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    1
+   ]
+  },
+  "D-0503": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 7,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    3
+   ]
+  },
+  "D-0504": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 13,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 2,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    11,
+    2
+   ]
+  },
+  "D-0505": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0506": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 17,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 12,
+   "rows_merged": 10,
+   "judged": true,
+   "double_counted": 1,
+   "top_merged": [
+    4,
+    3
+   ]
+  },
+  "D-0507": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 169,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 28,
+   "rows_merged": 26,
+   "judged": true,
+   "double_counted": 8,
+   "top_merged": [
+    31,
+    25
+   ]
+  },
+  "D-0508": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 138,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 89,
+   "rows_merged": 84,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    8,
+    7
+   ]
+  },
+  "D-0509": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 13,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 10,
+   "rows_merged": 10,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0510": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 7,
+   "rows_merged": 7,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0511": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0512": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-0513": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0514": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0515": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-0516": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 11,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 9,
+   "rows_merged": 9,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0517": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 6,
+   "rows_merged": 5,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    2
+   ]
+  },
+  "D-0518": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 6,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    2
+   ]
+  },
+  "D-0519": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0520": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 9,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    3
+   ]
+  },
+  "D-0521": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 7,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0522": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    5
+   ]
+  },
+  "D-0523": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0524": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0525": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 1,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    3
+   ]
+  },
+  "D-0526": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0527": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 19,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 12,
+   "rows_merged": 12,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    3
+   ]
+  },
+  "D-0528": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0529": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0530": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0531": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0532": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0533": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0534": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 7,
+   "rows_merged": 7,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0535": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 14,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 10,
+   "rows_merged": 10,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0536": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 9,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 4,
+   "rows_merged": 2,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    5
+   ]
+  },
+  "D-0537": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 142,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 41,
+   "rows_merged": 39,
+   "judged": true,
+   "double_counted": 0,
+   "top_merged": [
+    25,
+    15
+   ]
+  },
+  "D-0538": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0539": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 22,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 11,
+   "rows_merged": 11,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    3
+   ]
+  },
+  "D-0540": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 12,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 7,
+   "rows_merged": 7,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    7,
+    2
+   ]
+  },
+  "D-0541": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0542": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 7,
+   "rows_merged": 7,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0543": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 7,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0544": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0545": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0546": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 11,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 10,
+   "rows_merged": 10,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0547": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 76,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 36,
+   "rows_merged": 36,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    8,
+    7
+   ]
+  },
+  "D-0548": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0549": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0550": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0551": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0552": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0553": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0554": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0555": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0556": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0557": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0558": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0559": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0560": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0561": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 6,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0562": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 6,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0563": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0564": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0565": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-0566": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 7,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 3,
+   "judged": true,
+   "double_counted": 1,
+   "top_merged": [
+    3,
+    2
+   ]
+  },
+  "D-0567": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0568": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0569": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0570": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 15,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 13,
+   "rows_merged": 13,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0571": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    4
+   ]
+  },
+  "D-0572": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0573": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0574": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-0575": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    4
+   ]
+  },
+  "D-0576": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    1
+   ]
+  },
+  "D-0577": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0578": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 10,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 11,
+   "rows_merged": 11,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0579": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 7,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    3
+   ]
+  },
+  "D-0580": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0581": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0582": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0583": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0584": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0585": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 32,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 14,
+   "rows_merged": 13,
+   "judged": true,
+   "double_counted": 1,
+   "top_merged": [
+    5,
+    2
+   ]
+  },
+  "D-0586": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0587": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0588": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 9,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    2
+   ]
+  },
+  "D-0589": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 7,
+   "rows_merged": 7,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    2
+   ]
+  },
+  "D-0590": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0591": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0592": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 6,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0593": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0594": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0595": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    2
+   ]
+  },
+  "D-0596": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0597": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0598": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 9,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    4
+   ]
+  },
+  "D-0599": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0600": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0601": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0602": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0603": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0604": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0605": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0606": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-0607": {
+   "theme": "Safety, Security, and Compliance",
+   "works": 8,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    4,
+    3
+   ]
+  },
+  "D-0987": {
+   "theme": "Human Oversight and Interaction",
+   "works": 7,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 6,
+   "rows_merged": 6,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0988": {
+   "theme": "Human Oversight and Interaction",
+   "works": 5,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0989": {
+   "theme": "Human Oversight and Interaction",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0990": {
+   "theme": "Human Oversight and Interaction",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0991": {
+   "theme": "Human Oversight and Interaction",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0992": {
+   "theme": "Human Oversight and Interaction",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0993": {
+   "theme": "Human Oversight and Interaction",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-0994": {
+   "theme": "Human Oversight and Interaction",
+   "works": 18,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 9,
+   "rows_merged": 9,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    2
+   ]
+  },
+  "D-0995": {
+   "theme": "Human Oversight and Interaction",
+   "works": 13,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    5
+   ]
+  },
+  "D-0996": {
+   "theme": "Human Oversight and Interaction",
+   "works": 138,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 26,
+   "rows_merged": 25,
+   "judged": true,
+   "double_counted": 3,
+   "top_merged": [
+    39,
+    16
+   ]
+  },
+  "D-0997": {
+   "theme": "Human Oversight and Interaction",
+   "works": 9,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0998": {
+   "theme": "Human Oversight and Interaction",
+   "works": 2,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-0999": {
+   "theme": "Human Oversight and Interaction",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-1000": {
+   "theme": "Human Oversight and Interaction",
+   "works": 19,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 12,
+   "rows_merged": 12,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    3
+   ]
+  },
+  "D-1001": {
+   "theme": "Human Oversight and Interaction",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-1002": {
+   "theme": "Human Oversight and Interaction",
+   "works": 35,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 20,
+   "rows_merged": 20,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    6
+   ]
+  },
+  "D-1003": {
+   "theme": "Human Oversight and Interaction",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-1004": {
+   "theme": "Human Oversight and Interaction",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    1
+   ]
+  },
+  "D-1005": {
+   "theme": "Human Oversight and Interaction",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 1,
+   "rows_merged": 1,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1
+   ]
+  },
+  "D-1006": {
+   "theme": "Human Oversight and Interaction",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-1007": {
+   "theme": "Output Validation and Safety",
+   "works": 21,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 11,
+   "rows_merged": 11,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    4
+   ]
+  },
+  "D-1008": {
+   "theme": "Output Validation and Safety",
+   "works": 17,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    17,
+    3
+   ]
+  },
+  "D-1009": {
+   "theme": "Output Validation and Safety",
+   "works": 21,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 18,
+   "rows_merged": 18,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    3,
+    3
+   ]
+  },
+  "D-1010": {
+   "theme": "Output Validation and Safety",
+   "works": 22,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 8,
+   "rows_merged": 8,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    6,
+    4
+   ]
+  },
+  "D-1011": {
+   "theme": "Output Validation and Safety",
+   "works": 3,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-1012": {
+   "theme": "Output Validation and Safety",
+   "works": 1,
+   "original": "thin",
+   "exact": "thin",
+   "merged": "thin",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-1013": {
+   "theme": "Output Validation and Safety",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 5,
+   "rows_merged": 5,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-1014": {
+   "theme": "Output Validation and Safety",
+   "works": 27,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 18,
+   "rows_merged": 17,
+   "judged": true,
+   "double_counted": 1,
+   "top_merged": [
+    6,
+    4
+   ]
+  },
+  "D-1015": {
+   "theme": "Output Validation and Safety",
+   "works": 3,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 2,
+   "rows_merged": 2,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-1016": {
+   "theme": "Output Validation and Safety",
+   "works": 4,
+   "original": "contested",
+   "exact": "contested",
+   "merged": "contested",
+   "rows": 4,
+   "rows_merged": 4,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    1,
+    1
+   ]
+  },
+  "D-1017": {
+   "theme": "Output Validation and Safety",
+   "works": 4,
+   "original": "settled",
+   "exact": "settled",
+   "merged": "settled",
+   "rows": 3,
+   "rows_merged": 3,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    2,
+    1
+   ]
+  },
+  "D-1018": {
+   "theme": "Output Validation and Safety",
+   "works": 28,
+   "original": "open",
+   "exact": "open",
+   "merged": "open",
+   "rows": 20,
+   "rows_merged": 20,
+   "judged": false,
+   "double_counted": 0,
+   "top_merged": [
+    5,
+    4
+   ]
+  }
+ }
+}

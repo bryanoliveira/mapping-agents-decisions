@@ -1,0 +1,156 @@
+{"decision_id": "D-0336", "groups": [], "note": ""}
+{"decision_id": "D-0623", "groups": [[0, 4]], "note": "Both use synthetic or code-driven simulated environments."}
+{"decision_id": "D-0682", "groups": [], "note": ""}
+{"decision_id": "D-0762", "groups": [], "note": ""}
+{"decision_id": "D-0942", "groups": [], "note": ""}
+{"decision_id": "D-0261", "groups": [[1, 23], [9, 26]], "note": "Majority voting; structured data exchange between agents."}
+{"decision_id": "D-0143", "groups": [], "note": ""}
+{"decision_id": "D-0188", "groups": [[10, 20], [11, 19], [13, 24], [14, 26], [5, 21], [6, 23]], "note": "Deterministic governance or symbolic guidance; decomposition into specialized sub-agents; injected mechanistic causal chains; diverse-style multi-agent deliberation; multi-stage funnels; tree search as shared cognition layer."}
+{"decision_id": "D-0218", "groups": [[1, 10]], "note": "Dynamic runtime decomposition that adapts to the task."}
+{"decision_id": "D-0949", "groups": [[12, 21, 25]], "note": "Training-free prompting with no fine-tuning."}
+{"decision_id": "D-0371", "groups": [], "note": ""}
+{"decision_id": "D-0060", "groups": [], "note": ""}
+{"decision_id": "D-0726", "groups": [], "note": ""}
+{"decision_id": "D-0105", "groups": [[2, 26]], "note": "Cross-stage context propagation."}
+{"decision_id": "D-0745", "groups": [], "note": ""}
+{"decision_id": "D-0667", "groups": [], "note": ""}
+{"decision_id": "D-0405", "groups": [[4, 21], [18, 19]], "note": "Multi-agent orchestration layer for query translation; single agent with no distinct roles."}
+{"decision_id": "D-0219", "groups": [[0, 11]], "note": "Orchestrator decomposes and assigns sub-problems to specialized agents."}
+{"decision_id": "D-0036", "groups": [], "note": ""}
+{"decision_id": "D-0244", "groups": [], "note": ""}
+{"decision_id": "D-0658", "groups": [], "note": ""}
+{"decision_id": "D-0012", "groups": [[1, 4], [0, 3]], "note": "Knowledge graph structure; vector store embeddings."}
+{"decision_id": "D-0402", "groups": [[0, 8], [5, 14]], "note": "Static specialized domain/functional agent roles; single generalist model."}
+{"decision_id": "D-0930", "groups": [[0, 1]], "note": "Automatic joint optimization of prompts and orchestration graph."}
+{"decision_id": "D-0750", "groups": [[1, 18, 23]], "note": "MCP as the standardized integration layer."}
+{"decision_id": "D-0904", "groups": [], "note": ""}
+{"decision_id": "D-0323", "groups": [], "note": ""}
+{"decision_id": "D-0771", "groups": [], "note": ""}
+{"decision_id": "D-0621", "groups": [], "note": ""}
+{"decision_id": "D-0820", "groups": [[0, 1]], "note": "Static behavior with no runtime adaptation."}
+{"decision_id": "D-0774", "groups": [], "note": ""}
+{"decision_id": "D-0365", "groups": [], "note": ""}
+{"decision_id": "D-0769", "groups": [], "note": ""}
+{"decision_id": "D-1043", "groups": [[0, 4]], "note": "Large and small model mix allocated by sub-task."}
+{"decision_id": "D-0287", "groups": [[1, 6]], "note": "Sequential role-based linear pipeline topology."}
+{"decision_id": "D-0375", "groups": [], "note": ""}
+{"decision_id": "D-0023", "groups": [], "note": ""}
+{"decision_id": "D-0743", "groups": [], "note": ""}
+{"decision_id": "D-0229", "groups": [[4, 18], [16, 21]], "note": "Auxiliary deterministic models or tools as callable components; no domain-specific integration."}
+{"decision_id": "D-0102", "groups": [], "note": ""}
+{"decision_id": "D-0925", "groups": [], "note": ""}
+{"decision_id": "D-0038", "groups": [], "note": ""}
+{"decision_id": "D-0096", "groups": [], "note": ""}
+{"decision_id": "D-0062", "groups": [], "note": ""}
+{"decision_id": "D-0093", "groups": [], "note": ""}
+{"decision_id": "D-0766", "groups": [], "note": ""}
+{"decision_id": "D-0612", "groups": [], "note": ""}
+{"decision_id": "D-0005", "groups": [], "note": ""}
+{"decision_id": "D-0674", "groups": [], "note": ""}
+{"decision_id": "D-1041", "groups": [], "note": ""}
+{"decision_id": "D-0056", "groups": [], "note": ""}
+{"decision_id": "D-0407", "groups": [[6, 8]], "note": "Single agent with no division of labor."}
+{"decision_id": "D-0758", "groups": [], "note": ""}
+{"decision_id": "D-0260", "groups": [[1, 3]], "note": "Debate-based aggregation of agent outputs."}
+{"decision_id": "D-0891", "groups": [], "note": ""}
+{"decision_id": "D-1076", "groups": [], "note": ""}
+{"decision_id": "D-0284", "groups": [[3, 5], [2, 4]], "note": "Deterministic program or state machine controls flow; LLM decides next step."}
+{"decision_id": "D-0058", "groups": [], "note": ""}
+{"decision_id": "D-0775", "groups": [], "note": ""}
+{"decision_id": "D-0064", "groups": [], "note": ""}
+{"decision_id": "D-0300", "groups": [[0, 4, 26]], "note": "Central manager or supervisor delegates to workers and synthesizes results."}
+{"decision_id": "D-0677", "groups": [], "note": ""}
+{"decision_id": "D-0285", "groups": [], "note": ""}
+{"decision_id": "D-0822", "groups": [], "note": ""}
+{"decision_id": "D-0350", "groups": [], "note": ""}
+{"decision_id": "D-0166", "groups": [], "note": ""}
+{"decision_id": "D-0084", "groups": [], "note": ""}
+{"decision_id": "D-0299", "groups": [], "note": ""}
+{"decision_id": "D-0091", "groups": [], "note": ""}
+{"decision_id": "D-0411", "groups": [], "note": ""}
+{"decision_id": "D-0755", "groups": [], "note": ""}
+{"decision_id": "D-0663", "groups": [], "note": ""}
+{"decision_id": "D-0660", "groups": [[18, 34]], "note": "Architectural enforcement layers separating reasoning from execution."}
+{"decision_id": "D-0424", "groups": [], "note": ""}
+{"decision_id": "D-0220", "groups": [], "note": ""}
+{"decision_id": "D-0418", "groups": [], "note": ""}
+{"decision_id": "D-0030", "groups": [], "note": ""}
+{"decision_id": "D-0196", "groups": [[1, 9], [0, 8]], "note": "Single unified reasoning loop; fast path paired with deep-reasoning path."}
+{"decision_id": "D-0334", "groups": [[5, 6]], "note": "Fixed three agents."}
+{"decision_id": "D-0730", "groups": [[1, 5], [0, 2]], "note": "Single unified model; LLM planning decoupled from low-level specialized executors."}
+{"decision_id": "D-0734", "groups": [], "note": ""}
+{"decision_id": "D-0322", "groups": [], "note": ""}
+{"decision_id": "D-0370", "groups": [], "note": ""}
+{"decision_id": "D-0626", "groups": [], "note": ""}
+{"decision_id": "D-0764", "groups": [], "note": ""}
+{"decision_id": "D-0167", "groups": [], "note": ""}
+{"decision_id": "D-0294", "groups": [[0, 1, 5]], "note": "Latent or hidden-state communication between agents."}
+{"decision_id": "D-1100", "groups": [[1, 3]], "note": "Interactive visualization and monitoring of agent steps."}
+{"decision_id": "D-1047", "groups": [], "note": ""}
+{"decision_id": "D-0378", "groups": [], "note": ""}
+{"decision_id": "D-0709", "groups": [], "note": ""}
+{"decision_id": "D-0367", "groups": [], "note": ""}
+{"decision_id": "D-0608", "groups": [], "note": ""}
+{"decision_id": "D-0123", "groups": [], "note": ""}
+{"decision_id": "D-0711", "groups": [], "note": ""}
+{"decision_id": "D-1064", "groups": [], "note": ""}
+{"decision_id": "D-0282", "groups": [], "note": ""}
+{"decision_id": "D-0847", "groups": [], "note": ""}
+{"decision_id": "D-0919", "groups": [], "note": ""}
+{"decision_id": "D-0221", "groups": [], "note": ""}
+{"decision_id": "D-0077", "groups": [], "note": ""}
+{"decision_id": "D-0387", "groups": [[0, 3], [1, 2]], "note": "LLM intent separated from deterministic execution; LLM directly performs reasoning and action in one coupled step."}
+{"decision_id": "D-0938", "groups": [[2, 10]], "note": "Verifier or solver-based RL rewards."}
+{"decision_id": "D-1108", "groups": [], "note": ""}
+{"decision_id": "D-0918", "groups": [], "note": ""}
+{"decision_id": "D-0873", "groups": [], "note": ""}
+{"decision_id": "D-0242", "groups": [], "note": ""}
+{"decision_id": "D-0698", "groups": [], "note": ""}
+{"decision_id": "D-0928", "groups": [[2, 5]], "note": "Reinforcement learning fine-tuning."}
+{"decision_id": "D-1067", "groups": [], "note": ""}
+{"decision_id": "D-0853", "groups": [], "note": ""}
+{"decision_id": "D-0216", "groups": [], "note": ""}
+{"decision_id": "D-1066", "groups": [], "note": ""}
+{"decision_id": "D-0824", "groups": [], "note": ""}
+{"decision_id": "D-0907", "groups": [], "note": ""}
+{"decision_id": "D-0275", "groups": [], "note": ""}
+{"decision_id": "D-0213", "groups": [], "note": ""}
+{"decision_id": "D-0826", "groups": [], "note": ""}
+{"decision_id": "D-0827", "groups": [], "note": ""}
+{"decision_id": "D-1078", "groups": [], "note": ""}
+{"decision_id": "D-0926", "groups": [], "note": ""}
+{"decision_id": "D-1040", "groups": [], "note": ""}
+{"decision_id": "D-0929", "groups": [], "note": ""}
+{"decision_id": "D-0695", "groups": [], "note": ""}
+{"decision_id": "D-0702", "groups": [], "note": ""}
+{"decision_id": "D-1045", "groups": [[0, 2]], "note": "Hybrid routing between small local and large cloud models by task."}
+{"decision_id": "D-0201", "groups": [], "note": ""}
+{"decision_id": "D-0099", "groups": [], "note": ""}
+{"decision_id": "D-1105", "groups": [], "note": ""}
+{"decision_id": "D-0050", "groups": [], "note": ""}
+{"decision_id": "D-0345", "groups": [], "note": ""}
+{"decision_id": "D-0312", "groups": [[2, 5]], "note": "Dynamic routing by query intent or complexity."}
+{"decision_id": "D-0055", "groups": [], "note": ""}
+{"decision_id": "D-0901", "groups": [], "note": ""}
+{"decision_id": "D-0206", "groups": [], "note": ""}
+{"decision_id": "D-0296", "groups": [], "note": ""}
+{"decision_id": "D-0423", "groups": [], "note": ""}
+{"decision_id": "D-1077", "groups": [], "note": ""}
+{"decision_id": "D-0744", "groups": [], "note": ""}
+{"decision_id": "D-0848", "groups": [], "note": ""}
+{"decision_id": "D-0026", "groups": [], "note": ""}
+{"decision_id": "D-1131", "groups": [], "note": ""}
+{"decision_id": "D-0267", "groups": [], "note": ""}
+{"decision_id": "D-0908", "groups": [], "note": ""}
+{"decision_id": "D-0914", "groups": [], "note": ""}
+{"decision_id": "D-0679", "groups": [], "note": ""}
+{"decision_id": "D-0309", "groups": [], "note": ""}
+{"decision_id": "D-0107", "groups": [[0, 4]], "note": "Private per-agent memory."}
+{"decision_id": "D-0397", "groups": [], "note": ""}
+{"decision_id": "D-0353", "groups": [], "note": ""}
+{"decision_id": "D-0101", "groups": [], "note": ""}
+{"decision_id": "D-1101", "groups": [], "note": ""}
+{"decision_id": "D-0203", "groups": [], "note": ""}
+{"decision_id": "D-0425", "groups": [], "note": ""}
+{"decision_id": "D-1075", "groups": [], "note": ""}
+{"decision_id": "D-0003", "groups": [], "note": ""}

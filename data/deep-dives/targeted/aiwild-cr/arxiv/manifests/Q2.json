@@ -1,0 +1,804 @@
+{
+ "question": "Q2",
+ "title": "Where the map is *contested*, does anyone measure the alternatives against each other?",
+ "decisions": [
+  "D-0501",
+  "D-0504",
+  "D-0520",
+  "D-0598",
+  "D-0566"
+ ],
+ "mode": "all",
+ "source": "arXiv preprints of carrying works the frozen census could not read",
+ "n_remaining": 64,
+ "n_arxiv": 36,
+ "n_readable": 36,
+ "unreadable": [],
+ "works": [
+  {
+   "id": "W7125181004",
+   "title": "POLARIS: Typed Planning and Governed Execution for Agentic AI in Back-Office Automation",
+   "date": "2026-01-16",
+   "cites": 0,
+   "type": "preprint",
+   "words": 6128,
+   "arxiv_id": "2601.11816v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7125181004.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125181004/W7125181004.p01.L0001-0559.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125181004/W7125181004.p02.L0560-0900.txt"
+   ]
+  },
+  {
+   "id": "W7125432823",
+   "title": "NeuroFilter: Activation-Based Guardrails for Privacy-Conscious LLM Agents",
+   "date": "2026-01-21",
+   "cites": 0,
+   "type": "preprint",
+   "words": 14863,
+   "arxiv_id": "2601.14660v3",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7125432823.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125432823/W7125432823.p01.L0001-0381.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125432823/W7125432823.p02.L0382-0770.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125432823/W7125432823.p03.L0771-1219.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125432823/W7125432823.p04.L1220-1634.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125432823/W7125432823.p05.L1635-1734.txt"
+   ]
+  },
+  {
+   "id": "W7125480322",
+   "title": "Introducing the Generative Application Firewall (GAF)",
+   "date": "2026-01-22",
+   "cites": 0,
+   "type": "preprint",
+   "words": 4270,
+   "arxiv_id": "2601.15824v2",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7125480322.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125480322/W7125480322.p01.L0001-0481.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7125480322/W7125480322.p02.L0482-0526.txt"
+   ]
+  },
+  {
+   "id": "W7135043996",
+   "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+   "date": "2026-03-11",
+   "cites": 0,
+   "type": "preprint",
+   "words": 18046,
+   "arxiv_id": "2603.10749v2",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ],
+    [
+     "D-0566",
+     "How should the system handle the trade-off between safety and utility/performance?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7135043996.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135043996/W7135043996.p01.L0001-0301.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135043996/W7135043996.p02.L0302-0606.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135043996/W7135043996.p03.L0607-0881.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135043996/W7135043996.p04.L0882-1219.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135043996/W7135043996.p05.L1220-1639.txt"
+   ]
+  },
+  {
+   "id": "W7135225108",
+   "title": "OpenClaw PRISM: A Zero-Fork, Defense-in-Depth Runtime Security Layer for Tool-Augmented LLM Agents",
+   "date": "2026-03-12",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10542,
+   "arxiv_id": "2603.11853v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7135225108.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135225108/W7135225108.p01.L0001-0450.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135225108/W7135225108.p02.L0451-0933.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135225108/W7135225108.p03.L0934-1152.txt"
+   ]
+  },
+  {
+   "id": "W7135231294",
+   "title": "Taming OpenClaw: Security Analysis and Mitigation of Autonomous LLM Agent Threats",
+   "date": "2026-03-12",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9589,
+   "arxiv_id": "2603.11619v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7135231294.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135231294/W7135231294.p01.L0001-0452.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135231294/W7135231294.p02.L0453-0873.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7135231294/W7135231294.p03.L0874-1048.txt"
+   ]
+  },
+  {
+   "id": "W7136907752",
+   "title": "Uncovering Security Threats and Architecting Defenses in Autonomous Agents: A Case Study of OpenClaw",
+   "date": "2026-03-13",
+   "cites": 0,
+   "type": "preprint",
+   "words": 4781,
+   "arxiv_id": "2603.12644v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7136907752.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7136907752/W7136907752.p01.L0001-0354.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7136907752/W7136907752.p02.L0355-0529.txt"
+   ]
+  },
+  {
+   "id": "W7139075455",
+   "title": "Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare",
+   "date": "2026-03-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 6301,
+   "arxiv_id": "2603.17419v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7139075455.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139075455/W7139075455.p01.L0001-0517.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139075455/W7139075455.p02.L0518-0769.txt"
+   ]
+  },
+  {
+   "id": "W7140082020",
+   "title": "The Autonomy Tax: Defense Training Breaks LLM Agents",
+   "date": "2026-03-19",
+   "cites": 0,
+   "type": "preprint",
+   "words": 11939,
+   "arxiv_id": "2603.19423v3",
+   "decisions": [
+    [
+     "D-0566",
+     "How should the system handle the trade-off between safety and utility/performance?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7140082020.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140082020/W7140082020.p01.L0001-0367.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140082020/W7140082020.p02.L0368-0881.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140082020/W7140082020.p03.L0882-1277.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140082020/W7140082020.p04.L1278-1617.txt"
+   ]
+  },
+  {
+   "id": "W7147247395",
+   "title": "SafeClaw-R: Towards Safe and Secure Multi-Agent Personal Assistants",
+   "date": "2026-03-28",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9575,
+   "arxiv_id": "2603.28807v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7147247395.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7147247395/W7147247395.p01.L0001-0288.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7147247395/W7147247395.p02.L0289-0602.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7147247395/W7147247395.p03.L0603-0761.txt"
+   ]
+  },
+  {
+   "id": "W7148317788",
+   "title": "AgentWatcher: A Rule-based Prompt Injection Monitor",
+   "date": "2026-04-01",
+   "cites": 0,
+   "type": "preprint",
+   "words": 15541,
+   "arxiv_id": "2604.01194v2",
+   "decisions": [
+    [
+     "D-0566",
+     "How should the system handle the trade-off between safety and utility/performance?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7148317788.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7148317788/W7148317788.p01.L0001-0433.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7148317788/W7148317788.p02.L0434-0981.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7148317788/W7148317788.p03.L0982-1462.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7148317788/W7148317788.p04.L1463-1736.txt"
+   ]
+  },
+  {
+   "id": "W7150786496",
+   "title": "SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
+   "date": "2026-04-03",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10148,
+   "arxiv_id": "2604.02767v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7150786496.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150786496/W7150786496.p01.L0001-0319.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150786496/W7150786496.p02.L0320-0644.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150786496/W7150786496.p03.L0645-0809.txt"
+   ]
+  },
+  {
+   "id": "W7150853638",
+   "title": "A Systematic Security Evaluation of OpenClaw and Its Variants",
+   "date": "2026-04-03",
+   "cites": 0,
+   "type": "preprint",
+   "words": 18470,
+   "arxiv_id": "2604.03131v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7150853638.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150853638/W7150853638.p01.L0001-0457.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150853638/W7150853638.p02.L0458-0930.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150853638/W7150853638.p03.L0931-1384.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150853638/W7150853638.p04.L1385-1822.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7150853638/W7150853638.p05.L1823-2106.txt"
+   ]
+  },
+  {
+   "id": "W7152401484",
+   "title": "ClawLess: A Security Model of AI Agents",
+   "date": "2026-04-07",
+   "cites": 0,
+   "type": "preprint",
+   "words": 5221,
+   "arxiv_id": "2604.06284v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7152401484.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7152401484/W7152401484.p01.L0001-0309.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7152401484/W7152401484.p02.L0310-0429.txt"
+   ]
+  },
+  {
+   "id": "W7155185645",
+   "title": "From Craft to Kernel: A Governance-First Execution Architecture and Semantic ISA for Agentic Computers",
+   "date": "2026-04-20",
+   "cites": 0,
+   "type": "preprint",
+   "words": 8565,
+   "arxiv_id": "2604.18652v2",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7155185645.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7155185645/W7155185645.p01.L0001-0290.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7155185645/W7155185645.p02.L0291-0612.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7155185645/W7155185645.p03.L0613-0903.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7155185645/W7155185645.p04.L0904-0949.txt"
+   ]
+  },
+  {
+   "id": "W7158209292",
+   "title": "Think Before You Act -- A Neurocognitive Governance Model for Autonomous AI Agents",
+   "date": "2026-04-28",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10787,
+   "arxiv_id": "2604.25684v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7158209292.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7158209292/W7158209292.p01.L0001-0547.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7158209292/W7158209292.p02.L0548-1115.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7158209292/W7158209292.p03.L1116-1407.txt"
+   ]
+  },
+  {
+   "id": "W7160287275",
+   "title": "Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI",
+   "date": "2026-05-04",
+   "cites": 0,
+   "type": "preprint",
+   "words": 15307,
+   "arxiv_id": "2605.02682v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7160287275.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160287275/W7160287275.p01.L0001-0304.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160287275/W7160287275.p02.L0305-0595.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160287275/W7160287275.p03.L0596-1189.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160287275/W7160287275.p04.L1190-1440.txt"
+   ]
+  },
+  {
+   "id": "W7160930414",
+   "title": "Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents",
+   "date": "2026-05-08",
+   "cites": 0,
+   "type": "preprint",
+   "words": 28007,
+   "arxiv_id": "2605.08442v6",
+   "decisions": [
+    [
+     "D-0598",
+     "Where in the agent pipeline should injection detection or blocking occur?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7160930414.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160930414/W7160930414.p01.L0001-0462.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160930414/W7160930414.p02.L0463-0934.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160930414/W7160930414.p03.L0935-1420.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160930414/W7160930414.p04.L1421-1924.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160930414/W7160930414.p05.L1925-2433.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160930414/W7160930414.p06.L2434-2875.txt"
+   ]
+  },
+  {
+   "id": "W7161679589",
+   "title": "LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection",
+   "date": "2026-05-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 12363,
+   "arxiv_id": "2605.17986v3",
+   "decisions": [
+    [
+     "D-0598",
+     "Where in the agent pipeline should injection detection or blocking occur?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7161679589.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161679589/W7161679589.p01.L0001-0441.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161679589/W7161679589.p02.L0442-1047.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161679589/W7161679589.p03.L1048-1600.txt"
+   ]
+  },
+  {
+   "id": "W7162515343",
+   "title": "AgentSecBench: Measuring Prompt Injection, Privacy Leakage, and Tool-Use Integrity in LLM Agents",
+   "date": "2026-05-25",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9635,
+   "arxiv_id": "2605.26269v1",
+   "decisions": [
+    [
+     "D-0598",
+     "Where in the agent pipeline should injection detection or blocking occur?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7162515343.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162515343/W7162515343.p01.L0001-0484.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162515343/W7162515343.p02.L0485-1000.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162515343/W7162515343.p03.L1001-1195.txt"
+   ]
+  },
+  {
+   "id": "W7162503435",
+   "title": "EviACT: An Evidence-to-Action Framework for Agentic Program Repair",
+   "date": "2026-05-26",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10975,
+   "arxiv_id": "2605.27238v2",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7162503435.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162503435/W7162503435.p01.L0001-0342.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162503435/W7162503435.p02.L0343-0708.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162503435/W7162503435.p03.L0709-1113.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162503435/W7162503435.p04.L1114-1201.txt"
+   ]
+  },
+  {
+   "id": "W7162542657",
+   "title": "Aligning Provenance with Authorization: A Dual-Graph Defense for LLM Agents",
+   "date": "2026-05-26",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10241,
+   "arxiv_id": "2605.26497v1",
+   "decisions": [
+    [
+     "D-0598",
+     "Where in the agent pipeline should injection detection or blocking occur?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7162542657.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162542657/W7162542657.p01.L0001-0421.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162542657/W7162542657.p02.L0422-1012.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162542657/W7162542657.p03.L1013-1185.txt"
+   ]
+  },
+  {
+   "id": "W7162664689",
+   "title": "AgentGuard: An Attribute-Based Access Control Framework for Tool-Use LLM-Based Agent",
+   "date": "2026-05-27",
+   "cites": 0,
+   "type": "preprint",
+   "words": 2387,
+   "arxiv_id": "2605.28071v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7162664689.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162664689/W7162664689.p01.L0001-0217.txt"
+   ]
+  },
+  {
+   "id": "W7162752847",
+   "title": "AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security",
+   "date": "2026-05-28",
+   "cites": 0,
+   "type": "preprint",
+   "words": 24076,
+   "arxiv_id": "2605.29801v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7162752847.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p01.L0001-0533.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p02.L0534-1052.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p03.L1053-1467.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p04.L1468-1964.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p05.L1965-2396.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p06.L2397-2865.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p07.L2866-3233.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162752847/W7162752847.p08.L3234-3715.txt"
+   ]
+  },
+  {
+   "id": "W7163219506",
+   "title": "AgentRedBench: Dynamic Redteaming and Integration-Aware Defense for LLM Agents over SaaS Integrations",
+   "date": "2026-06-01",
+   "cites": 0,
+   "type": "preprint",
+   "words": 12649,
+   "arxiv_id": "2606.02240v3",
+   "decisions": [
+    [
+     "D-0598",
+     "Where in the agent pipeline should injection detection or blocking occur?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7163219506.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p01.L0001-0336.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p02.L0337-0707.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p03.L0708-1097.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p04.L1098-1299.txt"
+   ]
+  },
+  {
+   "id": "W7163382166",
+   "title": "Agentic Relationship Harm: Benchmarking and Gating Relational Manipulation in AI Agents",
+   "date": "2026-06-02",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9739,
+   "arxiv_id": "2606.03271v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7163382166.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163382166/W7163382166.p01.L0001-0307.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163382166/W7163382166.p02.L0308-0620.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163382166/W7163382166.p03.L0621-0849.txt"
+   ]
+  },
+  {
+   "id": "W7163537687",
+   "title": "Caught in the Act(ivation): Toward Pre-Output and Multi-Turn Detection of Credential Exfiltration by LLM Agents",
+   "date": "2026-06-02",
+   "cites": 0,
+   "type": "preprint",
+   "words": 5378,
+   "arxiv_id": "2606.04141v1",
+   "decisions": [
+    [
+     "D-0598",
+     "Where in the agent pipeline should injection detection or blocking occur?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7163537687.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163537687/W7163537687.p01.L0001-0326.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163537687/W7163537687.p02.L0327-0612.txt"
+   ]
+  },
+  {
+   "id": "W7163716327",
+   "title": "From Risk Classification to Action Plan Remediation: A Guardrail Feedback Driven Framework for LLM Agents",
+   "date": "2026-06-04",
+   "cites": 0,
+   "type": "preprint",
+   "words": 17261,
+   "arxiv_id": "2606.05805v1",
+   "decisions": [
+    [
+     "D-0566",
+     "How should the system handle the trade-off between safety and utility/performance?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7163716327.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163716327/W7163716327.p01.L0001-0345.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163716327/W7163716327.p02.L0346-0731.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163716327/W7163716327.p03.L0732-1107.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163716327/W7163716327.p04.L1108-1655.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163716327/W7163716327.p05.L1656-1938.txt"
+   ]
+  },
+  {
+   "id": "W7163869893",
+   "title": "The Three-Ring Architecture: Governing Agents in the Era of On-Platform Organisations",
+   "date": "2026-06-05",
+   "cites": 0,
+   "type": "preprint",
+   "words": 19924,
+   "arxiv_id": "2606.07119v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7163869893.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163869893/W7163869893.p01.L0001-0338.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163869893/W7163869893.p02.L0339-0686.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163869893/W7163869893.p03.L0687-1033.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163869893/W7163869893.p04.L1034-1380.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163869893/W7163869893.p05.L1381-1740.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163869893/W7163869893.p06.L1741-1781.txt"
+   ]
+  },
+  {
+   "id": "W7164998039",
+   "title": "Cordon: Semantic Transactions for Tool-Using LLM Agents",
+   "date": "2026-06-16",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10510,
+   "arxiv_id": "2606.17573v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ],
+    [
+     "D-0566",
+     "How should the system handle the trade-off between safety and utility/performance?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7164998039.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164998039/W7164998039.p01.L0001-0300.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164998039/W7164998039.p02.L0301-0611.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164998039/W7164998039.p03.L0612-0900.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164998039/W7164998039.p04.L0901-1028.txt"
+   ]
+  },
+  {
+   "id": "W7165645617",
+   "title": "Harness-MU: A Safe, Governed, and Effective Harness for Multi-User LLM Agents",
+   "date": "2026-06-20",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10265,
+   "arxiv_id": "2606.21856v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7165645617.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165645617/W7165645617.p01.L0001-0264.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165645617/W7165645617.p02.L0265-0583.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165645617/W7165645617.p03.L0584-0924.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165645617/W7165645617.p04.L0925-1017.txt"
+   ]
+  },
+  {
+   "id": "W7165923297",
+   "title": "ActPlane: Programmable OS-Level Policy Enforcement for Agent Harnesses",
+   "date": "2026-06-23",
+   "cites": 0,
+   "type": "preprint",
+   "words": 11555,
+   "arxiv_id": "2606.25189v2",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7165923297.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165923297/W7165923297.p01.L0001-0304.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165923297/W7165923297.p02.L0305-0624.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165923297/W7165923297.p03.L0625-0895.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165923297/W7165923297.p04.L0896-0983.txt"
+   ]
+  },
+  {
+   "id": "W7168250952",
+   "title": "NetInjectBench: Benchmarking Indirect Prompt Injection in Tool-Using Large Language Model Agents for Network Operations",
+   "date": "2026-07-11",
+   "cites": 0,
+   "type": "preprint",
+   "words": 11020,
+   "arxiv_id": "2607.10490v2",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7168250952.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7168250952/W7168250952.p01.L0001-0530.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7168250952/W7168250952.p02.L0531-1088.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7168250952/W7168250952.p03.L1089-1547.txt"
+   ]
+  },
+  {
+   "id": "W7168591401",
+   "title": "Deontic Policies for Runtime Governance of Agentic AI Systems",
+   "date": "2026-07-13",
+   "cites": 0,
+   "type": "article",
+   "words": 8171,
+   "arxiv_id": "2606.19464v1",
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7168591401.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7168591401/W7168591401.p01.L0001-0327.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7168591401/W7168591401.p02.L0328-0616.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7168591401/W7168591401.p03.L0617-0654.txt"
+   ]
+  },
+  {
+   "id": "W7171371499",
+   "title": "ToolGuardian: Declarative Security for AI Agent-Tool Interactions",
+   "date": "2026-07-23",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10071,
+   "arxiv_id": "2607.21835v1",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7171371499.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171371499/W7171371499.p01.L0001-0311.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171371499/W7171371499.p02.L0312-0633.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171371499/W7171371499.p03.L0634-0960.txt"
+   ]
+  },
+  {
+   "id": "W7171488556",
+   "title": "Beyond Aggregate Risk: Role-Stratified Conformal Risk Control for LLM Tool Calls",
+   "date": "2026-07-27",
+   "cites": 0,
+   "type": "preprint",
+   "words": 12705,
+   "arxiv_id": "2607.24343v2",
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7171488556.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171488556/W7171488556.p01.L0001-0313.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171488556/W7171488556.p02.L0314-0641.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171488556/W7171488556.p03.L0642-0985.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171488556/W7171488556.p04.L0986-1051.txt"
+   ]
+  }
+ ]
+}

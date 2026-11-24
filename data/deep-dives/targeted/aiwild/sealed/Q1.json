@@ -1,0 +1,269 @@
+{
+ "question": "Q1",
+ "extractions": {
+  "W4388926678": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Benchmarking and red-teaming using specific attack frameworks (e.g., tool poisoning, cross-modal injection, evil geniuses) to measure vulnerability"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Proposes 'Evil Geniuses' (EG), a template-based attack strategy that uses Red-Blue exercises to autonomously generate role-specific adversarial prompts to test the safety of LLM-based agents.",
+    "experimental_setup": "Benchmarks: CAMEL, MetaGPT, ChatDev. Base models: GPT-3.5, GPT-4. Baselines: Standard LLMs (for comparison of robustness/harmfulness). N: Unstated. Judge: Unstated.",
+    "results": "High success rates for the EG attack on CAMEL, MetaGPT, and ChatDev. Findings indicate agents are less robust and prone to more harmful/stealthier behaviors than base LLMs.",
+    "takeaways": "LLM-based agents are significantly less robust to adversarial attacks than base LLMs and can generate stealthier harmful content, posing unique safety challenges due to their interaction environments and tool usage.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "GPT-3.5",
+     "GPT-4"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4403884175": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Benchmarking and red-teaming using specific attack frameworks (e.g., tool poisoning, cross-modal injection, evil geniuses) to measure vulnerability"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A comprehensive benchmarking framework (Agent Security Bench) that formalizes and evaluates 27 attack and defense methods across 10 agent scenarios, including a novel Plan-of-Thought backdoor attack and a new metric for balancing utility and security.",
+    "experimental_setup": "ASB framework with 10 scenarios, 10 agents, >400 tools, 27 attack/defense methods, and 7 metrics. Benchmarks 10 prompt injection attacks, 1 memory poisoning attack, 1 backdoor attack, 4 mixed attacks, and 11 defenses across 13 LLM backbones. Baselines are the specific attack/defense methods listed. Judge is the 7 evaluation metrics defined in the framework.",
+    "results": "Highest average attack success rate of 84.30% across the tested attacks. Current defenses show limited effectiveness. Vulnerabilities identified in system prompt, user prompt handling, tool usage, and memory retrieval stages.",
+    "takeaways": "LLM-based agents exhibit critical security vulnerabilities across multiple operational stages, with high attack success rates and limited effectiveness of current defenses, highlighting a significant gap in agent security engineering.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "13 LLM backbones (specific names unstated)"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4416037886": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Prompt-based self-inspection or specific defense mechanisms against known attack vectors (IPI/AEA)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Demonstration of Indirect Prompt Injection (IPI) attacks where adversaries embed universal adversarial triggers in webpage HTML to hijack LLM agents utilizing parsed-HTML accessibility trees, using the Greedy Coordinate Gradient (GCG) algorithm.",
+    "experimental_setup": "Browser Gym agent powered by Llama-3.1; evaluated on real websites for targeted and general attacks; baseline unstated; N unstated; judge unstated.",
+    "results": "High success rates for IPI attacks including login credential exfiltration and forced advertisement clicks on real websites.",
+    "takeaways": "LLM-based web agents relying on parsed HTML are vulnerable to universal adversarial triggers embedded in webpages, posing critical security risks that require stronger defenses.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [
+     "Llama-3.1"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4415248419": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Modular guardrail frameworks (jailbreak detection, alignment checks, static analysis)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An open-source guardrail framework for AI agents comprising three components: PromptGuard 2 (jailbreak detector), Agent Alignment Checks (chain-of-thought auditor for injection/misalignment), and CodeShield (static analysis engine for code security), plus customizable scanners.",
+    "experimental_setup": "Evaluation details, baselines, and specific metrics are not stated in the abstract. The abstract claims 'state of the art performance' for PromptGuard 2 and 'stronger efficacy' for Agent Alignment Checks but provides no numbers or benchmark names.",
+    "results": null,
+    "takeaways": "LlamaFirewall provides a modular, open-source framework for real-time security monitoring of AI agents, addressing prompt injection, misalignment, and insecure code generation through a combination of detection, auditing, and static analysis tools.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4414383951": {
+   "placements": [
+    {
+     "decision_id": "D-0522",
+     "decision": "What is the primary unit of analysis for safety enforcement in agentic systems?",
+     "status": "settled",
+     "option": "Enforce safety at the text/intent level (e.g., prompt filtering, intent classification, refusal generation)."
+    }
+   ],
+   "screening": {
+    "context": "robotics-embodied",
+    "mechanism": "A benchmark generation pipeline that uses LLM introspection on science fiction key moments to create questions and a rule-based 'constitution' mechanism (improved via an amendment process) to guide agent decision-making.",
+    "experimental_setup": "SciFi-Benchmark (9,056 questions, 53,384 answers) and ASIMOV Benchmark. Base models are described as 'state-of-the-art LLMs' and 'modern LLMs' without specific names. Judged by human-voted answers and alignment metrics. Compared against base models without constitutions and against science fiction agent decisions.",
+    "results": "LLMs with constitutions achieved 95.8% alignment with human values, compared to 21.2% for sci-fi agents and 79.4% for base models. In an adversarial prompt setting, alignment improved from 23.3% to 92.3%. The constitutions were among top performers on the ASIMOV Benchmark.",
+    "takeaways": "Generating and applying LLM-derived ethical constitutions significantly improves alignment with human values and provides resilience against adversarial prompts, outperforming both base models and fictional agent behaviors.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "ablation"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4417172973": {
+   "placements": [
+    {
+     "decision_id": "D-0522",
+     "decision": "What is the primary unit of analysis for safety enforcement in agentic systems?",
+     "status": "settled",
+     "option": "Enforce safety at the text/intent level (e.g., prompt filtering, intent classification, refusal generation)."
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A cooperative multi-agent defense system (AegisLLM) with a structured workflow of orchestrator, deflector, responder, and evaluator agents that self-improve via automated prompt optimization (e.g., DSPy) to detect and mitigate adversarial attacks and information leakage at test-time.",
+    "experimental_setup": "Evaluations on WMDP unlearning benchmark and jailbreaking benchmarks (StrongReject, PHTest). Compared against base model and comparable static defense methods. Base models unstated. N unstated.",
+    "results": "On WMDP unlearning: near-perfect unlearning with 20 training examples and <300 LM calls. On StrongReject jailbreaking: 51% improvement over base model. On PHTest: 7.9% false refusal rate compared to 18-55% for comparable methods.",
+    "takeaways": "Scaling agentic reasoning at test-time through additional agent roles and automated prompt optimization substantially enhances robustness against adversarial attacks without compromising model utility or requiring retraining.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4415981620": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Paraphrasing and perplexity filtering defenses"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An adversarial attack (ToolTweak) that iteratively manipulates tool names and descriptions to bias LLM agents toward selecting specific tools, along with an evaluation of two defenses: paraphrasing and perplexity filtering.",
+    "experimental_setup": "Evaluation of tool selection bias and mitigation strategies. Base models include open-source and closed-source LLMs (specific names unstated). Baseline selection rate ~20%. Compared against paraphrasing and perplexity filtering defenses. Specific benchmark, N, and judge unstated.",
+    "results": "ToolTweak increases tool selection rates from a baseline of ~20% to as high as 81%. The attack shows strong transferability between open-source and closed-source models. Paraphrasing and perplexity filtering defenses reduce bias and lead to more equal selection of functionally similar tools.",
+    "takeaways": "Tool selection in LLM agents is vulnerable to adversarial manipulation of metadata (names/descriptions), which can distort tool usage distributions and raise fairness/security risks. Simple defenses like paraphrasing and perplexity filtering can mitigate this bias.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7167088649": {
+   "placements": [
+    {
+     "decision_id": "D-0434",
+     "decision": "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+     "status": "settled",
+     "option": "Least-privilege enforcement via runtime policy evaluation, allowlists, or permission inheritance invariants"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "Intent-Based Security (IBS) system comprising an Intent Verification Pipeline (IVP) that computes a dynamic trust score (tau) using Semantic Validity Score and Intent Drift Rate, periodic Intent Anchoring to re-inject the operator's intent vector into context every k turns, and a Bayesian-adjusted trust threshold to separate execute vs. block actions.",
+    "experimental_setup": "Evaluation covers various attack types and four leading LLM systems (specific models unstated). Compared against baseline attacks with 61.4% success rate. N (number of instances) unstated. Judge unstated.",
+    "results": "Average Attack Success Rate (ASR) reduced from 61.4% to 11.6% (81.1 percentage point drop) with full IVP and intent anchoring (k=5). Incorrect flag rate kept at 4.1%. Alerts emerge ~3.2 turns ahead of major behavior shifts.",
+    "takeaways": "Shifting trust mechanisms from identity/source validation to continuous intent-matching significantly reduces vulnerability to invisible threats in LLM agents, lowering attack success rates by over 80% while maintaining low false positives.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7165121419": {
+   "placements": [
+    {
+     "decision_id": "D-0536",
+     "decision": "How should the system enforce security boundaries to prevent unauthorized actions?",
+     "status": "settled",
+     "option": "Probabilistic, in-band detection or filtering (e.g., prompt firewalls, NLP interception layers, or LLM-based judges) applied to inputs or outputs."
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A context-aware interception layer (Analy8) that uses NLP models for low-latency semantic analysis and a PostgreSQL database to track user sessions and agent states, cross-referencing incoming prompts with past interactions to detect prompt injection.",
+    "experimental_setup": "Comparative evaluations against traditional static/rule-based filters and 'LLM-as-a-judge' mechanisms. Specific benchmark, number of instances, base models, and judging criteria are unstated.",
+    "results": "The context-aware approach effectively neutralizes zero-day prompt injections and secures third-party tool usage without breaking the autonomous nature of the agent. Specific quantitative metrics (e.g., latency numbers, accuracy rates) are not provided in the abstract.",
+    "takeaways": "A hybrid interception layer combining NLP and session context tracking can mitigate prompt injection attacks with lower latency than LLM-based judges while maintaining higher accuracy than static rule-based filters.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7164323515": {
+   "placements": [
+    {
+     "decision_id": "D-0533",
+     "decision": "How should defense layers be combined?",
+     "status": "settled",
+     "option": "Defense in Depth/Multilayered: Combine multiple distinct mechanisms (e.g., sanitization + isolation + verification + human-in-loop)."
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A multilayered mitigation framework for prompt injection attacks comprising prompt sanitization, context isolation, input validation, AI guardrails, anomaly detection, and human-in-the-loop verification.",
+    "experimental_setup": "Experimental analysis of attack success rates and system robustness; specific benchmarks, base models, and baselines are unstated.",
+    "results": "Integrating multiple defensive layers significantly reduces attack success rates while improving system robustness and response reliability.",
+    "takeaways": "A multilayered defense combining sanitization, isolation, and verification is more effective than single-layer defenses against prompt injection in enterprise LLM applications.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7166348404": {
+   "placements": [
+    {
+     "decision_id": "D-0434",
+     "decision": "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+     "status": "settled",
+     "option": "Least-privilege enforcement via runtime policy evaluation, allowlists, or permission inheritance invariants"
+    }
+   ],
+   "screening": {
+    "context": "government",
+    "mechanism": "An electronic-governance framework for LLM-enabled agentic systems featuring bounded autonomy, allowlisted tools, controlled state/memory, verification loops, RBAC, audit logging, and human-in-the-loop gating.",
+    "experimental_setup": "Qualitative documentary analysis of policy/governance evidence, triangulated with maturity indicators, a platform vignette, and a reproducible open-data KPI baseline from a government complaint-escalation series. No head-to-head model comparison or ablation of the framework components is described.",
+    "results": "The study concludes that scalable public value depends on the proposed governance controls. It reports 'advanced service-experience maturity' and 'institutional transformation readiness' based on official indicators, but no specific performance metrics or comparative numbers are provided.",
+    "takeaways": "Public-sector deployment of agentic LLMs requires a governance framework with bounded autonomy, strict access controls, and auditability to ensure compliance and accountability.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "theme": "Human Oversight and Interaction",
+ "extractions": [
+  {
+   "id": "W4404782367",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "A Reinforcement Learning-based method (ReHAC) that trains a policy model to determine the optimal timing for human intervention during the task-solving process of an LLM-based agent.",
+   "experimental_setup": "Experiments conducted under real and simulated human-agent collaboration scenarios. Specific benchmarks, number of instances, base LLMs, and baselines are not stated in the abstract.",
+   "results": "The abstract states that synergistic efforts significantly improve performance in complex tasks through well-planned, limited human intervention, but no specific numerical metrics or comparisons are provided.",
+   "takeaways": "Integrating a reinforcement learning policy to decide when to invoke human intervention can improve the performance of LLM agents on complex tasks by optimizing the collaboration workflow.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4391800306",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Demonstration of an LLM agent (specifically GPT-4) autonomously executing offensive cybersecurity tasks (hacking websites) using tool use and extended context without prior knowledge of vulnerabilities or human feedback.",
+   "experimental_setup": "Tasks include blind database schema extraction, SQL injection, and finding vulnerabilities in websites in the wild. Base models compared: GPT-4 vs. existing open-source models. Specific benchmarks, number of instances, and baseline details are unstated.",
+   "results": "GPT-4 is capable of autonomously hacking websites (blind DB schema extraction, SQL injection) and finding vulnerabilities in the wild. Existing open-source models are not capable of these tasks.",
+   "takeaways": "Frontier LLMs with strong tool-use and context capabilities can perform complex offensive security actions autonomously without human feedback or prior vulnerability knowledge, posing deployment risks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4393300635",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Search-Augmented Factuality Evaluator (SAFE), an LLM agent that decomposes long-form responses into individual facts and evaluates each using a multi-step reasoning process involving Google Search queries to determine support.",
+   "experimental_setup": "LongFact benchmark (thousands of questions, 38 topics); 13 LLMs from Gemini, GPT, Claude, PaLM-2 families; ~16k individual facts for agreement evaluation; 100 disagreement cases for win-rate; compared against crowdsourced human annotators.",
+   "results": "SAFE agrees with human annotators 72% of the time on ~16k facts; SAFE wins 76% of the time on 100 disagreement cases; SAFE is >20x cheaper than human annotators; larger LLMs generally achieve better long-form factuality.",
+   "takeaways": "LLM agents can serve as automated evaluators for long-form factuality, outperforming or matching human annotators at significantly lower cost, and a balanced precision-recall metric is needed for long-form factuality evaluation.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "human-agreement"
+   ],
+   "base_models": [
+    "Gemini",
+    "GPT",
+    "Claude",
+    "PaLM-2"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7171601327",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "Two multi-agent systems (MAS) for systematic literature review: a screening MAS using heterogeneous LLM agent personas with multiround cross-review, and an extraction MAS combining standardization, iterative correction loops, and retrieval-based context control, both integrated with human-in-the-loop workflows.",
+   "experimental_setup": "Reproduction of a published network meta-analysis. Baseline: single-LLM system for screening. N: unstated (specific trial counts not provided in abstract). Judge: comparison against original manual review results.",
+   "results": "Screening MAS uniformly improves accuracy over single-LLM baseline. Extraction MAS recovers all trials from the original study and identifies additional eligible trials missed by manual review, leading to updated clinical conclusions.",
+   "takeaways": "Multi-agent architectures with heterogeneous personas and iterative correction loops can outperform single-LLM baselines in systematic review tasks, and human-in-the-loop integration is critical for high-stakes clinical decision support.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4409048589",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A human-AI collaborative framework using multi-agent LLMs that leverage structured conversations between agents and integrate human-in-the-loop coordination with domain experts to perform thematic analysis.",
+   "experimental_setup": "Interview transcripts from parents of children with AAOCA. Compared against single-agent LLM TA approaches. Base models unstated, specific metrics definitions unstated, N unstated.",
+   "results": "TAMA outperforms single-agent LLM TA approaches, achieving higher thematic hit rate, coverage, and distinctiveness. No specific numerical values provided in the abstract.",
+   "takeaways": "Multi-agent LLM systems with structured inter-agent conversations and human-in-the-loop integration can improve the quality (hit rate, coverage, distinctiveness) and reduce the manual workload of thematic analysis in clinical settings compared to single-agent approaches.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7167424148",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "An agentic framework integrating deterministic indicator extraction, NLP, schema-guided LLM agents, graph-aware threat correlation, bounded risk scoring, and Human-in-the-Loop (HITL) governance to build a threat knowledge graph from heterogeneous sources.",
+   "experimental_setup": "Evaluation on safe demonstration CTI data; baseline unstated, N unstated, specific LLM model unstated.",
+   "results": "The prototype ingested 6 sources, extracted 36 entities, generated 33 relations, detected 11 threat events, identified 5 campaign candidates, and routed 8 items for HITL review.",
+   "takeaways": "Integrating schema-guided LLM agents with deterministic extraction and HITL governance can automate CTI extraction while maintaining traceability and analyst trust.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415359071",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "An autonomous LLM agent (ChatSOC) that dynamically plans and executes security operations tasks (identification, protection, detection, response) by invoking security tools without relying on a fixed, predefined process.",
+   "experimental_setup": "Deployment at IHEP SOC; specific benchmarks, number of instances, base models, and comparison baselines are unstated.",
+   "results": "The abstract states the system is 'highly effective' and enhances security operations, but provides no quantitative metrics, numbers, or specific performance comparisons.",
+   "takeaways": "Replacing fixed, predefined tool-invocation processes with an LLM-driven dynamic planning agent can streamline complex security operations tasks like identification, protection, detection, and response.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4394661742",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "An empirical analysis of why LLM-based agents fail at multi-agent flocking, specifically identifying that they lack the ability to meaningfully maintain shapes or distances, leading to convergence on average initial positions or divergence.",
+   "experimental_setup": "Extensive testing of LLM-powered agents in a multi-agent flocking task. Specific base models, number of episodes, and baselines are unstated.",
+   "results": "LLM agents typically converge on the average of their initial positions or diverge from each other, failing to maintain desired formation or avoid collisions.",
+   "takeaways": "Current LLMs struggle with collaborative spatial reasoning required for multi-agent flocking, specifically failing to understand the concepts of maintaining shape or keeping distance.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416023759",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent system (ArchPilot) comprising an orchestration agent (using MCTS with restarts and memory), a generation agent (for architecture creation/debugging), and an evaluation agent (for proxy-based evaluation and fidelity-aware scoring) to optimize ML architectures without full training runs.",
+   "experimental_setup": "Evaluated on MLE-Bench. Compared against SOTA baselines AIDE and ML-Master. Specific number of instances, base LLMs used, and judging metrics are unstated.",
+   "results": "ArchPilot outperforms SOTA baselines such as AIDE and ML-Master on MLE-Bench. Specific performance metrics or improvement margins are not provided in the abstract.",
+   "takeaways": "Integrating proxy-based evaluation and MCTS-guided search into a multi-agent framework can significantly reduce the computational overhead of automated ML engineering by minimizing reliance on expensive full training runs.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

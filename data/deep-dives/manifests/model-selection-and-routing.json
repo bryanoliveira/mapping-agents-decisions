@@ -1,0 +1,143 @@
+{
+ "theme": "Model Selection and Routing",
+ "eligible_for_agreement": true,
+ "n_works": 255,
+ "oa_pool": 129,
+ "works": [
+  {
+   "id": "W4411005431",
+   "title": "Biomni: A General-Purpose Biomedical AI Agent",
+   "date": "2025-06-02",
+   "cites": 112,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4411005431.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p01.L0001-0438.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p02.L0439-0832.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p03.L0833-1237.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p04.L1238-1407.txt"
+   ]
+  },
+  {
+   "id": "W4361866080",
+   "title": "Language Models can Solve Computer Tasks",
+   "date": "2023-03-30",
+   "cites": 69,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4361866080.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p01.L0001-0469.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p02.L0470-0937.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p03.L0938-1535.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p04.L1536-1650.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p05.L1651-1756.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p06.L1757-1913.txt"
+   ]
+  },
+  {
+   "id": "W4389761608",
+   "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+   "date": "2023-12-08",
+   "cites": 52,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4389761608.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4389761608/W4389761608.p01.L0001-0484.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4389761608/W4389761608.p02.L0485-1052.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4389761608/W4389761608.p03.L1053-1177.txt"
+   ]
+  },
+  {
+   "id": "W7202167518",
+   "title": "Solar GenAI: An Offline LLM-Based Generative AI Agent for Solar Photovoltaics in Malaysia",
+   "date": "2026-07-28",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7202167518.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7202167518/W7202167518.p01.L0001-0334.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202167518/W7202167518.p02.L0335-0575.txt"
+   ]
+  },
+  {
+   "id": "W7171468711",
+   "title": "An Agentic AI Framework for Sectional Analysis of Reinforced Concrete Columns when Subjected to Fire",
+   "date": "2026-07-27",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171468711.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p01.L0001-0356.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p02.L0357-0716.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p03.L0717-0870.txt"
+   ]
+  },
+  {
+   "id": "W7169732189",
+   "title": "A knowledge-enhanced domain-aware large language model agent for atrial fibrillation management",
+   "date": "2026-07-20",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7169732189.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7169732189/W7169732189.p01.L0001-0803.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7169732189/W7169732189.p02.L0804-1542.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7169732189/W7169732189.p03.L1543-1997.txt"
+   ]
+  },
+  {
+   "id": "W4403364962",
+   "title": "Benchmarking Agentic Workflow Generation",
+   "date": "2024-10-10",
+   "cites": 2,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4403364962.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p01.L0001-0411.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p02.L0412-0860.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p03.L0861-1377.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p04.L1378-1748.txt"
+   ]
+  },
+  {
+   "id": "W4416245478",
+   "title": "IM-Chat: A Multi-agent LLM Framework Integrating Tool-Calling and Diffusion Modeling for Knowledge Transfer in Injection Molding Industry",
+   "date": "2025-07-21",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416245478.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416245478/W4416245478.p01.L0001-0680.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416245478/W4416245478.p02.L0681-1325.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416245478/W4416245478.p03.L1326-2026.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416245478/W4416245478.p04.L2027-2971.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416245478/W4416245478.p05.L2972-3740.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416245478/W4416245478.p06.L3741-4247.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416245478/W4416245478.p07.L4248-4513.txt"
+   ]
+  },
+  {
+   "id": "W4416269571",
+   "title": "Test-Time Adaptation for LLM Agents via Environment Interaction",
+   "date": "2025-11-06",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416269571.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p01.L0001-0464.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p02.L0465-0949.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p03.L0950-1522.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p04.L1523-2078.txt"
+   ]
+  }
+ ]
+}

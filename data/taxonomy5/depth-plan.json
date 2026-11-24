@@ -1,0 +1,250 @@
+{
+ "total_mass": 15047,
+ "themes": [
+  {
+   "theme": "Agent Control Flow and Orchestration",
+   "mass": 3178,
+   "share": 0.21120489134046655,
+   "decisions": 176,
+   "depth": 2
+  },
+  {
+   "theme": "Memory and Context Management",
+   "mass": 2121,
+   "share": 0.14095833056423207,
+   "decisions": 127,
+   "depth": 2
+  },
+  {
+   "theme": "Evaluation and Measurement",
+   "mass": 1575,
+   "share": 0.10467202764670698,
+   "decisions": 91,
+   "depth": 2
+  },
+  {
+   "theme": "Safety, Security, and Compliance",
+   "mass": 1546,
+   "share": 0.10274473316940254,
+   "decisions": 180,
+   "depth": 2
+  },
+  {
+   "theme": "Failure Handling and Recovery",
+   "mass": 1181,
+   "share": 0.07848740612746727,
+   "decisions": 85,
+   "depth": 1
+  },
+  {
+   "theme": "Planning and Reasoning",
+   "mass": 1141,
+   "share": 0.07582906891739218,
+   "decisions": 73,
+   "depth": 1
+  },
+  {
+   "theme": "Input and Interface Design",
+   "mass": 1078,
+   "share": 0.07164218781152389,
+   "decisions": 77,
+   "depth": 1
+  },
+  {
+   "theme": "Knowledge Integration and Representation",
+   "mass": 608,
+   "share": 0.04040672559314149,
+   "decisions": 16,
+   "depth": 1
+  },
+  {
+   "theme": "System Architecture and Configuration",
+   "mass": 506,
+   "share": 0.03362796570744999,
+   "decisions": 35,
+   "depth": 1
+  },
+  {
+   "theme": "Learning and Adaptation",
+   "mass": 481,
+   "share": 0.03196650495115305,
+   "decisions": 37,
+   "depth": 1
+  },
+  {
+   "theme": "Model Training and Optimization",
+   "mass": 307,
+   "share": 0.02040273808732638,
+   "decisions": 14,
+   "depth": 1
+  },
+  {
+   "theme": "Resource Allocation and Efficiency",
+   "mass": 291,
+   "share": 0.01933940320329634,
+   "decisions": 53,
+   "depth": 1
+  },
+  {
+   "theme": "Human Oversight and Interaction",
+   "mass": 273,
+   "share": 0.018143151458762545,
+   "decisions": 20,
+   "depth": 1
+  },
+  {
+   "theme": "Model Selection and Routing",
+   "mass": 256,
+   "share": 0.017013358144480628,
+   "decisions": 6,
+   "depth": 1
+  },
+  {
+   "theme": "Output Validation and Safety",
+   "mass": 155,
+   "share": 0.010301056689041004,
+   "decisions": 12,
+   "depth": 1
+  },
+  {
+   "theme": "Deployment and Infrastructure",
+   "mass": 65,
+   "share": 0.004319797966372035,
+   "decisions": 16,
+   "depth": 0
+  },
+  {
+   "theme": "Interpretability and Auditability",
+   "mass": 59,
+   "share": 0.0039210473848607695,
+   "decisions": 6,
+   "depth": 0
+  },
+  {
+   "theme": "Feedback and Self-Correction",
+   "mass": 37,
+   "share": 0.0024589619193194656,
+   "decisions": 6,
+   "depth": 0
+  },
+  {
+   "theme": "Uncertainty and Error Management",
+   "mass": 32,
+   "share": 0.0021266697680600785,
+   "decisions": 5,
+   "depth": 0
+  },
+  {
+   "theme": "Agent Capability and Specialization",
+   "mass": 29,
+   "share": 0.0019272944773044462,
+   "decisions": 14,
+   "depth": 0
+  },
+  {
+   "theme": "Input Interpretation and Intent Handling",
+   "mass": 23,
+   "share": 0.0015285438957931814,
+   "decisions": 7,
+   "depth": 0
+  },
+  {
+   "theme": "Prompt Engineering and Management",
+   "mass": 19,
+   "share": 0.0012627101747856716,
+   "decisions": 9,
+   "depth": 0
+  },
+  {
+   "theme": "Agent Autonomy and Control",
+   "mass": 17,
+   "share": 0.0011297933142819167,
+   "decisions": 2,
+   "depth": 0
+  },
+  {
+   "theme": "Action Selection and Execution",
+   "mass": 12,
+   "share": 0.0007975011630225294,
+   "decisions": 3,
+   "depth": 0
+  },
+  {
+   "theme": "Constraint Enforcement and Verification",
+   "mass": 12,
+   "share": 0.0007975011630225294,
+   "decisions": 2,
+   "depth": 0
+  },
+  {
+   "theme": "Model Adaptation and Deployment",
+   "mass": 9,
+   "share": 0.0005981258722668971,
+   "decisions": 4,
+   "depth": 0
+  },
+  {
+   "theme": "Persona and Behavioral Modeling",
+   "mass": 9,
+   "share": 0.0005981258722668971,
+   "decisions": 2,
+   "depth": 0
+  },
+  {
+   "theme": "Reliability and Hallucination Mitigation",
+   "mass": 7,
+   "share": 0.0004652090117631422,
+   "decisions": 2,
+   "depth": 0
+  },
+  {
+   "theme": "Long-Horizon Stability and Alignment",
+   "mass": 7,
+   "share": 0.0004652090117631422,
+   "decisions": 2,
+   "depth": 0
+  },
+  {
+   "theme": "Goal Specification and Alignment",
+   "mass": 4,
+   "share": 0.0002658337210075098,
+   "decisions": 1,
+   "depth": 0
+  },
+  {
+   "theme": "Simulation and Modeling",
+   "mass": 4,
+   "share": 0.0002658337210075098,
+   "decisions": 2,
+   "depth": 0
+  },
+  {
+   "theme": "Environment and Task Definition",
+   "mass": 2,
+   "share": 0.0001329168605037549,
+   "decisions": 1,
+   "depth": 0
+  },
+  {
+   "theme": "Observability and Debugging",
+   "mass": 1,
+   "share": 6.645843025187745e-05,
+   "decisions": 1,
+   "depth": 0
+  },
+  {
+   "theme": "Output Formatting and Integration",
+   "mass": 1,
+   "share": 6.645843025187745e-05,
+   "decisions": 1,
+   "depth": 0
+  },
+  {
+   "theme": "Domain-Specific Application Design",
+   "mass": 1,
+   "share": 6.645843025187745e-05,
+   "decisions": 1,
+   "depth": 0
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "theme": "Planning and Reasoning",
+ "extractions": [
+  {
+   "id": "W4411005431",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "A general-purpose agentic architecture that integrates LLM reasoning with retrieval-augmented planning and code-based execution, supported by an 'action discovery agent' that mines tools, databases, and protocols from publications to create a unified agentic environment.",
+   "experimental_setup": "Systematic benchmarking on heterogeneous biomedical tasks (causal gene prioritization, drug repurposing, rare disease diagnosis, microbiome analysis, molecular cloning) and real-world case studies. Specific baselines, dataset sizes, and judge metrics are not stated in the abstract.",
+   "results": "The abstract claims Biomni achieves 'strong generalization' across the listed tasks without task-specific prompt tuning and can autonomously generate testable protocols. No specific numerical metrics are provided.",
+   "takeaways": "A unified agentic environment constructed by mining literature for tools and protocols allows a generalist LLM agent to handle diverse biomedical workflows without rigid templates or task-specific tuning.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4411113092",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A knowledge-augmented planning framework that uses an explicit action knowledge base and a self-learning strategy to constrain LLM planning trajectories and mitigate planning hallucinations.",
+   "experimental_setup": "Evaluated on HotpotQA and ALFWorld using various backbone models (specific models unstated) against existing baselines (specific baselines unstated).",
+   "results": "Achieves comparable or superior performance to existing baselines and reduces planning hallucinations.",
+   "takeaways": "Incorporating explicit action knowledge into the planning loop of LLM agents can constrain trajectories and reduce hallucinations in multi-step tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4378715768",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A closed-loop adaptive planning framework where an LLM agent refines its self-generated plan based on environmental feedback using in-plan and out-of-plan strategies, supported by a code-style prompt structure to mitigate hallucination and a skill discovery mechanism that uses successful plans as few-shot exemplars.",
+   "experimental_setup": "Evaluated on ALFWorld and MiniWoB++ benchmarks. Compared against state-of-the-art baselines. Base model not explicitly named in abstract (implied to be a generic LLM). N (number of episodes/instances) not stated.",
+   "results": "AdaPlanner outperforms state-of-the-art baselines by 3.73% on ALFWorld and 4.11% on MiniWoB++. It utilizes 2x fewer samples on ALFWorld and 600x fewer samples on MiniWoB++ compared to baselines.",
+   "takeaways": "Adaptive refinement of plans in response to environmental feedback significantly improves sequential decision-making performance and sample efficiency for LLM agents compared to static planning or greedy action selection.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7171468711",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent agentic framework using an LLM orchestrator with a formal ontology, ReAct decomposition, and LangChain to coordinate specialized agents for data ingestion, thermal simulation (ANSYS), and structural capacity calculation (CFire), augmented with RAG for domain knowledge.",
+   "experimental_setup": "Demonstrated on different reinforced concrete columns. Baselines unstated, specific number of test cases unstated, base LLM model unstated, metric for 'productivity improvement' unstated.",
+   "results": "The abstract states the system automates repetitive tasks and improves productivity, but provides no quantitative performance metrics, accuracy scores, or time-savings data.",
+   "takeaways": "LLM agents can orchestrate complex, multi-stage engineering workflows involving external simulation tools (ANSYS) and domain-specific calculation agents (CFire) by using ontologies and RAG to bridge natural language requests with formal engineering codes.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7168428995",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "An agentic AI system (RadFabric) that orchestrates 14 specialized CXR analytics models and 2 VLMs using an Anatomical Interpretation Agent for grounding and a trainable reasoning agent for synthesizing heterogeneous outputs into step-by-step diagnoses.",
+   "experimental_setup": "MIMIC-CXR dataset. Base models: 14 open-source CXR analytics models and 2 Vision-Language Models. Compared against state-of-the-art CXR models. Judge: unstated (AUC metric implies automated or standard clinical validation).",
+   "results": "Achieved an AUC of 85.18% on the task of detecting different lesion types, outperforming all state-of-the-art CXR models. The reasoning agent improved detection of uncommon findings.",
+   "takeaways": "Agentic frameworks can unify heterogeneous specialized medical models into a single interpretable system, with trainable reasoning agents specifically enhancing the detection and explanation of rare pathologies.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "14 specialized open-source CXR analytics models",
+    "2 Vision-Language Models (VLM)"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7168273629",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A clinician-in-the-loop multi-agent LLM pipeline that routes records through a scribe extractor, 6 role-specialized agents, explicit conflict surfacing, and deterministic safety checks to draft source-attributed handoff briefs using the ICU-PAUSE template.",
+   "experimental_setup": "Single-center medical ICU cohort; 5 physicians completed 100 reviews of 84 agent-drafted briefs. Base model for drafting unstated (o4-mini used only as a judge). Compared against human adjudication of claims. N=84 briefs.",
+   "results": "98.8% of adjudicable claims verified, 1.2% incorrect. 88% of briefs had no pertinent omission. Mean PDSQI-9 quality 4.20/5. 118 conflict warnings and 421 safety flags surfaced. o4-mini judge showed limited case-level discrimination.",
+   "takeaways": "A multi-agent pipeline with explicit conflict surfacing and deterministic safety checks can produce high-accuracy, low-omission handoff drafts that make documentation inconsistencies visible, while maintaining human oversight for final editing.",
+   "has_evaluation": true,
+   "controls": [
+    "human-agreement"
+   ],
+   "base_models": [
+    "o4-mini"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4400103790",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A Planner-Action framework separating planning (fine-tuned Phi-3 Mini) from action execution (Octopus model), utilizing multi-LoRA training to merge weights from distinct function subsets for multi-domain planning.",
+   "experimental_setup": "In-domain test environment. Base models: Phi-3 Mini (3.8B) and Octopus. Data generated by GPT-4. Baselines unstated. N unstated. Judge unstated.",
+   "results": "97% success rate in the in-domain test environment.",
+   "takeaways": "Separating planning and action into distinct on-device models with fine-tuning and multi-LoRA merging enables efficient multi-domain planning on resource-constrained devices.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [
+    "Phi-3 Mini",
+    "Octopus",
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415159404",
+   "stratum": "typical",
+   "context": "software-engineering",
+   "mechanism": "A dual graph-guided LLM agent that constructs a Requirement Graph (RG) and a Structural-Semantic Code Graph (SSCG) to guide multi-hop reasoning for retrieval-augmented code generation.",
+   "experimental_setup": "Evaluated on DevEval and CoderEval benchmarks using three advanced LLMs (specific models unstated). Compared against state-of-the-art baselines (specific baselines unstated). N unstated.",
+   "results": "GraphCodeAgent significantly outperforms state-of-the-art baselines on DevEval and CoderEval. Specific metrics and numbers are not provided in the abstract.",
+   "takeaways": "Using dual graphs (requirement and structural-semantic) to guide an LLM agent's multi-hop retrieval improves repo-level code generation performance compared to standard retrieval-augmented approaches.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7163413045",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "An LLM-based agent that generates VNF deployment workflows from natural language using few-shot learning, validates them in a digital twin, and iteratively refines workflows by feeding error logs back to the LLM, augmented with Retrieval-Augmented Generation (RAG) and Multi-Agent Debate (MAD).",
+   "experimental_setup": "Kubernetes-based Network Digital Twin (NDT); specific benchmark, number of instances, base models, and baselines are not stated in the abstract. The system is compared against 'prompt-only interaction' (no RAG/MAD/agent loop).",
+   "results": "The system achieved 'high success rates' in generating automated workflows. LLMs that failed with prompt-only interaction were able to generate functional workflows when guided by the proposed agent.",
+   "takeaways": "Integrating RAG, Multi-Agent Debate, and a validation-refinement loop using digital twin logs enables LLMs to successfully automate complex network deployment tasks that fail with simple prompting.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

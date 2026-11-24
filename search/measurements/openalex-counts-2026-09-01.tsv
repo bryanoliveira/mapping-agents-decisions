@@ -1,0 +1,7 @@
+id	dps	count	facet	note
+ANCHOR	-	30929		anchor alone: no publication window, no academic filter
+ANCHOR-WINDOW	-	28886	from_publication_date:2017-01-01,to_publication_date:2026-08-01	the anchor query over the publication window, before the academic filter; F-017
+ANCHOR-WINDOW-ACADEMIC	-	22701	window AND type:article|preprint|conference-paper|book-chapter|review,is_paratext:false,has_abstract:true	the population the pipeline fetched in full; F-001
+ANCHOR-WINDOW-ABSTRACT	-	26271	window AND has_abstract:true	academic filter reduced to the abstract requirement alone
+ANCHOR-WINDOW-0823-ACADEMIC	-	23923	from_publication_date:2017-01-01,to_publication_date:2026-08-23 AND the academic filter	the planning window of openalex-counts-2026-08-27.tsv
+ANCHOR-DEFAULT-SEARCH	-	63640	default.search instead of title_and_abstract.search	full-text search; never used by the pipeline

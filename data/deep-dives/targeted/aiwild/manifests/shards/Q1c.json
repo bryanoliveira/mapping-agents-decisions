@@ -1,0 +1,83 @@
+{
+ "question": "Q1",
+ "title": "Is what the map calls *settled* measured or asserted?",
+ "decisions": [
+  "D-0434",
+  "D-0522",
+  "D-0540",
+  "D-0536",
+  "D-0533",
+  "D-0502",
+  "D-0575"
+ ],
+ "mode": "all",
+ "n_works_carrying": 61,
+ "n_oa": 11,
+ "n_readable": 11,
+ "unreadable": [],
+ "works": [
+  {
+   "id": "W4416037886",
+   "title": "The Dangers of Indirect Prompt Injection Attacks on LLM-based Autonomous Web Navigation Agents: A Demonstration",
+   "date": "2025-01-01",
+   "cites": 1,
+   "type": "conference-paper",
+   "words": 5544,
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4416037886.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416037886/W4416037886.p01.L0001-0385.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416037886/W4416037886.p02.L0386-0574.txt"
+   ]
+  },
+  {
+   "id": "W4417172973",
+   "title": "AegisLLM: Scaling Agentic Systems for Self-Reflective Defense in LLM Security",
+   "date": "2025-04-29",
+   "cites": 0,
+   "type": "preprint",
+   "words": 31666,
+   "decisions": [
+    [
+     "D-0522",
+     "What is the primary unit of analysis for safety enforcement in agentic systems?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4417172973.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417172973/W4417172973.p01.L0001-0443.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417172973/W4417172973.p02.L0444-0897.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417172973/W4417172973.p03.L0898-1504.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417172973/W4417172973.p04.L1505-2079.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417172973/W4417172973.p05.L2080-3035.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417172973/W4417172973.p06.L3036-3907.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417172973/W4417172973.p07.L3908-4499.txt"
+   ]
+  },
+  {
+   "id": "W7165121419",
+   "title": "Securing Autonomous AI Agents: A Context-Aware Interception Framework for Detecting and Mitigating Prompt Injection Attacks",
+   "date": "2026-05-31",
+   "cites": 0,
+   "type": "article",
+   "words": 5796,
+   "decisions": [
+    [
+     "D-0536",
+     "How should the system enforce security boundaries to prevent unauthorized actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7165121419.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7165121419/W7165121419.p01.L0001-0487.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7165121419/W7165121419.p02.L0488-0800.txt"
+   ]
+  }
+ ],
+ "shard": "c"
+}

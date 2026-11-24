@@ -1,0 +1,33 @@
+{
+ "theme": "Reliability and Hallucination Mitigation",
+ "eligible_for_agreement": false,
+ "n_works": 7,
+ "oa_pool": 2,
+ "works": [
+  {
+   "id": "W4387635262",
+   "title": "GameGPT: Multi-agent Collaborative Framework for Game Development",
+   "date": "2023-10-12",
+   "cites": 3,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4387635262.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4387635262/W4387635262.p01.L0001-0375.txt"
+   ]
+  },
+  {
+   "id": "W4417474898",
+   "title": "A medically grounded LLM agent\u2013based tool to detect patient safety events in medical records",
+   "date": "2025-12-18",
+   "cites": 3,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417474898.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417474898/W4417474898.p01.L0001-0635.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417474898/W4417474898.p02.L0636-0969.txt"
+   ]
+  }
+ ]
+}

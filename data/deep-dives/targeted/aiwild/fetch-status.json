@@ -1,0 +1,240 @@
+{
+ "generated": "2026-09-04T18:29:57",
+ "status": {
+  "W7166348404": {
+   "fetch": "ok 1638kb",
+   "words": 9265,
+   "parts": 3
+  },
+  "W7167088649": {
+   "fetch": "ok 1508kb",
+   "words": 5672,
+   "parts": 2
+  },
+  "W4414383951": {
+   "fetch": "ok 4086kb",
+   "words": 78122,
+   "parts": 20
+  },
+  "W4417172973": {
+   "fetch": "ok 4865kb",
+   "words": 31666,
+   "parts": 7
+  },
+  "W4388926678": {
+   "fetch": "ok 1702kb",
+   "words": 7185,
+   "parts": 2
+  },
+  "W4403884175": {
+   "fetch": "ok 901kb",
+   "words": 22235,
+   "parts": 6
+  },
+  "W4415248419": {
+   "fetch": "ok 1245kb",
+   "words": 17278,
+   "parts": 3
+  },
+  "W4416037886": {
+   "fetch": "ok 1153kb",
+   "words": 5544,
+   "parts": 2
+  },
+  "W4415981620": {
+   "fetch": "ok 2737kb",
+   "words": 8627,
+   "parts": 2
+  },
+  "W7165121419": {
+   "fetch": "ok 1333kb",
+   "words": 5796,
+   "parts": 2
+  },
+  "W7164323515": {
+   "fetch": "ok 648kb",
+   "words": 2930,
+   "parts": 1
+  },
+  "W7136075696": {
+   "fetch": "FAIL HTTPError"
+  },
+  "W7166867193": {
+   "fetch": "ok 5326kb",
+   "words": 9060,
+   "parts": 3
+  },
+  "W7172005070": {
+   "fetch": "stage8-copy",
+   "words": 5404,
+   "parts": 2
+  },
+  "W4417299625": {
+   "fetch": "ok 4993kb",
+   "words": 15829,
+   "parts": 6
+  },
+  "W4415332657": {
+   "fetch": "ok 1940kb",
+   "words": 13168,
+   "parts": 4
+  },
+  "W7170093703": {
+   "fetch": "stage8-copy",
+   "words": 6168,
+   "parts": 2
+  },
+  "W7165646966": {
+   "fetch": "ok 1313kb",
+   "words": 5388,
+   "parts": 2
+  },
+  "W4407632353": {
+   "fetch": "ok 114kb",
+   "words": 3567,
+   "parts": 2
+  },
+  "W4412751227": {
+   "fetch": "FAIL HTTPError"
+  },
+  "W4415333036": {
+   "fetch": "ok 1259kb",
+   "words": 18689,
+   "parts": 5
+  },
+  "W4415972402": {
+   "fetch": "ok 2804kb",
+   "words": 11526,
+   "parts": 3
+  },
+  "W4416056217": {
+   "fetch": "ok 1968kb",
+   "words": 17964,
+   "parts": 6
+  },
+  "W7140316651": {
+   "fetch": "ok 394kb",
+   "words": 2535,
+   "parts": 1
+  },
+  "W7167424148": {
+   "fetch": "stage8-copy",
+   "words": 2914,
+   "parts": 1
+  },
+  "W4414970489": {
+   "fetch": "ok 1071kb",
+   "words": 8588,
+   "parts": 3
+  },
+  "W4416549951": {
+   "fetch": "stage8-copy",
+   "words": 3320,
+   "parts": 1
+  },
+  "W7166886473": {
+   "fetch": "ok 2983kb",
+   "words": 16693,
+   "parts": 5
+  },
+  "W7172000903": {
+   "fetch": "stage8-copy",
+   "words": 11910,
+   "parts": 3
+  },
+  "W4391800306": {
+   "fetch": "stage8-copy",
+   "words": 6822,
+   "parts": 2
+  },
+  "W4414692390": {
+   "fetch": "stage8-copy",
+   "words": 20855,
+   "parts": 6
+  },
+  "W4415744094": {
+   "fetch": "ok 326kb",
+   "words": 3847,
+   "parts": 2
+  },
+  "W4416398083": {
+   "fetch": "ok 3856kb",
+   "words": 6855,
+   "parts": 2
+  },
+  "W7126266967": {
+   "fetch": "FAIL HTTPError"
+  },
+  "W7127085515": {
+   "fetch": "FAIL HTTPError"
+  },
+  "W7134059863": {
+   "fetch": "ok 3749kb",
+   "words": 6854,
+   "parts": 2
+  },
+  "W7139077229": {
+   "fetch": "ok 575kb",
+   "words": 6645,
+   "parts": 2
+  },
+  "W7143297097": {
+   "fetch": "ok 1332kb",
+   "words": 6422,
+   "parts": 2
+  },
+  "W7165372851": {
+   "fetch": "ok 736kb",
+   "words": 5926,
+   "parts": 2
+  },
+  "W7166721213": {
+   "fetch": "ok 230kb",
+   "words": 6176,
+   "parts": 2
+  },
+  "W4414803168": {
+   "fetch": "ok 3489kb",
+   "words": 10790,
+   "parts": 3
+  },
+  "W4414804137": {
+   "fetch": "ok 2622kb",
+   "words": 7116,
+   "parts": 3
+  },
+  "W4415272474": {
+   "fetch": "ok 16854kb",
+   "words": 6120,
+   "parts": 2
+  },
+  "W4415275309": {
+   "fetch": "ok 969kb",
+   "words": 11548,
+   "parts": 4
+  },
+  "W4415281251": {
+   "fetch": "ok 2957kb",
+   "words": 19457,
+   "parts": 6
+  },
+  "W4415359071": {
+   "fetch": "stage8-copy",
+   "words": 3131,
+   "parts": 1
+  },
+  "W7130392031": {
+   "fetch": "FAIL HTTPError"
+  },
+  "W4393300635": {
+   "fetch": "stage8-copy",
+   "words": 35285,
+   "parts": 8
+  },
+  "W4415277328": {
+   "fetch": "ok 663kb",
+   "words": 10664,
+   "parts": 3
+  }
+ }
+}

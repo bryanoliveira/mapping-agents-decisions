@@ -1,0 +1,1307 @@
+{
+ "W7128513938": {
+  "title": "Receipt-Bound Capabilities: Membrane Tokens for Governed Interaction with Reality",
+  "hit": null,
+  "match": false
+ },
+ "W7160378519": {
+  "title": "BitMask OS: Transitive Permission Inheritance for Autonomous Agent Networks",
+  "hit": null,
+  "match": false
+ },
+ "W7165363951": {
+  "title": "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
+  "hit": {
+   "arxiv_id": "2606.20023v2",
+   "arxiv_title": "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
+   "score": 1.0,
+   "published": "2026-06-18"
+  },
+  "match": true
+ },
+ "W7166737382": {
+  "title": "Why Trust Your Agent? Empirical Security Gains from TRiSM-Guided Agentic Workflows in Healthcare",
+  "hit": {
+   "arxiv_id": "2606.28666v2",
+   "arxiv_title": "Why Trust Your Agent? Empirical Security Gains from TRiSM-Guided Agentic Workflows in Healthcare",
+   "score": 1.0,
+   "published": "2026-06-27"
+  },
+  "match": true
+ },
+ "W7167796228": {
+  "title": "Verifiable and Fair Registered Attribute-Based Multi-Hop Proxy Re-Encryption Scheme for LLM Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7171522810": {
+  "title": "Decentralized Granular Access Control for Agentic AI Systems in Critical Infrastructure",
+  "hit": {
+   "arxiv_id": "2607.22611v1",
+   "arxiv_title": "Decentralized Granular Access Control for Agentic AI Systems in Critical Infrastructure",
+   "score": 1.0,
+   "published": "2026-06-14"
+  },
+  "match": true
+ },
+ "W7139078043": {
+  "title": "Towards Reliable Local Security Agents: Verifiable Post-Training for Linux Privilege Escalation",
+  "hit": {
+   "arxiv_id": "2603.17673v3",
+   "arxiv_title": "Towards Reliable Local Security Agents: Verifiable Post-Training for Linux Privilege Escalation",
+   "score": 1.0,
+   "published": "2026-03-18"
+  },
+  "match": true
+ },
+ "W7160704940": {
+  "title": "Minimal Footprint as an Optimization Constraint for Safe LLM Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7125775954": {
+  "title": "Layered Self-Regulation of Artificial Intelligence Systems Managing Uncertainty, Preventing Hallucinations, and Governing Action Across High-Risk Domains",
+  "hit": null,
+  "match": false
+ },
+ "W7130575428": {
+  "title": "Evaluating Multi-Agent Defences Against Jailbreaking Attacks on Large Language Models",
+  "hit": {
+   "arxiv_id": "2506.23576v1",
+   "arxiv_title": "Evaluating Multi-Agent Defences Against Jailbreaking Attacks on Large Language Models",
+   "score": 1.0,
+   "published": "2025-06-30"
+  },
+  "match": true
+ },
+ "W7131876815": {
+  "title": "Training Agents to Self-Report Misbehavior",
+  "hit": {
+   "arxiv_id": "2602.22303v1",
+   "arxiv_title": "Training Agents to Self-Report Misbehavior",
+   "score": 1.0,
+   "published": "2026-02-25"
+  },
+  "match": true
+ },
+ "W7130727638": {
+  "title": "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+  "hit": {
+   "arxiv_id": "2602.16943v1",
+   "arxiv_title": "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+   "score": 1.0,
+   "published": "2026-02-18"
+  },
+  "match": true
+ },
+ "W7133293391": {
+  "title": "Jailbreaking Embodied LLMs via Action-level Manipulation",
+  "hit": {
+   "arxiv_id": "2603.01414v1",
+   "arxiv_title": "Jailbreaking Embodied LLMs via Action-level Manipulation",
+   "score": 1.0,
+   "published": "2026-03-02"
+  },
+  "match": true
+ },
+ "W7134107258": {
+  "title": "Routing Fragility in Agentic AI: Action-Level Policy Enforcement for Tool-Integrated LLM Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7160900317": {
+  "title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
+  "hit": {
+   "arxiv_id": "2605.10779v2",
+   "arxiv_title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
+   "score": 1.0,
+   "published": "2026-05-11"
+  },
+  "match": true
+ },
+ "W7172212976": {
+  "title": "A closed-loop consequence-governance runtime for AI agents: structural gating, counterfactual recovery, and adaptive hardening",
+  "hit": null,
+  "match": false
+ },
+ "W4415540040": {
+  "title": "Manipulating Multimodal Agents via Cross-Modal Prompt Injection",
+  "hit": {
+   "arxiv_id": "2504.14348v4",
+   "arxiv_title": "Manipulating Multimodal Agents via Cross-Modal Prompt Injection",
+   "score": 1.0,
+   "published": "2025-04-19"
+  },
+  "match": true
+ },
+ "W7138189915": {
+  "title": "MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers",
+  "hit": {
+   "arxiv_id": "2508.14925v2",
+   "arxiv_title": "MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers",
+   "score": 0.947,
+   "published": "2025-08-19"
+  },
+  "match": true
+ },
+ "W7140312607": {
+  "title": "Attacking LLMs and AI Agents: Advertisement Embedding Attacks Against Large Language Models",
+  "hit": {
+   "arxiv_id": "2508.17674v2",
+   "arxiv_title": "Attacking LLMs and AI Agents: Advertisement Embedding Attacks Against Large Language Models",
+   "score": 1.0,
+   "published": "2025-08-25"
+  },
+  "match": true
+ },
+ "W7126107253": {
+  "title": "Decentralized Digital Identity Management for Large Language Model Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7131383823": {
+  "title": "Authenticated and Offline-Verifiable Agent-to-Agent Messaging for LLM Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7163336130": {
+  "title": "Zero-trust Conceptual Architecture for Secure Integration of Large Language Models and Autonomous AI Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7161131777": {
+  "title": "Temporal Dynamics of Memory Poisoning in Web3-Style LLM Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7165459003": {
+  "title": "Execution Identity in Multi-Agent Systems: A Zero-Trust Runtime Governance Architecture (\u667a\u80fd\u9ad4\u7cfb\u7d71\u7684\u57f7\u884c\u671f\u8eab\u5206:\u96f6\u4fe1\u4efb\u904b\u884c\u6642\u6cbb\u7406\u67b6\u69cb)",
+  "hit": null,
+  "match": false
+ },
+ "W7165673943": {
+  "title": "AgenticOS: An Intent-Oriented Secure Operating System Architecture for Autonomous AI Agents",
+  "hit": {
+   "arxiv_id": "2606.21129v1",
+   "arxiv_title": "AgenticOS: An Intent-Oriented Secure Operating System Architecture for Autonomous AI Agents",
+   "score": 1.0,
+   "published": "2026-06-19"
+  },
+  "match": true
+ },
+ "W7166194161": {
+  "title": "Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents",
+  "hit": {
+   "arxiv_id": "2606.26479v1",
+   "arxiv_title": "Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents",
+   "score": 1.0,
+   "published": "2026-06-25"
+  },
+  "match": true
+ },
+ "W7166687811": {
+  "title": "Lineage: A UMA2.0 Protocol Extension for Multi-Hop LLM Agent Delegation",
+  "hit": null,
+  "match": false
+ },
+ "W7166826804": {
+  "title": "Unexpressible, Not Filtered: A Structural Framework for Governing AI-Agent Actions \u2014 the Network Intent Layer",
+  "hit": null,
+  "match": false
+ },
+ "W7163750053": {
+  "title": "Beyond Injection Detection: A Positive-Security Prompt Firewall that Closes the Scope and PHI Gap SOTA Classifiers Miss in Healthcare",
+  "hit": null,
+  "match": false
+ },
+ "W7164877522": {
+  "title": "Defending against Adaptive Prompt Injection Attacks via Reasoning-enabled Task Alignment",
+  "hit": {
+   "arxiv_id": "2606.15441v1",
+   "arxiv_title": "Defending against Adaptive Prompt Injection Attacks via Reasoning-enabled Task Alignment",
+   "score": 1.0,
+   "published": "2026-06-13"
+  },
+  "match": true
+ },
+ "W7164991756": {
+  "title": "PARSE: Provenance-Aware Retrieval Sanitization for Professional Domain LLM Agents",
+  "hit": {
+   "arxiv_id": "2606.17467v3",
+   "arxiv_title": "PARSE: Provenance-Aware Retrieval Sanitization for Professional Domain LLM Agents",
+   "score": 1.0,
+   "published": "2026-06-16"
+  },
+  "match": true
+ },
+ "W7160256211": {
+  "title": "Three Substrates, Seven Models, Six Tasks: A Comparative Empirical Evaluation of Structural Enforcement for AI Agent Runtimes",
+  "hit": null,
+  "match": false
+ },
+ "W7162127756": {
+  "title": "A HIPAA-Compliant Architecture for Agentic Clinical AI Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7163063718": {
+  "title": "SENTRY-DVL (v1.1): A Cascaded Hybrid Guardrail Architecture for Fact-Verification and Regulatory Compliance under the EU AI Act",
+  "hit": null,
+  "match": false
+ },
+ "W7163219506": {
+  "title": "AgentRedBench: Dynamic Redteaming and Integration-Aware Defense for LLM Agents over SaaS Integrations",
+  "hit": {
+   "arxiv_id": "2606.02240v3",
+   "arxiv_title": "AgentRedBench: Dynamic Redteaming and Integration-Aware Defense for LLM Agents over SaaS Integrations",
+   "score": 1.0,
+   "published": "2026-06-01"
+  },
+  "match": true
+ },
+ "W7161248118": {
+  "title": "Protocol-Layer Governance for LLM Agents: Identity-Bound Oversight with Zero-Modification Deployment and Multi-Hop Authority Propagation",
+  "hit": null,
+  "match": false
+ },
+ "W7161682596": {
+  "title": "Prompts Don't Protect: Architectural Enforcement via MCP Proxy for LLM Tool Access Control",
+  "hit": {
+   "arxiv_id": "2605.18414v3",
+   "arxiv_title": "Prompts Don't Protect: Architectural Enforcement via MCP Proxy for LLM Tool Access Control",
+   "score": 1.0,
+   "published": "2026-05-18"
+  },
+  "match": true
+ },
+ "W7162392471": {
+  "title": "SINT Protocol: Runtime Authorization and Evidence Logging for LLM-Driven Physical AI Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7162996603": {
+  "title": "Natoma: A Deterministic Authorization and Synchronization Proxy Framework for Agentic Data Clouds",
+  "hit": null,
+  "match": false
+ },
+ "W7163207925": {
+  "title": "Entitlement-Aware Authorization for MCP-Based AI Search and Chat Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7158130323": {
+  "title": "Typestate-Enforced Agent Loops: Making Policy Gates Unskippable at Compile Time",
+  "hit": null,
+  "match": false
+ },
+ "W7163148069": {
+  "title": "SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning",
+  "hit": {
+   "arxiv_id": "2606.01991v1",
+   "arxiv_title": "SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning",
+   "score": 1.0,
+   "published": "2026-06-01"
+  },
+  "match": true
+ },
+ "W7170148714": {
+  "title": "NEXUS: Structured Runtime Safety for Tool-Using LLM Agents",
+  "hit": {
+   "arxiv_id": "2607.19356v1",
+   "arxiv_title": "NEXUS: Structured Runtime Safety for Tool-Using LLM Agents",
+   "score": 1.0,
+   "published": "2026-05-25"
+  },
+  "match": true
+ },
+ "W7170156663": {
+  "title": "Verified Failover: Contract-Aware Validation for Multi-Provider LLM Architectures (CANON Engine)",
+  "hit": null,
+  "match": false
+ },
+ "W7141080439": {
+  "title": "Sovereign Engine Architecture (SEA) v1.0: A Paradigm for Persistent Digital Organisms",
+  "hit": null,
+  "match": false
+ },
+ "W7141461550": {
+  "title": "SEVerA: Verified Synthesis of Self-Evolving Agents",
+  "hit": {
+   "arxiv_id": "2603.25111v3",
+   "arxiv_title": "SEVerA: Verified Synthesis of Self-Evolving Agents",
+   "score": 1.0,
+   "published": "2026-03-26"
+  },
+  "match": true
+ },
+ "W7140970343": {
+  "title": "Supervising Ralph Wiggum: Exploring a Metacognitive Co-Regulation Agentic AI Loop for Engineering Design",
+  "hit": {
+   "arxiv_id": "2603.24768v2",
+   "arxiv_title": "Supervising Ralph Wiggum: Exploring a Metacognitive Co-Regulation Agentic AI Loop for Engineering Design",
+   "score": 1.0,
+   "published": "2026-03-25"
+  },
+  "match": true
+ },
+ "W7141156656": {
+  "title": "Adaptive Semantic Gates for Reliable Multi-Agent LLMs",
+  "hit": null,
+  "match": false
+ },
+ "W7142706133": {
+  "title": "A 13th Reliability Dimension: Temporal Consistency in LLM Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7142889952": {
+  "title": "Measuring Temporal Behavioral Drift in LLM Agents: The Constraint Consistency Score (CCS) Methodology",
+  "hit": null,
+  "match": false
+ },
+ "W7135093734": {
+  "title": "Beyond Distribution: Empirical Validation of Entity-Level Defense in Multi-Model AI Decision Protection",
+  "hit": null,
+  "match": false
+ },
+ "W7136075696": {
+  "title": "Real User Instruction: Black-Box Instruction Authentication Middleware Against Indirect Prompt Injection",
+  "hit": null,
+  "match": false
+ },
+ "W7140685623": {
+  "title": "The Cognitive Firewall:Securing Browser Based AI Agents Against Indirect Prompt Injection Via Hybrid Edge Cloud Defense",
+  "hit": null,
+  "match": false
+ },
+ "W7135043996": {
+  "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+  "hit": {
+   "arxiv_id": "2603.10749v2",
+   "arxiv_title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+   "score": 1.0,
+   "published": "2026-03-11"
+  },
+  "match": true
+ },
+ "W7135225108": {
+  "title": "OpenClaw PRISM: A Zero-Fork, Defense-in-Depth Runtime Security Layer for Tool-Augmented LLM Agents",
+  "hit": {
+   "arxiv_id": "2603.11853v1",
+   "arxiv_title": "OpenClaw PRISM: A Zero-Fork, Defense-in-Depth Runtime Security Layer for Tool-Augmented LLM Agents",
+   "score": 1.0,
+   "published": "2026-03-12"
+  },
+  "match": true
+ },
+ "W7147247395": {
+  "title": "SafeClaw-R: Towards Safe and Secure Multi-Agent Personal Assistants",
+  "hit": {
+   "arxiv_id": "2603.28807v1",
+   "arxiv_title": "SafeClaw-R: Towards Safe and Secure Multi-Agent Personal Assistants",
+   "score": 1.0,
+   "published": "2026-03-28"
+  },
+  "match": true
+ },
+ "W7148673145": {
+  "title": "A Multi-Evaluator Behavioural Governance Framework for LLM Agent Deployment",
+  "hit": null,
+  "match": false
+ },
+ "W7135231294": {
+  "title": "Taming OpenClaw: Security Analysis and Mitigation of Autonomous LLM Agent Threats",
+  "hit": {
+   "arxiv_id": "2603.11619v1",
+   "arxiv_title": "Taming OpenClaw: Security Analysis and Mitigation of Autonomous LLM Agent Threats",
+   "score": 1.0,
+   "published": "2026-03-12"
+  },
+  "match": true
+ },
+ "W7136907752": {
+  "title": "Uncovering Security Threats and Architecting Defenses in Autonomous Agents: A Case Study of OpenClaw",
+  "hit": {
+   "arxiv_id": "2603.12644v1",
+   "arxiv_title": "Uncovering Security Threats and Architecting Defenses in Autonomous Agents: A Case Study of OpenClaw",
+   "score": 1.0,
+   "published": "2026-03-13"
+  },
+  "match": true
+ },
+ "W7139075455": {
+  "title": "Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare",
+  "hit": {
+   "arxiv_id": "2603.17419v1",
+   "arxiv_title": "Caging the Agents: A Zero Trust Security Architecture for Autonomous AI in Healthcare",
+   "score": 1.0,
+   "published": "2026-03-18"
+  },
+  "match": true
+ },
+ "W7162752847": {
+  "title": "AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security",
+  "hit": {
+   "arxiv_id": "2605.29801v1",
+   "arxiv_title": "AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security",
+   "score": 1.0,
+   "published": "2026-05-28"
+  },
+  "match": true
+ },
+ "W7165923297": {
+  "title": "ActPlane: Programmable OS-Level Policy Enforcement for Agent Harnesses",
+  "hit": {
+   "arxiv_id": "2606.25189v2",
+   "arxiv_title": "ActPlane: Programmable OS-Level Policy Enforcement for Agent Harnesses",
+   "score": 1.0,
+   "published": "2026-06-23"
+  },
+  "match": true
+ },
+ "W7155185645": {
+  "title": "From Craft to Kernel: A Governance-First Execution Architecture and Semantic ISA for Agentic Computers",
+  "hit": {
+   "arxiv_id": "2604.18652v2",
+   "arxiv_title": "From Craft to Kernel: A Governance-First Execution Architecture and Semantic ISA for Agentic Computers",
+   "score": 1.0,
+   "published": "2026-04-20"
+  },
+  "match": true
+ },
+ "W7158209292": {
+  "title": "Think Before You Act -- A Neurocognitive Governance Model for Autonomous AI Agents",
+  "hit": {
+   "arxiv_id": "2604.25684v1",
+   "arxiv_title": "Think Before You Act -- A Neurocognitive Governance Model for Autonomous AI Agents",
+   "score": 1.0,
+   "published": "2026-04-28"
+  },
+  "match": true
+ },
+ "W7164998039": {
+  "title": "Cordon: Semantic Transactions for Tool-Using LLM Agents",
+  "hit": {
+   "arxiv_id": "2606.17573v1",
+   "arxiv_title": "Cordon: Semantic Transactions for Tool-Using LLM Agents",
+   "score": 1.0,
+   "published": "2026-06-16"
+  },
+  "match": true
+ },
+ "W7166808853": {
+  "title": "Beyond Prompted Caution and Guardrails: Runtime-Enforced Pre-Action Cognition for Trustworthy LLM Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7143424740": {
+  "title": "HNIR-CCP: Empirical Evaluation of Deterministic Control Planes for AI Agent Governance",
+  "hit": null,
+  "match": false
+ },
+ "W7159768105": {
+  "title": "TEOW-AGL: A Pre-Execution Governance Layer for Agentic AI Systems",
+  "hit": {
+   "arxiv_id": "2606.04306v2",
+   "arxiv_title": "Organizational Control Layer: Governance Infrastructure at the Execution Boundary of LLM Agent Systems",
+   "score": 0.412,
+   "published": "2026-06-03"
+  },
+  "match": false
+ },
+ "W7161683047": {
+  "title": "RAGF: Boundary Enforcement as Governance Infrastructure for Agentic AI in Regulated Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7162503435": {
+  "title": "EviACT: An Evidence-to-Action Framework for Agentic Program Repair",
+  "hit": {
+   "arxiv_id": "2605.27238v2",
+   "arxiv_title": "EviACT: An Evidence-to-Action Framework for Agentic Program Repair",
+   "score": 1.0,
+   "published": "2026-05-26"
+  },
+  "match": true
+ },
+ "W7163382166": {
+  "title": "Agentic Relationship Harm: Benchmarking and Gating Relational Manipulation in AI Agents",
+  "hit": {
+   "arxiv_id": "2606.03271v1",
+   "arxiv_title": "Agentic Relationship Harm: Benchmarking and Gating Relational Manipulation in AI Agents",
+   "score": 1.0,
+   "published": "2026-06-02"
+  },
+  "match": true
+ },
+ "W7117449765": {
+  "title": "Symbolic Governance for Probabilistic Intelligence: Why Governable AI Requires Symbolic Structure Without Reverting to Symbolic AI",
+  "hit": null,
+  "match": false
+ },
+ "W7123337608": {
+  "title": "NeoSpatial: Agentic AI Driven Solution, Revolutionizing Oil and Gas Exploration Geospatial Workflows",
+  "hit": null,
+  "match": false
+ },
+ "W7125181004": {
+  "title": "POLARIS: Typed Planning and Governed Execution for Agentic AI in Back-Office Automation",
+  "hit": {
+   "arxiv_id": "2601.11816v1",
+   "arxiv_title": "POLARIS: Typed Planning and Governed Execution for Agentic AI in Back-Office Automation",
+   "score": 1.0,
+   "published": "2026-01-16"
+  },
+  "match": true
+ },
+ "W7125480322": {
+  "title": "Introducing the Generative Application Firewall (GAF)",
+  "hit": {
+   "arxiv_id": "2601.15824v2",
+   "arxiv_title": "Introducing the Generative Application Firewall (GAF)",
+   "score": 1.0,
+   "published": "2026-01-22"
+  },
+  "match": true
+ },
+ "W7106319507": {
+  "title": "A Trust Architecture for Safe and Scalable AI Agents in Large-Scale Retail Fulfillment Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7125432823": {
+  "title": "NeuroFilter: Activation-Based Guardrails for Privacy-Conscious LLM Agents",
+  "hit": {
+   "arxiv_id": "2601.14660v3",
+   "arxiv_title": "NeuroFilter: Activation-Based Guardrails for Privacy-Conscious LLM Agents",
+   "score": 1.0,
+   "published": "2026-01-21"
+  },
+  "match": true
+ },
+ "W7126019230": {
+  "title": "Cognitive Equilibrium Protocol V1.0",
+  "hit": null,
+  "match": false
+ },
+ "W7170211014": {
+  "title": "ChannelGuard: Safe Models Do Not Compose into Safe Multi-Agent Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7204204669": {
+  "title": "AGENTIC AI AND POST-QUANTUM CRYPTOGRAPHY",
+  "hit": {
+   "arxiv_id": "2512.12989v3",
+   "arxiv_title": "Can Coding Agents Migrate to Post-Quantum Cryptography?",
+   "score": 0.723,
+   "published": "2025-12-15"
+  },
+  "match": false
+ },
+ "W7168250952": {
+  "title": "NetInjectBench: Benchmarking Indirect Prompt Injection in Tool-Using Large Language Model Agents for Network Operations",
+  "hit": {
+   "arxiv_id": "2607.10490v2",
+   "arxiv_title": "NetInjectBench: Benchmarking Indirect Prompt Injection in Tool-Using Large Language Model Agents for Network Operations",
+   "score": 1.0,
+   "published": "2026-07-11"
+  },
+  "match": true
+ },
+ "W7171389567": {
+  "title": "Governed Agentic Process Automation: A Floor-Safety Guarantee for Compliance-Critical LLM Routing",
+  "hit": null,
+  "match": false
+ },
+ "W7171371499": {
+  "title": "ToolGuardian: Declarative Security for AI Agent-Tool Interactions",
+  "hit": {
+   "arxiv_id": "2607.21835v1",
+   "arxiv_title": "ToolGuardian: Declarative Security for AI Agent-Tool Interactions",
+   "score": 1.0,
+   "published": "2026-07-23"
+  },
+  "match": true
+ },
+ "W7171488556": {
+  "title": "Beyond Aggregate Risk: Role-Stratified Conformal Risk Control for LLM Tool Calls",
+  "hit": {
+   "arxiv_id": "2607.24343v2",
+   "arxiv_title": "Beyond Aggregate Risk: Role-Stratified Conformal Risk Control for LLM Tool Calls",
+   "score": 1.0,
+   "published": "2026-07-27"
+  },
+  "match": true
+ },
+ "W7160287275": {
+  "title": "Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI",
+  "hit": {
+   "arxiv_id": "2605.02682v1",
+   "arxiv_title": "Hybrid Inspection and Task-Based Access Control in Zero-Trust Agentic AI",
+   "score": 1.0,
+   "published": "2026-05-04"
+  },
+  "match": true
+ },
+ "W7161438877": {
+  "title": "AIKernel: Formal Foundations for Trajectory Governance and the AIKernel.NET Runtime",
+  "hit": null,
+  "match": false
+ },
+ "W7162664689": {
+  "title": "AgentGuard: An Attribute-Based Access Control Framework for Tool-Use LLM-Based Agent",
+  "hit": {
+   "arxiv_id": "2605.28071v1",
+   "arxiv_title": "AgentGuard: An Attribute-Based Access Control Framework for Tool-Use LLM-Based Agent",
+   "score": 1.0,
+   "published": "2026-05-27"
+  },
+  "match": true
+ },
+ "W7165645617": {
+  "title": "Harness-MU: A Safe, Governed, and Effective Harness for Multi-User LLM Agents",
+  "hit": {
+   "arxiv_id": "2606.21856v1",
+   "arxiv_title": "Harness-MU: A Safe, Governed, and Effective Harness for Multi-User LLM Agents",
+   "score": 1.0,
+   "published": "2026-06-20"
+  },
+  "match": true
+ },
+ "W7168591401": {
+  "title": "Deontic Policies for Runtime Governance of Agentic AI Systems",
+  "hit": {
+   "arxiv_id": "2606.19464v1",
+   "arxiv_title": "Deontic Policies for Runtime Governance of Agentic AI Systems",
+   "score": 1.0,
+   "published": "2026-06-17"
+  },
+  "match": true
+ },
+ "W7169752906": {
+  "title": "The Missing Layer in Agentic AI: Runtime Authorization and Verifiable Execution for Autonomous AI Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7126440029": {
+  "title": "[P61] Depth Permission Gate: Hardware-Enforced Spawn-Depth Capability Restrictions for AI Agent Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7150786496": {
+  "title": "SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
+  "hit": {
+   "arxiv_id": "2604.02767v1",
+   "arxiv_title": "SentinelAgent: Intent-Verified Delegation Chains for Securing Federal Multi-Agent AI Systems",
+   "score": 1.0,
+   "published": "2026-04-03"
+  },
+  "match": true
+ },
+ "W7152401484": {
+  "title": "ClawLess: A Security Model of AI Agents",
+  "hit": {
+   "arxiv_id": "2604.06284v1",
+   "arxiv_title": "ClawLess: A Security Model of AI Agents",
+   "score": 1.0,
+   "published": "2026-04-07"
+  },
+  "match": true
+ },
+ "W7163869893": {
+  "title": "The Three-Ring Architecture: Governing Agents in the Era of On-Platform Organisations",
+  "hit": {
+   "arxiv_id": "2606.07119v1",
+   "arxiv_title": "The Three-Ring Architecture: Governing Agents in the Era of On-Platform Organisations",
+   "score": 1.0,
+   "published": "2026-06-05"
+  },
+  "match": true
+ },
+ "W7164370872": {
+  "title": "Beyond Mechanistic Interpretability: Rational AI as an External Intelligence Layer for Auditable AI Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7150853638": {
+  "title": "A Systematic Security Evaluation of OpenClaw and Its Variants",
+  "hit": {
+   "arxiv_id": "2604.03131v1",
+   "arxiv_title": "A Systematic Security Evaluation of OpenClaw and Its Variants",
+   "score": 1.0,
+   "published": "2026-04-03"
+  },
+  "match": true
+ },
+ "W7129194285": {
+  "title": "Edda: Constitutional Governance for AI Agent Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7155614642": {
+  "title": "The Backbone Pattern: A Graph-Substrate Architecture for Governing Multi-Agent AI Ecosystems",
+  "hit": null,
+  "match": false
+ },
+ "W7169754138": {
+  "title": "The Missing Layer in Agentic AI",
+  "hit": {
+   "arxiv_id": "2610.07675v1",
+   "arxiv_title": "EIO-Agents: The Missing Semantic Layer for AI Agent Evaluation",
+   "score": 0.609,
+   "published": "2026-10-06"
+  },
+  "match": false
+ },
+ "W7133310015": {
+  "title": "From Chat to Agent: Why Consent Breaks When AI Acts on Your Behalf",
+  "hit": null,
+  "match": false
+ },
+ "W7154972109": {
+  "title": "Implementing Dynamic Consent Mechanisms in Multi-Agent AI Systems: A Practical Framework",
+  "hit": null,
+  "match": false
+ },
+ "W7160930414": {
+  "title": "Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents",
+  "hit": {
+   "arxiv_id": "2605.08442v6",
+   "arxiv_title": "Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents",
+   "score": 1.0,
+   "published": "2026-05-08"
+  },
+  "match": true
+ },
+ "W7161679589": {
+  "title": "LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection",
+  "hit": {
+   "arxiv_id": "2605.17986v3",
+   "arxiv_title": "LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection",
+   "score": 1.0,
+   "published": "2026-05-18"
+  },
+  "match": true
+ },
+ "W7162542657": {
+  "title": "Aligning Provenance with Authorization: A Dual-Graph Defense for LLM Agents",
+  "hit": {
+   "arxiv_id": "2605.26497v1",
+   "arxiv_title": "Aligning Provenance with Authorization: A Dual-Graph Defense for LLM Agents",
+   "score": 1.0,
+   "published": "2026-05-26"
+  },
+  "match": true
+ },
+ "W7162515343": {
+  "title": "AgentSecBench: Measuring Prompt Injection, Privacy Leakage, and Tool-Use Integrity in LLM Agents",
+  "hit": {
+   "arxiv_id": "2605.26269v1",
+   "arxiv_title": "AgentSecBench: Measuring Prompt Injection, Privacy Leakage, and Tool-Use Integrity in LLM Agents",
+   "score": 1.0,
+   "published": "2026-05-25"
+  },
+  "match": true
+ },
+ "W7163537687": {
+  "title": "Caught in the Act(ivation): Toward Pre-Output and Multi-Turn Detection of Credential Exfiltration by LLM Agents",
+  "hit": {
+   "arxiv_id": "2606.04141v1",
+   "arxiv_title": "Caught in the Act(ivation): Toward Pre-Output and Multi-Turn Detection of Credential Exfiltration by LLM Agents",
+   "score": 1.0,
+   "published": "2026-06-02"
+  },
+  "match": true
+ },
+ "W7140082020": {
+  "title": "The Autonomy Tax: Defense Training Breaks LLM Agents",
+  "hit": {
+   "arxiv_id": "2603.19423v3",
+   "arxiv_title": "The Autonomy Tax: Defense Training Breaks LLM Agents",
+   "score": 1.0,
+   "published": "2026-03-19"
+  },
+  "match": true
+ },
+ "W7148317788": {
+  "title": "AgentWatcher: A Rule-based Prompt Injection Monitor",
+  "hit": {
+   "arxiv_id": "2604.01194v2",
+   "arxiv_title": "AgentWatcher: A Rule-based Prompt Injection Monitor",
+   "score": 1.0,
+   "published": "2026-04-01"
+  },
+  "match": true
+ },
+ "W7163716327": {
+  "title": "From Risk Classification to Action Plan Remediation: A Guardrail Feedback Driven Framework for LLM Agents",
+  "hit": {
+   "arxiv_id": "2606.05805v1",
+   "arxiv_title": "From Risk Classification to Action Plan Remediation: A Guardrail Feedback Driven Framework for LLM Agents",
+   "score": 1.0,
+   "published": "2026-06-04"
+  },
+  "match": true
+ },
+ "W4412751227": {
+  "title": "Personalized Constitutionally-Aligned Agentic Superego: Secure AI Behavior Aligned to Diverse Human Values",
+  "hit": {
+   "arxiv_id": "2506.13774v2",
+   "arxiv_title": "Personalized Constitutionally-Aligned Agentic Superego: Secure AI Behavior Aligned to Diverse Human Values",
+   "score": 1.0,
+   "published": "2025-06-08"
+  },
+  "match": true
+ },
+ "W7117134084": {
+  "title": "ResponsibilityGym: Moving Beyond \"Polite Failure\" in Agentic AI",
+  "hit": null,
+  "match": false
+ },
+ "W7117541488": {
+  "title": "Towards Responsible and Explainable AI Agents with Consensus-Driven Reasoning",
+  "hit": {
+   "arxiv_id": "2512.21699v1",
+   "arxiv_title": "Towards Responsible and Explainable AI Agents with Consensus-Driven Reasoning",
+   "score": 1.0,
+   "published": "2025-12-25"
+  },
+  "match": true
+ },
+ "W7123403230": {
+  "title": "CHASE: LLM Agents for Dissecting Malicious PyPI Packages",
+  "hit": {
+   "arxiv_id": "2601.06838v1",
+   "arxiv_title": "CHASE: LLM Agents for Dissecting Malicious PyPI Packages",
+   "score": 1.0,
+   "published": "2026-01-11"
+  },
+  "match": true
+ },
+ "W7124535329": {
+  "title": "SAGE-AI: Structured, Auditable, and Statistically Rigorous Evaluation of Agentic AI Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7124908610": {
+  "title": "MAARV: Multi-Agent Architecture for Runtime Verification",
+  "hit": null,
+  "match": false
+ },
+ "W7127201536": {
+  "title": "SORA-ATMAS: Adaptive trust management and multi-LLM aligned governance for future smart cities",
+  "hit": {
+   "arxiv_id": "2510.19327v1",
+   "arxiv_title": "SORA-ATMAS: Adaptive Trust Management and Multi-LLM Aligned Governance for Future Smart Cities",
+   "score": 1.0,
+   "published": "2025-10-22"
+  },
+  "match": true
+ },
+ "W7131663503": {
+  "title": "A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives",
+  "hit": {
+   "arxiv_id": "2602.21351v1",
+   "arxiv_title": "A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives",
+   "score": 1.0,
+   "published": "2026-02-24"
+  },
+  "match": true
+ },
+ "W7133555979": {
+  "title": "Contextualized Privacy Defense for LLM Agents",
+  "hit": {
+   "arxiv_id": "2603.02983v1",
+   "arxiv_title": "Contextualized Privacy Defense for LLM Agents",
+   "score": 1.0,
+   "published": "2026-03-03"
+  },
+  "match": true
+ },
+ "W7136693580": {
+  "title": "Financial Info AI Agent: Building a High-Accuracy Agentic Workflow for Investor Relations Analytics",
+  "hit": null,
+  "match": false
+ },
+ "W7139935683": {
+  "title": "Toward Reliable, Safe, and Secure LLMs for Scientific Applications",
+  "hit": {
+   "arxiv_id": "2603.18235v1",
+   "arxiv_title": "Toward Reliable, Safe, and Secure LLMs for Scientific Applications",
+   "score": 1.0,
+   "published": "2026-03-18"
+  },
+  "match": true
+ },
+ "W7154262578": {
+  "title": "Toward Explanatory Equilibrium: Verifiable Reasoning as a Coordination Mechanism under Asymmetric Information",
+  "hit": {
+   "arxiv_id": "2604.09917v1",
+   "arxiv_title": "Toward Explanatory Equilibrium: Verifiable Reasoning as a Coordination Mechanism under Asymmetric Information",
+   "score": 1.0,
+   "published": "2026-04-10"
+  },
+  "match": true
+ },
+ "W7162187778": {
+  "title": "SecureAgent: A Multi-Agent Large Language Model Framework for Context-Aware Vulnerability Detection and Patch Recommendation",
+  "hit": null,
+  "match": false
+ },
+ "W7162783883": {
+  "title": "Training Deliberative Monitors for Black-Box Scheming Detection",
+  "hit": {
+   "arxiv_id": "2605.29601v1",
+   "arxiv_title": "Training Deliberative Monitors for Black-Box Scheming Detection",
+   "score": 1.0,
+   "published": "2026-05-28"
+  },
+  "match": true
+ },
+ "W7163525477": {
+  "title": "Multi-Agent LLM Classification of STPA Context Tables",
+  "hit": null,
+  "match": false
+ },
+ "W7164050747": {
+  "title": "VERITAS: A Multi-Agent Verification-Based Framework for Reliable Intelligent Tutoring Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7164817118": {
+  "title": "PE Civil Bench: Advancing Agentic Retrieval-Augmented Generation Performance of Large Language Models on Exam Problems and Automated Component Design",
+  "hit": null,
+  "match": false
+ },
+ "W7165384430": {
+  "title": "MarketingMind: A Multi-Agent LLM Architecture for Federated Natural Language Querying Across Enterprise Marketing Data Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7167884064": {
+  "title": "SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets",
+  "hit": {
+   "arxiv_id": "2607.08681v1",
+   "arxiv_title": "SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets",
+   "score": 1.0,
+   "published": "2026-07-09"
+  },
+  "match": true
+ },
+ "W7124168536": {
+  "title": "PolicyGraph: A Policy-Gated MCP Runtime for Safe and Auditable Tool Execution",
+  "hit": null,
+  "match": false
+ },
+ "W7125491548": {
+  "title": "Automating NIST Compliance: An Agentic Zero-Trust Framework for GxP Environments",
+  "hit": null,
+  "match": false
+ },
+ "W7127158291": {
+  "title": "Secure-by-Default Guardrails for MCP-Based Tool Use in Multi-Modal LLM Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7154693164": {
+  "title": "Open Agent Trust Stack (OATS): A System Specification for Zero-Trust AI Agent Execution",
+  "hit": null,
+  "match": false
+ },
+ "W7155995016": {
+  "title": "Sovereign Agentic Loops: Decoupling AI Reasoning from Execution in Real-World Systems",
+  "hit": {
+   "arxiv_id": "2604.22136v1",
+   "arxiv_title": "Sovereign Agentic Loops: Decoupling AI Reasoning from Execution in Real-World Systems",
+   "score": 1.0,
+   "published": "2026-04-24"
+  },
+  "match": true
+ },
+ "W7160539043": {
+  "title": "AgentTrust: Runtime Safety Evaluation and Interception for AI Agent Tool Use",
+  "hit": {
+   "arxiv_id": "2605.04785v1",
+   "arxiv_title": "AgentTrust: Runtime Safety Evaluation and Interception for AI Agent Tool Use",
+   "score": 1.0,
+   "published": "2026-05-06"
+  },
+  "match": true
+ },
+ "W7151606460": {
+  "title": "Analyzing Code Injection Attacks on LLM-based Multi-Agent Systems in Software Development",
+  "hit": {
+   "arxiv_id": "2512.21818v1",
+   "arxiv_title": "Analyzing Code Injection Attacks on LLM-based Multi-Agent Systems in Software Development",
+   "score": 1.0,
+   "published": "2025-12-26"
+  },
+  "match": true
+ },
+ "W7154971979": {
+  "title": "Secure by Design: Quantifying Architectural Resilience and the Agents Rule of two",
+  "hit": null,
+  "match": false
+ },
+ "W7155192759": {
+  "title": "Veritas: Structuring and verifying LLM knowledge for logically consistent behavior tree generation in LLM-based agents",
+  "hit": null,
+  "match": false
+ },
+ "W7155195805": {
+  "title": "The Silent Risk: Security Vulnerabilities in AI-Enabled Pharmacovigilance Systems (Preprint)",
+  "hit": null,
+  "match": false
+ },
+ "W7171619975": {
+  "title": "Evaluating VLMs for Autonomous Agent-Driven Geometry Clipping Detection in Video Game QA",
+  "hit": {
+   "arxiv_id": "2607.25921v1",
+   "arxiv_title": "Evaluating VLMs for Autonomous Agent-Driven Geometry Clipping Detection in Video Game QA",
+   "score": 1.0,
+   "published": "2026-07-28"
+  },
+  "match": true
+ },
+ "W4407771039": {
+  "title": "Feasibility Study of Augmenting Teaching Assistants with AI for CS1 Programming Feedback",
+  "hit": null,
+  "match": false
+ },
+ "W4415398120": {
+  "title": "Toward Co-Working with Autonomous Agents: Rethinking Operations of Automation Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7108213612": {
+  "title": "A Trust Architecture for LLM-Assisted Workflows in Multi-Tenant Enterprise Systems",
+  "hit": null,
+  "match": false
+ },
+ "W7118119405": {
+  "title": "Admin Assist: An AI \u2013 Driven Configuration and Orchestration for Enterprise Application",
+  "hit": null,
+  "match": false
+ },
+ "W7126266967": {
+  "title": "A Design Science Approach for Agentic AI in Network Engineering: Autonomous Network Management Using AI Agents, Large Language Models (LLM) And Model Context Protocol (MCP) Mechanisms",
+  "hit": null,
+  "match": false
+ },
+ "W7127085515": {
+  "title": "\"The Era of AI Agents for Network Engineering\": Intent-Aware Auto Remediation for Network Disruption or Failures Using AI Agents, Large Language Models (LLM) and Model Context Protocol (MCP) Mechanisms",
+  "hit": null,
+  "match": false
+ },
+ "W7140124029": {
+  "title": "SETTE: A Human-Centric Framework for Operator Safety Monitoring in Industry 5.0",
+  "hit": null,
+  "match": false
+ },
+ "W7147489923": {
+  "title": "ReleaseScribe: an AI Agent for Automating Compliance Checklists in Product Release Processes",
+  "hit": null,
+  "match": false
+ },
+ "W7149614615": {
+  "title": "Multi-Agent Development of a Domain-Specific Scientific Application: Complexity Classes in Building StellarPop",
+  "hit": null,
+  "match": false
+ },
+ "W7151795601": {
+  "title": "LanG -- A Governance-Aware Agentic AI Platform for Unified Security Operations",
+  "hit": {
+   "arxiv_id": "2604.05440v1",
+   "arxiv_title": "LanG -- A Governance-Aware Agentic AI Platform for Unified Security Operations",
+   "score": 1.0,
+   "published": "2026-04-07"
+  },
+  "match": true
+ },
+ "W7156598769": {
+  "title": "Accountable Multi-Agent AI Systems: Orchestration Frameworks for Enterprise Workflow Automation with Human-in-the-Loop Verification",
+  "hit": null,
+  "match": false
+ },
+ "W7160622109": {
+  "title": "Developing A Virtual Leader Using NLP And AI",
+  "hit": null,
+  "match": false
+ },
+ "W7161683658": {
+  "title": "Multi-Agent System for Dynamic Business KPI Selection, Evaluation and Quantification Based on Oracle EBS",
+  "hit": null,
+  "match": false
+ },
+ "W7161689770": {
+  "title": "AI Governance & QA Integration Framework. Integrated Framework for Compliance, QA Software, ISO Standards, AI Governance and LLM-based AI Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7162665675": {
+  "title": "SmartEBM AI Agent: A Web-Based Platform for Streamlining Network Meta-Analysis via Human-AI Collaboration",
+  "hit": null,
+  "match": false
+ },
+ "W7163206926": {
+  "title": "OpsAgent: A Governance-Aware Agentic AI Framework for Autonomous Operational Reliability",
+  "hit": null,
+  "match": false
+ },
+ "W7163683585": {
+  "title": "A Governed Machine Learning Methodology for Clinical Screening in Latin American Health Systems: Development and Retrospective Evaluation (Preprint)",
+  "hit": null,
+  "match": false
+ },
+ "W7164045105": {
+  "title": "Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human",
+  "hit": {
+   "arxiv_id": "2606.08919v1",
+   "arxiv_title": "Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human",
+   "score": 1.0,
+   "published": "2026-06-08"
+  },
+  "match": true
+ },
+ "W7164337469": {
+  "title": "WorkMate: A Human-AI Collaborative Agent Infrastructure for Enterprise Organizational Governance",
+  "hit": null,
+  "match": false
+ },
+ "W7166716646": {
+  "title": "Multi-Agent LLM Architecture for Systems Engineering Automation",
+  "hit": null,
+  "match": false
+ },
+ "W7171521388": {
+  "title": "An Agentic Artificial-Intelligence Framework for Automated First-Principles X-ray Photoelectron Spectroscopy Calculations on High-Performance Computing",
+  "hit": null,
+  "match": false
+ },
+ "W7202245592": {
+  "title": "Schema-Enforced Approval Gates in Multi-Agent AI Orchestration: A Structural Approach to Human-in-the-Loop Governance",
+  "hit": null,
+  "match": false
+ },
+ "W4398161918": {
+  "title": "A Data-Intelligence-Intensive Bioinformatics Copilot System for Large-scale Omics Researches and Scientific Insights",
+  "hit": null,
+  "match": false
+ },
+ "W7116791346": {
+  "title": "NFVAgent: A Retrieval-Augmented LLM Agent for Resilient NFV Failure Recovery",
+  "hit": null,
+  "match": false
+ },
+ "W7134179185": {
+  "title": "LLM-Driven DAG Planning with Topological Execution for Multi-Agent AI Orchestration",
+  "hit": null,
+  "match": false
+ },
+ "W7151322664": {
+  "title": "SASAV: Self-Directed Agent for Scientific Analysis and Visualization",
+  "hit": {
+   "arxiv_id": "2604.03406v1",
+   "arxiv_title": "SASAV: Self-Directed Agent for Scientific Analysis and Visualization",
+   "score": 1.0,
+   "published": "2026-04-03"
+  },
+  "match": true
+ },
+ "W7151574861": {
+  "title": "Multi-Agent LLM Framework for Autonomous Network Fault Remediation",
+  "hit": null,
+  "match": false
+ },
+ "W7160613037": {
+  "title": "Comparative Analysis of AI Copilots, Autonomous AI Agents, and AI-Enabled Operating Systems in Software Development",
+  "hit": null,
+  "match": false
+ },
+ "W7165378460": {
+  "title": "Human-on-the-Loop Orchestration for AI-Assisted Legal Discovery",
+  "hit": {
+   "arxiv_id": "2606.19812v1",
+   "arxiv_title": "Human-on-the-Loop Orchestration for AI-Assisted Legal Discovery",
+   "score": 1.0,
+   "published": "2026-06-18"
+  },
+  "match": true
+ },
+ "W7165622330": {
+  "title": "CAST: Coordinated Agent Swarm Testing as a Substitute for Human Beta Testing in Web Application Development",
+  "hit": null,
+  "match": false
+ },
+ "W7166657907": {
+  "title": "AI Agents Can Already Autonomously Perform Experimental High Energy Physics",
+  "hit": {
+   "arxiv_id": "2603.20179v3",
+   "arxiv_title": "AI Agents Can Already Autonomously Perform Experimental High Energy Physics",
+   "score": 1.0,
+   "published": "2026-03-20"
+  },
+  "match": true
+ },
+ "W4411337258": {
+  "title": "GPTracker: A Large-Scale Measurement of Misused GPTs",
+  "hit": null,
+  "match": false
+ },
+ "W7128190254": {
+  "title": "IMPACTE: An AI-First Software Engineering Framework",
+  "hit": null,
+  "match": false
+ },
+ "W7130392031": {
+  "title": "Agentic AI Governance Framework for Real-Time Fraud Detection in Digital Payment Systems: A Multi-Layered Architecture for Financial Security",
+  "hit": null,
+  "match": false
+ },
+ "W7138861225": {
+  "title": "APPLIED CASES OF USING LARGE LANGUAGE MODELS (LLM) TO AUTOMATE COMPLIANCE PROCESSES IN A CREDIT INSTITUTION",
+  "hit": null,
+  "match": false
+ },
+ "W7154688343": {
+  "title": "GDPR Auto-Formalization with AI Agents and Human Verification",
+  "hit": {
+   "arxiv_id": "2604.14607v2",
+   "arxiv_title": "GDPR Auto-Formalization with AI Agents and Human Verification",
+   "score": 1.0,
+   "published": "2026-04-16"
+  },
+  "match": true
+ },
+ "W7161261042": {
+  "title": "Auditing Agent Harness Safety",
+  "hit": {
+   "arxiv_id": "2605.14271v2",
+   "arxiv_title": "Auditing Agent Harness Safety",
+   "score": 1.0,
+   "published": "2026-05-14"
+  },
+  "match": true
+ },
+ "W7165168374": {
+  "title": "From Retrieval to Autonomy: Governance and Accountability Challenges in Tool-Calling Large Language Model Agents",
+  "hit": null,
+  "match": false
+ },
+ "W7166307552": {
+  "title": "Digital Employee Architecture: A Governance Framework for Embedding Autonomous AI Agents in Enterprises",
+  "hit": null,
+  "match": false
+ },
+ "W7159946396": {
+  "title": "MINERVA: A Production Architecture for Hybrid Agents with Deterministic Decisions in Regulated Domains",
+  "hit": null,
+  "match": false
+ },
+ "W7172089076": {
+  "title": "Grounds, Frames, and Standing: The Absorbable and Irreducible Classes of Human Intervention in Agentic Work",
+  "hit": null,
+  "match": false
+ }
+}

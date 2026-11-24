@@ -1,0 +1,152 @@
+{
+ "theme": "Model Training and Optimization",
+ "extractions": [
+  {
+   "id": "W4396718668",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent simulation framework where doctor agents evolve through treating patient agents without manual data labeling, utilizing LLMs for planning and tool use.",
+   "experimental_setup": "MedQA benchmark (USMLE questions). Base models unstated. Baseline comparison against 'state-of-the-art medical agent methods'. N unstated (mentions 'tens of thousands' of patient agents in simulation).",
+   "results": "Evolved doctor agents outperform state-of-the-art medical agent methods on MedQA.",
+   "takeaways": "Simulated environments with LLM agents can facilitate agent evolution and improve performance on medical benchmarks without manual labeling of training data.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4405425144",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A benchmark (BLADE) and corresponding computational methods for automatically evaluating language model agents on open-ended data analysis tasks by matching diverse analytical representations to expert-derived ground truth.",
+   "experimental_setup": "BLADE benchmark (12 datasets, research questions from scientific literature). Base models unstated. Baselines unstated. Judged by automated computational methods matching to expert ground truth.",
+   "results": "Evaluation shows language models are often limited to basic analyses, while agents capable of interacting with underlying data demonstrate improved but non-optimal diversity in analytical decision making.",
+   "takeaways": "Automated evaluation of data-science agents requires methods to handle multiple valid approaches and representations; current agents show improved diversity with data access but remain sub-optimal compared to expert ground truth.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4409891286",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A hybrid approach combining Prompt Engineering with RAG for knowledge expansion and QLoRA fine-tuning on a dataset of human high-scoring battle replays formatted as multi-round dialogues to optimize decision-making.",
+   "experimental_setup": "Battles against heuristic bots in the pokellmon framework. Base model: Llama 3.1 8B. Comparison: Pre-modification agent vs. Modified agent. N unstated. Judge: Win rate metric.",
+   "results": "Winning rate against heuristic bots improved from 18% to 34%.",
+   "takeaways": "Combining RAG-based knowledge expansion with QLoRA fine-tuning on human expert replays can significantly improve the strategic decision-making of LLM agents in complex game environments.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Llama 3.1 8B"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7203686134",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent LLM system coordinating GPT-4o, Claude Sonnet 4, and Gemini 2.5 Pro with a PPO-based RL agent and a self-correcting module that monitors environment feedback to trigger recovery strategies.",
+   "experimental_setup": "Benchmarks: IWLS, OpenCores, EPFL. Base models: GPT-4o, Claude Sonnet 4, Gemini 2.5 Pro. Baseline: expert flows. N unstated. Judge: PDA metrics.",
+   "results": "12.4% PDA improvement over expert flows and 86.3% success rate on logic systems up to 500K gates.",
+   "takeaways": "Combining specialized LLMs for planning and reasoning with an RL agent for tool interaction and a self-correcting feedback loop can improve logic synthesis optimization over traditional expert flows.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4o",
+    "Claude Sonnet 4",
+    "Gemini 2.5 Pro"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7161741859",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "A protocol-layer specification (Pramana) defining a typed ClaimAttestation wire format with four variants (measurement, inference, analogy, citation) and associated verify() operations, formalized in TLA+ and extended via A2A/MCP manifests to enforce reachability, SLA, and offline re-verifiability.",
+   "experimental_setup": "Formal verification using TLC on three symmetry-reduced models (38,563 states); Python reference implementation tested with 84 unit tests; exploratory pilot (n=100, 2,275 reviewer calls) probing LLM-as-judge in code generation. Base models for the pilot are unstated.",
+   "results": "TLA+ verification: 38,563 reachable states, zero invariant violations. Python implementation: 84 tests passed. Pilot: 40-percentage-point raw FPR delta across corpora observed.",
+   "takeaways": "Standardizing the verification artifact as a typed wire format with deterministic or replayable verification operations enables offline auditability for autonomous agent networks, distinct from probabilistic verdict generation.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7139080621",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "ProRefine is an inference-time optimization method that uses an agentic loop of LLMs to generate and apply textual feedback to dynamically refine prompts for multi-step reasoning tasks.",
+   "experimental_setup": "Evaluated on five benchmark mathematical reasoning datasets. Baseline is zero-shot Chain-of-Thought. Base models are described as 'smaller' and 'larger' counterparts but specific model names are unstated. Number of instances/episodes is unstated. Judging method is unstated.",
+   "results": "ProRefine surpasses zero-shot Chain-of-Thought baselines by 3 to 37 percentage points on five mathematical reasoning datasets. It allows smaller models to approach the performance of larger counterparts.",
+   "takeaways": "Inference-time prompt refinement using an agentic loop of LLMs for textual feedback can significantly improve reasoning accuracy without additional training, enabling smaller models to perform comparably to larger ones.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4414857785",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A sequential multi-agent LLM framework (CREFT) that builds a base character graph via knowledge distillation and iteratively refines character composition, relation extraction, role identification, and group assignments using specialized agents.",
+   "experimental_setup": "Curated Korean drama dataset (size unstated). Compared against single-agent LLM baselines. Base models unstated. Judge unstated (likely automated metrics for accuracy/completeness).",
+   "results": "CREFT significantly outperforms single-agent LLM baselines in both accuracy and completeness on the Korean drama dataset. Specific numerical values are not provided in the abstract.",
+   "takeaways": "A sequential multi-agent pipeline with iterative refinement steps outperforms single-agent approaches for complex character relation extraction in long-form narratives.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7204714155",
+   "stratum": "typical",
+   "context": "industry",
+   "mechanism": "A multi-agent LLM system where Toyota's 'Five Whys' is used as a reviewer frame (epistemic-honesty scaffold) to force agents to ground claims in data, rather than as a decomposition tool.",
+   "experimental_setup": "Evaluated on a non-public power-consumption series with exogenous drivers and a clean benchmark with an in-data root. Compared against a matched baseline run to the same depth without the reviewer. Uses three seeds. Base models are not explicitly named in the abstract, though it references 'the strongest model'.",
+   "results": "In the three-seed mean, the scaffold raises contestation on the hard series and reconciles competing narratives onto the root on the clean benchmark. The matched baseline without the reviewer commits to a confident but unverified cause on the hard series.",
+   "takeaways": "Using 'Five Whys' as a reviewer frame in multi-agent LLM systems can improve epistemic honesty, helping the system retract ungrounded mechanisms and correctly identify when causes are exogenous or unverifiable.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "repeated-runs"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4412888169",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A preference optimization method (PGPO) that uses pseudocode-style plans (P-code Plan) as the planning structure, guided by two planning-oriented rewards to enhance agent reasoning and generalization.",
+   "experimental_setup": "Representative agent benchmarks; baselines described as 'current leading' but specific names unstated; N unstated; judge unstated.",
+   "results": "PGPO achieves superior performance on representative agent benchmarks and outperforms current leading baselines; analyses reveal reduced action errors and omissions during reasoning.",
+   "takeaways": "Using pseudocode-style plans instead of natural language plans improves agent generalization and efficiency, and optimizing for these plans via preference optimization reduces reasoning errors.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "theme": "Environment and Task Definition",
+ "eligible_for_agreement": false,
+ "n_works": 2,
+ "oa_pool": 1,
+ "works": [
+  {
+   "id": "W7166854776",
+   "title": "Law in Silico: Simulating Legal Society with LLM-Based Agents",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W7166854776.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7166854776/W7166854776.p01.L0001-0370.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166854776/W7166854776.p02.L0371-0777.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166854776/W7166854776.p03.L0778-1141.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166854776/W7166854776.p04.L1142-1546.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166854776/W7166854776.p05.L1547-2031.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166854776/W7166854776.p06.L2032-2810.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7166854776/W7166854776.p07.L2811-2920.txt"
+   ]
+  }
+ ]
+}

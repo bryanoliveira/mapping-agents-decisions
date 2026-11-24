@@ -1,0 +1,40 @@
+{
+ "theme": "Agent Control Flow and Orchestration",
+ "eligible_for_agreement": true,
+ "n_works": 2802,
+ "oa_pool": 1168,
+ "works": [
+  {
+   "id": "W7171776266",
+   "title": "From Single Chatbots to Governed Agent Ecosystems: An Agentic AI Pattern Catalogue and Orchestration Framework for Mission-Critical Hospital Information Management Systems",
+   "date": "2026-07-30",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171776266.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p01.L0001-0332.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p02.L0333-0646.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p03.L0647-0978.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p04.L0979-1308.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p05.L1309-1608.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p06.L1609-1899.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p07.L1900-1978.txt"
+   ]
+  },
+  {
+   "id": "W4406031118",
+   "title": "MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation",
+   "date": "2024-12-31",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4406031118.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4406031118/W4406031118.p01.L0001-0354.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4406031118/W4406031118.p02.L0355-0775.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4406031118/W4406031118.p03.L0776-0981.txt"
+   ]
+  }
+ ]
+}

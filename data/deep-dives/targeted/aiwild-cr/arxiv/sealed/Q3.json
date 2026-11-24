@@ -1,0 +1,353 @@
+{
+ "question": "Q3",
+ "extractions": {
+  "W4412751227": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A 'superego' agent that acts as a personalized oversight mechanism, dynamically steering AI planning by referencing user-selected 'Creed Constitutions' with adjustable adherence levels, and a real-time compliance enforcer that validates plans against these constitutions and a universal ethical floor before execution.",
+    "experimental_setup": "Benchmarks: HarmBench, AgentHarm. Base models: Gemini 2.5 Flash, GPT-4o, Claude Sonnet 4. Baselines: Not explicitly stated (implied comparison to unaligned or standard aligned systems). N: Unstated. Judging: Automated harm scores and refusal rates.",
+    "results": "Achieved up to a 98.3% harm score reduction and near-perfect refusal rates (e.g., 100% refusal rate with Claude Sonnet 4 on AgentHarm's harmful set) for leading LLMs like Gemini 2.5 Flash and GPT-4o.",
+    "takeaways": "Introducing a dedicated oversight agent that validates plans against personalized rule sets (constitutions) and a universal ethical floor before execution can dramatically reduce harmful outputs and improve personalized alignment in agentic systems.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Gemini 2.5 Flash",
+     "GPT-4o",
+     "Claude Sonnet 4"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7151606460": {
+   "placements": [
+    {
+     "decision_id": "D-0547",
+     "decision": "How is safety and security enforced against malicious inputs or outputs?",
+     "status": "open",
+     "option": "Multi-layered defense combining filtering, guardrails, and verification"
+    }
+   ],
+   "screening": {
+    "context": "software-engineering",
+    "mechanism": "A threat model and architectural analysis of LLM-based multi-agent systems (coder, reviewer, tester) for code generation, evaluating the impact of adding a security analysis agent on resilience to code injection attacks.",
+    "experimental_setup": "Evaluation of different multi-agent architectures (coder, coder-tester, coder-reviewer-tester, + security agent) against code injection attacks. Specific benchmark, number of instances, and base LLMs are unstated. Judge is the success rate of the injection attack.",
+    "results": "The coder-reviewer-tester architecture is more resilient but less efficient than coder or coder-tester. Adding a security analysis agent mitigates efficiency loss and improves resilience. Advanced code injection attacks using poisonous few-shot examples increase attack success rate from 0% to 71.95% against the security agent.",
+    "takeaways": "Multi-agent architectures with distinct roles (reviewer, tester) are more resilient to code injection than single-agent or simpler multi-agent setups, but efficiency trade-offs exist. Adding a dedicated security agent improves resilience but remains vulnerable to sophisticated few-shot poisoning in ",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7117541488": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A Responsible and Explainable AI Agent Architecture featuring a consortium of heterogeneous LLM/VLM agents that generate candidate outputs, followed by a dedicated reasoning agent that consolidates these outputs, enforces safety/policy constraints, and produces auditable decisions.",
+    "experimental_setup": "Evaluated across multiple real-world agentic AI workflows. Specific benchmarks, number of instances, base models, and baselines are unstated.",
+    "results": "Consensus-driven reasoning improves robustness, transparency, and operational trust across diverse application domains. No specific metrics or numbers are provided.",
+    "takeaways": "Multi-model consensus with a centralized reasoning layer for consolidation and constraint enforcement can enhance the explainability and responsibility of agentic AI systems.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7123403230": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "software-engineering",
+    "mechanism": "A collaborative hierarchical multi-agent architecture (CHASE) using a Plan-and-Execute coordination model, specialized Worker Agents for specific analysis aspects, and integration with deterministic security tools to mitigate LLM hallucinations and context confusion in malware detection.",
+    "experimental_setup": "Dataset of 3,000 PyPI packages (500 malicious, 2,500 benign). Base models unstated. Baselines unstated. Human evaluation conducted via survey with cybersecurity professionals on generated reports.",
+    "results": "98.4% recall, 0.08% false positive rate, and median analysis time of 4.5 minutes per package on the 3,000-package dataset.",
+    "takeaways": "Reliability in LLM-based security analysis is achieved by architecting systems that compensate for LLM weaknesses (like hallucination) through multi-agent coordination and deterministic tool integration, rather than solely improving individual model capabilities.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7127201536": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An adaptive trust management and multi-LLM governance framework that steers multiple LLMs toward policy-aligned outputs using cross-domain policies and trust regulation.",
+    "experimental_setup": "Evaluation with Weather, Traffic, and Safety agents using GPT, Grok, and DeepSeek. Baselines unstated, N unstated, specific benchmark metrics beyond MAE and R-score unstated.",
+    "results": "Reduced mean absolute error by 35% on average; R ≈ 0.85 for high-risk traffic plateaus; throughput of 13.8–17.2 req/s; execution times < 72 ms; governance delays < 100 ms for a 3-agent deployment.",
+    "takeaways": "Multi-LLM governance frameworks can enforce policy alignment and maintain real-time performance in distributed smart-city agent deployments.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [
+     "GPT",
+     "Grok",
+     "DeepSeek"
+    ],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7131663503": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A hierarchical multi-agent framework with a centralized Supervisor-Worker topology, strict data-type-aware routing, sandboxed deterministic code execution, and self-correction via execution feedback.",
+    "experimental_setup": "Use-case scenarios spanning physical oceanography and ecology; specific benchmarks, number of instances, base models, and baselines are unstated.",
+    "results": null,
+    "takeaways": "A hierarchical Supervisor-Worker architecture with data-type-aware routing and self-correction via execution feedback enables autonomous, multi-step data discovery and analysis in heterogeneous geoscientific repositories.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7133555979": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "Contextualized Defense Instructing (CDI), a paradigm where an instructor model generates step-specific privacy guidance during agent execution, trained via reinforcement learning on failure trajectories, integrated into the agent loop as a proactive intervention point.",
+    "experimental_setup": "Unified simulation framework comparing CDI against formalized baseline defenses (static/passive). Metrics: privacy preservation and helpfulness. Specific benchmark name, N, and base models are unstated.",
+    "results": "CDI achieves 94.2% privacy preservation and 80.6% helpfulness, outperforming baselines in balance, robustness to adversarial conditions, and generalization.",
+    "takeaways": "Proactive, context-aware instruction generated by a dedicated model and optimized via RL on failure trajectories offers a better privacy-helpfulness trade-off than static prompting or guarding mechanisms in multi-step agent execution.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7139935683": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A conceptual framework for trustworthy LLM agents in science, comprising a threat taxonomy, a multi-agent system for generating domain-specific adversarial benchmarks, and a multilayered defense architecture integrating red-teaming, boundary controls, and an internal Safety LLM Agent.",
+    "experimental_setup": null,
+    "results": null,
+    "takeaways": "General-purpose safety benchmarks are insufficient for scientific LLMs due to domain mismatch; a dedicated, multi-layered defense structure combining automated adversarial generation and internal safety agents is required for reliable deployment.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7154262578": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Explanatory Equilibrium: a design principle for multi-agent coordination where agents exchange structured reasoning artifacts (auditable claims) and receivers apply bounded verification via probabilistic audits under resource constraints.",
+    "experimental_setup": "Finance-inspired LLM setting with a Trader and a Risk Manager. Base models unstated, specific benchmark metrics unstated, comparison baselines unstated.",
+    "results": "In ambiguous proposals, auditable artifacts prevent the collapse of approval and welfare caused by conservative validation. Structured reasoning maintains consistently low bad-approval rates across varying audit intensities, budgets, and incentive regimes.",
+    "takeaways": "Scalable, safety-preserving coordination in LLM multi-agent systems depends on the disciplined externalization of reasoning into partially verifiable artifacts, not just on the strength of the audit.",
+    "has_evaluation": true,
+    "controls": [
+     "ablation"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7155995016": {
+   "placements": [
+    {
+     "decision_id": "D-0508",
+     "decision": "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?",
+     "status": "open",
+     "option": "Runtime interception and policy gating"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Sovereign Agentic Loops (SAL), a control-plane architecture that decouples LLM reasoning from execution by validating structured intents against system state and policy, featuring an obfuscation membrane and a cryptographically linked Evidence Chain.",
+    "experimental_setup": "OpenKedge prototype for cloud infrastructure; benchmark size unstated; baseline unstated; base model unstated; judged by policy layer and consistency checks.",
+    "results": "Blocks 93% of unsafe intents at the policy layer, rejects 7% via consistency checks, prevents unsafe executions in the benchmark, adds 12.4 ms median latency.",
+    "takeaways": "Decoupling LLM reasoning from execution via a validating control plane can enforce policy-bounded execution and identity isolation with minimal latency overhead.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7160539043": {
+   "placements": [
+    {
+     "decision_id": "D-0508",
+     "decision": "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?",
+     "status": "open",
+     "option": "Runtime interception and policy gating"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A runtime safety layer that intercepts agent tool calls before execution to return a structured verdict (allow, warn, block, review), combining a shell deobfuscation normalizer, SafeFix suggestions, RiskChain detection for multi-step attacks, and a cache-aware LLM-as-Judge for ambiguous inputs.",
+    "experimental_setup": "Evaluated on an internal 300-scenario benchmark and a 630-scenario real-world adversarial benchmark. Base models for the LLM-as-Judge component are unstated. Baselines are not explicitly named, though 'production-only ruleset' and 'patched ruleset' are compared.",
+    "results": "On the internal 300-scenario benchmark, the production-only ruleset achieved 95.0% verdict accuracy and 73.7% risk-level accuracy. On the 630-scenario benchmark, the patched ruleset achieved 96.7% verdict accuracy, including ~93% on shell-obfuscated payloads.",
+    "takeaways": "Runtime interception with a combination of deterministic normalization and LLM-based judgment can achieve high accuracy in detecting unsafe agent tool calls, including obfuscated payloads, with low latency.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7162783883": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A training pipeline for 'deliberative monitors' that uses a frontier teacher to generate structured rationales based on a scheming specification, filters them with a judge, and distills the high-quality rationales into smaller open-weight models using supervised fine-tuning and reinforcement learning to detect scheming from action-only trajectories.",
+    "experimental_setup": "Trained on five datasets and evaluated on six out-of-distribution agentic misalignment benchmarks. Compared against prompted frontier models (Gemini 3.1 Flash-Lite, GPT-5.4 Nano, Claude Haiku 4.5, Gemini 2.5 Pro, Gemini 3.1 Pro, GPT-5.4, Claude Sonnet 4.6, Claude Opus 4.6). Base model for the monitor is Qwen3.5-27B. Specific benchmark names and dataset details are not listed in the abstract.",
+    "results": "The trained Qwen3.5-27B monitor outperforms low-cost prompted frontier models (Gemini 3.1 Flash-Lite, GPT-5.4 Nano, Claude Haiku 4.5) and Gemini 2.5 Pro while achieving lower marginal inference cost. Stronger prompted monitors (Gemini 3.1 Pro, GPT-5.4, Claude Sonnet 4.6, Claude Opus 4.6) achieve higher performance but at 16-34x higher marginal inference cost. The trained monitors are positioned on the empirical cost-performance Pareto frontier.",
+    "takeaways": "Distilling deliberative rationales from a frontier teacher into a smaller open-weight model via SFT and RL creates a monitor that is more cost-effective than prompted low-cost frontier models and competitive with stronger models, offering a practical low-cost, low-FPR alternative for black-box schem",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "cost-matched-baseline"
+    ],
+    "base_models": [
+     "Qwen3.5-27B",
+     "Gemini 3.1 Flash-Lite",
+     "GPT-5.4 Nano",
+     "Claude Haiku 4.5",
+     "Gemini 2.5 Pro",
+     "Gemini 3.1 Pro",
+     "GPT-5.4",
+     "Claude Sonnet 4.6",
+     "Claude Opus 4.6"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7167884064": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A physics-constrained benchmark (SolarChain-Eval) that evaluates economic agents on utility, safety, and auditability, incorporating an LLM-based Planner/Auditor layer to define action bounds and revise high-risk actions with structured logging.",
+    "experimental_setup": "Benchmark: SolarChain-Eval (MDP). Policies compared: static, random, myopic, RL, RL+LLM. Base models for LLM layer unstated. N (episodes) unstated. Judged by automated metrics (utility, safety, slippage, etc.).",
+    "results": "RL agents improve market utility but produce unsafe behavior. Removing physics penalty leads to exploitation of invalid data. LLM Planner/Auditor improves auditability and mitigates selected risks but cannot fully compensate for misspecified rewards.",
+    "takeaways": "Trustworthy agentic evaluation in cyber-physical domains requires both hard physical constraints and transparent intervention traces from oversight layers; LLM auditors mitigate but do not eliminate risks from reward misspecification.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7171619975": {
+   "placements": [
+    {
+     "decision_id": "D-0547",
+     "decision": "How is safety and security enforced against malicious inputs or outputs?",
+     "status": "open",
+     "option": "Multi-layered defense combining filtering, guardrails, and verification"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Evaluation of Vision-Language Models (VLMs) for anomaly detection (geometry clipping) within an agent-driven game QA pipeline, using a custom exploration agent to collect visual observations and an automatic annotation pipeline for ground truth.",
+    "experimental_setup": "Benchmarked 6 VLMs (Gemini, GPT, Qwen, Gemma, Llama, Ministral) on a custom game level exploration task. Zero-shot prompting with 4 prompt variants. Ground truth from automatic annotation pipeline. Baselines are the other VLMs. N unstated.",
+    "results": "Gemini-3.1-Flash achieved the best overall accuracy and robustness to prompt variation. All models produced substantial false positives on visually ambiguous frames. Open-source models showed large precision-recall swings depending on prompt design.",
+    "takeaways": "Current VLMs are best suited as high-recall candidate filters in multi-stage QA pipelines rather than standalone bug detectors due to high false positive rates on ambiguous visual cues.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Gemini",
+     "GPT",
+     "Qwen",
+     "Gemma",
+     "Llama",
+     "Ministral"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  }
+ }
+}

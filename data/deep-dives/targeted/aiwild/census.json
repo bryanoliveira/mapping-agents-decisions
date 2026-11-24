@@ -1,0 +1,61 @@
+{
+ "generated": "2026-09-04",
+ "questions": {
+  "Q1": {
+   "title": "Is what the map calls *settled* measured or asserted?",
+   "decisions": [
+    "D-0434",
+    "D-0522",
+    "D-0540",
+    "D-0536",
+    "D-0533",
+    "D-0502",
+    "D-0575"
+   ],
+   "mode": "all",
+   "works_carrying": 61,
+   "oa": 11,
+   "readable": 11,
+   "unreadable": 0
+  },
+  "Q2": {
+   "title": "Where the map is *contested*, does anyone measure the alternatives against each other?",
+   "decisions": [
+    "D-0501",
+    "D-0504",
+    "D-0520",
+    "D-0598",
+    "D-0566"
+   ],
+   "mode": "all",
+   "works_carrying": 73,
+   "oa": 10,
+   "readable": 9,
+   "unreadable": 1
+  },
+  "Q3": {
+   "title": "For the largest *open* decisions, does the leading option report a control and a utility or latency cost?",
+   "decisions": [
+    "D-0507",
+    "D-0508",
+    "D-0547"
+   ],
+   "mode": "leading",
+   "works_carrying": 40,
+   "oa": 11,
+   "readable": 10,
+   "unreadable": 1
+  },
+  "Q4": {
+   "title": "What does the human-oversight literature actually measure about approval gates?",
+   "decisions": [
+    "D-0996"
+   ],
+   "mode": "hitl",
+   "works_carrying": 62,
+   "oa": 21,
+   "readable": 18,
+   "unreadable": 3
+  }
+ }
+}

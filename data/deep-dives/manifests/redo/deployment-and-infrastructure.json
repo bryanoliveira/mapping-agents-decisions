@@ -1,0 +1,38 @@
+{
+ "theme": "Deployment and Infrastructure",
+ "eligible_for_agreement": true,
+ "n_works": 65,
+ "oa_pool": 23,
+ "works": [
+  {
+   "id": "W4389422760",
+   "title": "Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models",
+   "date": "2023-10-06",
+   "cites": 10,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4389422760.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4389422760/W4389422760.p01.L0001-0326.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4389422760/W4389422760.p02.L0327-0664.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4389422760/W4389422760.p03.L0665-1050.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4389422760/W4389422760.p04.L1051-1436.txt"
+   ]
+  },
+  {
+   "id": "W4414581167",
+   "title": "CoopReflect: Towards Natural Language Communication for Cooperative Autonomous Driving via Multi-Agent Learning",
+   "date": "2026-05-24",
+   "cites": 1,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4414581167.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4414581167/W4414581167.p01.L0001-0291.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414581167/W4414581167.p02.L0292-0570.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414581167/W4414581167.p03.L0571-0854.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414581167/W4414581167.p04.L0855-1166.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "question": "Q3",
+ "title": "For the largest *open* decisions, does the leading option report a control and a utility or latency cost?",
+ "decisions": [
+  "D-0507",
+  "D-0508",
+  "D-0547"
+ ],
+ "mode": "leading",
+ "n_works_carrying": 40,
+ "n_oa": 11,
+ "n_readable": 10,
+ "unreadable": [
+  {
+   "id": "W4412751227",
+   "title": "Personalized Constitutionally-Aligned Agentic Superego: Secure AI Behavior Aligned to Diverse Human Values",
+   "why": "FAIL HTTPError"
+  }
+ ],
+ "works": [
+  {
+   "id": "W4407632353",
+   "title": "AgentGuard: Repurposing Agentic Orchestrator for Safety Evaluation of Tool Orchestration",
+   "date": "2025-02-13",
+   "cites": 2,
+   "type": "preprint",
+   "words": 3567,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4407632353.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4407632353/W4407632353.p01.L0001-0322.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4407632353/W4407632353.p02.L0323-0330.txt"
+   ]
+  },
+  {
+   "id": "W4414970489",
+   "title": "Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code",
+   "date": "2025-10-04",
+   "cites": 0,
+   "type": "preprint",
+   "words": 8588,
+   "decisions": [
+    [
+     "D-0508",
+     "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4414970489.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414970489/W4414970489.p01.L0001-0418.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414970489/W4414970489.p02.L0419-0833.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414970489/W4414970489.p03.L0834-0843.txt"
+   ]
+  },
+  {
+   "id": "W4416549951",
+   "title": "Securing AI Agents Against Prompt Injection Attacks",
+   "date": "2025-11-19",
+   "cites": 0,
+   "type": "preprint",
+   "words": 3320,
+   "decisions": [
+    [
+     "D-0547",
+     "How is safety and security enforced against malicious inputs or outputs?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4416549951.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416549951/W4416549951.p01.L0001-0550.txt"
+   ]
+  },
+  {
+   "id": "W7140316651",
+   "title": "Designing Guardrails and Safety Mechanisms for Autonomous Enterprise AI Agents Preventing Hallucinations, Runaway Actions, and Data Leakage",
+   "date": "2026-03-25",
+   "cites": 0,
+   "type": "article",
+   "words": 2535,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7140316651.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7140316651/W7140316651.p01.L0001-0499.txt"
+   ]
+  },
+  {
+   "id": "W7172000903",
+   "title": "Security Risk Assessment and Layered Protection Strategies for Large Language Model Banking Chatbots with Privacy Considerations",
+   "date": "2026-07-29",
+   "cites": 0,
+   "type": "article",
+   "words": 11910,
+   "decisions": [
+    [
+     "D-0547",
+     "How is safety and security enforced against malicious inputs or outputs?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7172000903.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172000903/W7172000903.p01.L0001-0457.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172000903/W7172000903.p02.L0458-0954.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172000903/W7172000903.p03.L0955-1341.txt"
+   ]
+  }
+ ],
+ "shard": "b"
+}

@@ -1,0 +1,141 @@
+{
+ "theme": "Input Interpretation and Intent Handling",
+ "extractions": [
+  {
+   "id": "W4395443878",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A framework (PRELUDE) that infers latent user preference descriptions from historical edits using an algorithm (CIPHER) that leverages an LLM to map edits to preference contexts, followed by retrieval of k-closest contexts to form aggregate preference prompts for future generation, avoiding fine-tuning.",
+   "experimental_setup": "Two interactive environments (summarization, email writing). Base model for agent is unstated (GPT-4 is used as the simulated user). Compared against several baselines. Metric is edit distance cost and LLM query cost. N unstated.",
+   "results": "CIPHER outperforms several baselines by achieving the lowest edit distance cost with a small overhead in LLM query cost on both tasks. Learned preferences show significant similarity to ground truth latent preferences.",
+   "takeaways": "Inferring latent user preferences from edits and using them to construct prompts (via retrieval over context) can improve alignment and reduce user editing effort without the costs and risks of fine-tuning the base LLM.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4410822280",
+   "stratum": "seminal",
+   "context": "education",
+   "mechanism": "A multimodal conversational agent based on GPT-4o that generates document-grounded responses with interleaved text and figures, featuring an interface that allows instant navigation to source text and figures for verification.",
+   "experimental_setup": "Qualitative observations of MuDoC responses; no quantitative benchmark, baseline, or N stated.",
+   "results": "Qualitative strengths and limitations of the system are discussed; no quantitative metrics reported.",
+   "takeaways": "Integrating direct visual grounding from documents into the response generation loop and providing an interface for immediate source verification can enhance trustworthiness in document-grounded AI systems.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [
+    "GPT-4o"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4408985662",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "A ReWOO-based LLM agent framework designed to perform process discovery, identify problems, generate domain knowledge, and propose process improvements.",
+   "experimental_setup": "Experiments on a range of business processes; specific benchmarks, number of instances, base models, and baselines are unstated.",
+   "results": "The abstract claims the system can insert meaningful domain knowledge into process mining tool interactions, but provides no specific metrics or numerical results.",
+   "takeaways": "LLM-based ReWOO agents can be integrated into process mining workflows to assist with domain knowledge generation and process improvement suggestions.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415271900",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM agent architecture featuring a Bayesian-optimized emotional intelligence engine that treats emotional expression in negotiation as a sequential decision-making problem, using online learning to tune emotional transition policies.",
+   "experimental_setup": "Proposed benchmark of simulated debt recovery scenarios; compared against non-adaptive and emotion-agnostic baselines; base models unstated; N unstated; judge unstated.",
+   "results": "EmoDebt substantially outperforms non-adaptive and emotion-agnostic baselines in success rate and operational efficiency.",
+   "takeaways": "Reframing emotional expression as a sequential decision problem optimized via Bayesian optimization allows LLM agents to develop robust counter-strategies against adversarial emotional manipulation in negotiations.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4414971702",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM-driven agentic system that directs conversation flow, determines interactive behaviors for both participants, and infers intentions to form a feedback loop, coupled with a dual-person gesture generation model based on auto-regressive diffusion.",
+   "experimental_setup": "User studies and quantitative evaluations for dyadic interaction quality. Specific benchmarks, number of instances, base LLMs, and comparison baselines are unstated.",
+   "results": "Significant improvement in the quality of dyadic interactions and production of natural, synchronized nonverbal behaviors. Specific numerical metrics are unstated.",
+   "takeaways": "Combining an LLM agent for high-level behavioral guidance with a specialized diffusion model for low-level motion synthesis can produce realistic and synchronized nonverbal behaviors in dyadic conversations.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415125663",
+   "stratum": "frontier",
+   "context": "software-engineering",
+   "mechanism": "A multi-agent LLM framework that includes a specialized 'ethics advocate' agent which critiques system descriptions and generates drafts of ethics requirements.",
+   "experimental_setup": "Two case studies from different contexts. Compared against ethics requirements identified by researchers in 30-minute interviews. Base models unstated. Number of instances (case studies) is 2.",
+   "results": "The framework captures the majority of ethics requirements identified by human researchers and introduces additional relevant requirements, but exhibits reliability issues.",
+   "takeaways": "Multi-agent LLM frameworks can automate the initial drafting of ethics requirements, but human feedback is essential due to reliability issues in the generated output.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4408042174",
+   "stratum": "typical",
+   "context": "finance",
+   "mechanism": "An end-to-end LLM framework for robo-advisory featuring dynamic client profiling, risk aversion estimation, portfolio optimization, and a customized Asset Selector Agent within a multi-agent workflow.",
+   "experimental_setup": "The abstract describes an 'end-to-end solution' and 'iterative development' but does not specify a benchmark, number of instances, base models, baselines, or evaluation metrics. Evaluation details are unstated.",
+   "results": null,
+   "takeaways": "LLMs can transform rigid robo-advisors into humanized systems that engage investors in asset selection and better understand their goals through dynamic profiling and multi-agent workflows.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417163360",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "A multimodal framework that fuses satellite vision features with LLM-generated and AI-agent-retrieved text to predict household wealth, specifically testing whether agent-induced novelty or platonic representation alignment improves prediction.",
+   "experimental_setup": "DHS data from African neighborhoods (approx. 60,000 clusters), high-resolution Landsat images, LLM-generated text, and AI-agent-retrieved web text. Five pipelines compared: vision-only, LLM-only, agent-only, joint encoder, and ensemble. Baselines include vision-only and LLM-only. Evaluation metric is R-squared on out-of-sample splits.",
+   "results": "Fusing vision and agent/LLM-generated text improved wealth prediction R-squared to 0.77 vs. 0.63 for vision-only on out-of-sample splits. Median cosine similarity across modalities was approximately 0.60 after alignment. Agent-retrieved data yielded only marginal and unstable gains across splits.",
+   "takeaways": "Fusing vision with LLM/agent-generated text improves socioeconomic prediction over vision-only baselines, but agent-specific retrieval provides limited and unstable novelty compared to LLM internal knowledge.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417239975",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "An adaptive agentic framework that synthesizes visual, audio, and textual modalities through a three-step pipeline: category understanding to infer themes, dynamic schema generation for domain-specific entities, and schema-guided semantic retrieval for entity extraction.",
+   "experimental_setup": null,
+   "results": null,
+   "takeaways": "A model-agnostic agentic architecture can be constructed to handle multimodal entity discovery by decoupling category inference, schema generation, and extraction, allowing flexible integration of various VLMs and LLMs.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

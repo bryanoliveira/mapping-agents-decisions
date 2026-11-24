@@ -1,0 +1,136 @@
+{
+ "theme": "Interpretability and Auditability",
+ "eligible_for_agreement": true,
+ "n_works": 59,
+ "oa_pool": 16,
+ "works": [
+  {
+   "id": "W4415199060",
+   "title": "Pre-Act: Multi-Step Planning and Reasoning Improves Acting in LLM Agents",
+   "date": "2025-05-15",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415199060.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415199060/W4415199060.p01.L0001-0341.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415199060/W4415199060.p02.L0342-0769.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415199060/W4415199060.p03.L0770-0857.txt"
+   ]
+  },
+  {
+   "id": "W4416018789",
+   "title": "Multi-agent AI enables evidence-based cell annotation in single-cell transcriptomics",
+   "date": "2025-11-07",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416018789.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416018789/W4416018789.p01.L0001-0707.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416018789/W4416018789.p02.L0708-0998.txt"
+   ]
+  },
+  {
+   "id": "W4416457564",
+   "title": "RulePilot: An LLM-Powered Agent for Security Rule Generation",
+   "date": "2025-11-15",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416457564.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416457564/W4416457564.p01.L0001-0269.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416457564/W4416457564.p02.L0270-0569.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416457564/W4416457564.p03.L0570-0831.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416457564/W4416457564.p04.L0832-0911.txt"
+   ]
+  },
+  {
+   "id": "W7170656258",
+   "title": "Language Model Council: A Multi-Agent Framework using Explainable AI",
+   "date": "2026-07-24",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7170656258.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7170656258/W7170656258.p01.L0001-0342.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7170656258/W7170656258.p02.L0343-0506.txt"
+   ]
+  },
+  {
+   "id": "W4416591440",
+   "title": "AudAgent: Automated Auditing of Privacy Policy Compliance in AI Agents",
+   "date": "2026-07-01",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416591440.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416591440/W4416591440.p01.L0001-0272.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416591440/W4416591440.p02.L0273-0555.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416591440/W4416591440.p03.L0556-0833.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416591440/W4416591440.p04.L0834-1067.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416591440/W4416591440.p05.L1068-1392.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416591440/W4416591440.p06.L1393-1600.txt"
+   ]
+  },
+  {
+   "id": "W7165865670",
+   "title": "Incremental IFC updates with 'why' and 'how': A case of IFC extension for LLM agent-enhanced simulation-based optimization for building energy efficiency",
+   "date": "2026-06-22",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7165865670.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7165865670/W7165865670.p01.L0001-0414.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7165865670/W7165865670.p02.L0415-0504.txt"
+   ]
+  },
+  {
+   "id": "W7167630435",
+   "title": "A Multi-Agent AI Framework for Automated Research Data Analysis with Blockchain-Based Audit Trail",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7167630435.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7167630435/W7167630435.p01.L0001-0471.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7167630435/W7167630435.p02.L0472-0548.txt"
+   ]
+  },
+  {
+   "id": "W4417071387",
+   "title": "Enabling Regulatory Multi-Agent Collaboration: Architecture, Challenges, and Solutions",
+   "date": "2025-09-11",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417071387.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417071387/W4417071387.p01.L0001-0311.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417071387/W4417071387.p02.L0312-0466.txt"
+   ]
+  },
+  {
+   "id": "W4392874047",
+   "title": "Enhancing Trust in Autonomous Agents: An Architecture for Accountability and Explainability through Blockchain and Large Language Models",
+   "date": "2024-03-14",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4392874047.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4392874047/W4392874047.p01.L0001-0317.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4392874047/W4392874047.p02.L0318-0661.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4392874047/W4392874047.p03.L0662-0973.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4392874047/W4392874047.p04.L0974-1290.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4392874047/W4392874047.p05.L1291-1560.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4392874047/W4392874047.p06.L1561-1707.txt"
+   ]
+  }
+ ]
+}

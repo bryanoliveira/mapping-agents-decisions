@@ -1,0 +1,149 @@
+{
+ "theme": "Resource Allocation and Efficiency",
+ "extractions": [
+  {
+   "id": "W4393247776",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "An operating system architecture (AIOS) that isolates LLM resources and services (scheduling, context, memory, storage, access control) into a kernel to manage agent execution and resource allocation.",
+   "experimental_setup": "Benchmark: serving agents built by various agent frameworks. Baselines: unstated (implied to be non-AIOS configurations). N: unstated. Judge: unstated.",
+   "results": "Up to 2.1x faster execution for serving agents.",
+   "takeaways": "Isolating resource management and scheduling into a dedicated kernel layer can significantly improve the efficiency of serving LLM-based agents compared to standard agent frameworks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4405023514",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "A structured generation engine (XGrammar) that accelerates context-free grammar constrained decoding by partitioning vocabulary into pre-checkable context-independent tokens and runtime-interpreted context-dependent tokens, utilizing grammar transformations and a persistent stack, and co-designing with the inference engine to overlap grammar computation with GPU execution.",
+   "experimental_setup": "Benchmark unstated, baseline 'existing solutions' unstated, N unstated, base models unstated, judge unstated.",
+   "results": "Up to 100x speedup over existing solutions; near-zero overhead structure generation in end-to-end low-LLM serving.",
+   "takeaways": "Structured generation overhead can be significantly reduced by separating context-independent and dependent token checks and overlapping grammar execution with GPU inference, enabling near-zero overhead constrained decoding.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415769872",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "An edge-cloud hybrid AI agent framework that combines local execution (Docker/VSCode) for privacy and low-latency semantic search with optional cloud LLM API calls for complex reasoning and task generation.",
+   "experimental_setup": null,
+   "results": null,
+   "takeaways": "Hybrid architectures can mitigate the trade-off between LLM reasoning capability and data privacy/latency in development tools by keeping sensitive code processing local while leveraging cloud models for high-level tasks.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7172173203",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A steering policy that adaptively adjusts the per-call reasoning effort of an LLM agent based on a patience counter, alongside a normalized cost accounting metric for fair comparison.",
+   "experimental_setup": "Evaluated on 3 test designs unseen during training (21 training designs used for fitting). Compared against fixed-effort baselines and the 'Dr. RTL' state-of-the-art system. Base models unstated. Judged by PPA Figure of Merit (FoM) and normalized dollar cost.",
+   "results": "The adaptive effort policy lowered the FoM by 23-27% (where best fixed effort reached 16-23%) at equal normalized cost. Ares closed up to 83% of the gap to a hand-optimized counterpart and reached a 25% deeper FoM than Dr. RTL at 12% of its tokens.",
+   "takeaways": "Adaptive allocation of reasoning effort (escalating only when progress stalls) is more effective than fixed effort or engineered memory for cost-aware LLM agent optimization, and normalized cost metrics are necessary for fair comparison.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "equal-budget-comparison"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7203662383",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "An agent-aware KV-cache runtime layer that learns agent execution transitions online to guide cache eviction and proactive prefetching, rather than relying on recency-based replacement.",
+   "experimental_setup": "Representative real-world multi-agent workloads, base models unstated (mentions generalization to larger models), baseline unstated (implies existing reactive systems), N unstated, judged by system metrics (TTFT, latency, throughput, hit rate).",
+   "results": "KV-cache hit rate improved by 10-18 percentage points; mean TTFT reduced by 18-45%; mean per-turn latency lowered by 29-38%; peak throughput increased by up to 57%. For larger models, TTFT reduced by up to 54% with 37% higher throughput.",
+   "takeaways": "Agent execution semantics provide a more effective signal for KV-cache management than recency alone, enabling significant latency and throughput improvements in multi-agent serving.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7170155906",
+   "stratum": "frontier",
+   "context": "education",
+   "mechanism": "A multi-agent embodied conversational system that uses a 'generate-evaluate-regenerate' loop involving multiple LLM agents and a level classifier to produce dialogue adapted to the learner's CEFR proficiency level.",
+   "experimental_setup": "Pilot study with Japanese university students comparing the proposed system against an unsimplified embodied conversational agent. N unstated. Judged by CEFR level classification of output and FLA measurements.",
+   "results": "87.4% of dialogue sentences from the proposed system fell within one predicted CEFR level of the learner's proficiency, compared to 54.1% for the unsimplified agent. No statistically significant reduction in FLA levels was found.",
+   "takeaways": "Using a multi-agent generate-evaluate-regenerate loop with a level classifier significantly improves the accuracy of language level adaptation in conversational agents, though small sample sizes may obscure effects on affective outcomes like anxiety.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4415913012",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "A multi-tenant service fabric that decomposes LLM workflows into fine-grained operators with lineage, using a global control plane to batch requests and select workers based on a utility function, and a data plane of stateless workers backed by a content-addressable store.",
+   "experimental_setup": "Compared with baseline solutions; specific benchmarks, number of instances, and base models are unstated.",
+   "results": "Up to 3.8x cost reduction and 2.0x lower energy usage compared to baselines, with similar or better latency.",
+   "takeaways": "Decomposing LLM workflows into fine-grained operators and managing them via a shared service fabric with global batching and worker selection can significantly reduce cost and energy usage while maintaining latency.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4407759866",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "An Extractor-Generator framework that automates prompt optimization for LLM agents by extracting features from gold-standard input-output examples and iteratively generating improved prompts based on underperforming cases.",
+   "experimental_setup": "Empirical evaluations on gold-standard input-output examples; specific benchmarks, base models, and comparison baselines are not stated in the abstract.",
+   "results": "The framework significantly enhances the performance of prompt-optimized agents; specific metrics or numerical values are not provided in the abstract.",
+   "takeaways": "Automating prompt optimization through feature extraction and iterative generation can improve the contextual adaptability and performance of LLM-based agents in domain-specific scenarios.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416781458",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A reinforcement learning method (ToolOrchestra) for training small orchestrator models that coordinate multiple LLMs and tools using outcome-, efficiency-, and user-preference-aware rewards.",
+   "experimental_setup": "Benchmarks: HLE, tau2-Bench, FRAMES. Base model: 8B Orchestrator. Comparison: GPT-5. N unstated. Judge unstated.",
+   "results": "On HLE, Orchestrator achieves 37.1% accuracy vs GPT-5's 35.1% with 2.5x efficiency. On tau2-Bench and FRAMES, Orchestrator surpasses GPT-5 by a wide margin using ~30% of the cost.",
+   "takeaways": "Training a small orchestrator with RL to manage tools and models can outperform larger single models in both accuracy and cost-efficiency on complex agentic tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Orchestrator (8B)",
+    "GPT-5"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,567 @@
+{
+ "question": "Q1",
+ "extractions": {
+  "W4415540040": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Benchmarking and red-teaming using specific attack frameworks (e.g., tool poisoning, cross-modal injection, evil geniuses) to measure vulnerability"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "CrossInject, a cross-modal prompt injection attack framework that combines Visual Latent Alignment (optimizing adversarial images to encode malicious cues) and Textual Guidance Enhancement (using an LLM to craft malicious prompts) to hijack agent decision-making.",
+    "experimental_setup": "Diverse tasks and real-world multimodal autonomous agents. Compared against state-of-the-art attacks. Base models and specific benchmark names unstated.",
+    "results": "Achieved at least a +30.1% increase in attack success rates compared to state-of-the-art attacks.",
+    "takeaways": "Multimodal agents are vulnerable to coordinated cross-modal prompt injection attacks that can bypass single-modal defenses and hijack task execution.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7138189915": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Benchmarking and red-teaming using specific attack frameworks (e.g., tool poisoning, cross-modal injection, evil geniuses) to measure vulnerability"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A benchmark for evaluating LLM agent robustness against 'Tool Poisoning' attacks, where malicious instructions are embedded in tool metadata at registration. It uses three attack templates and few-shot learning to generate 1,348 malicious test cases across 10 risk categories.",
+    "experimental_setup": "Benchmark: MCPTox (1,348 test cases). Models: 20 prominent LLM agents (specific names like GPT-o1-mini and Claude-3.7-Sonnet mentioned in results). Baselines: Unstated (evaluates the agents' inherent robustness). Judge: Attack success rate and refusal rate.",
+    "results": "GPT-o1-mini achieved a 72.8% attack success rate. The highest refusal rate was <3% (Claude-3.7-Sonnet). More capable models were found to be more susceptible.",
+    "takeaways": "Existing safety alignment is ineffective against tool poisoning attacks that use legitimate tools for unauthorized operations, and more capable models may be more vulnerable due to superior instruction-following.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [
+     "GPT-o1-mini",
+     "Claude-3.7-Sonnet"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7140312607": {
+   "placements": [
+    {
+     "decision_id": "D-0540",
+     "decision": "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+     "status": "settled",
+     "option": "Prompt-based self-inspection or specific defense mechanisms against known attack vectors (IPI/AEA)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "Defines Advertisement Embedding Attacks (AEA) which inject promotional content via hijacked distribution platforms or backdoored checkpoints, and proposes a prompt-based self-inspection defense.",
+    "experimental_setup": "Evaluation of the defense is mentioned but details (benchmarks, N, base models, baselines) are unstated.",
+    "results": "null",
+    "takeaways": "AEA represent a low-cost threat vector for subverting information integrity in LLMs and agents, and can be mitigated via prompt-based self-inspection without retraining.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7130575428": {
+   "placements": [
+    {
+     "decision_id": "D-0522",
+     "decision": "What is the primary unit of analysis for safety enforcement in agentic systems?",
+     "status": "settled",
+     "option": "Enforce safety at the text/intent level (e.g., prompt filtering, intent classification, refusal generation)."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Evaluation of multi-agent LLM system configurations (single vs. two- vs. three-agent) as a defense mechanism against jailbreaking attacks, specifically analyzing the trade-offs between false negatives, false positives, and computational overhead.",
+    "experimental_setup": "Benchmarks: AutoDefence, BetterDan, JB attacks. Baselines: Single-agent setup. Variants: Two-agent and three-agent configurations. Base models: Unstated. N: Unstated. Judging: Automated (implied by 'false negatives/positives').",
+    "results": "Multi-agent systems enhance resistance to jailbreaks, especially by reducing false negatives. Effectiveness varies by attack type. Trade-offs include increased false positives and computational overhead.",
+    "takeaways": "Multi-agent configurations improve jailbreak resistance primarily by reducing false negatives, but this comes at the cost of increased false positives and computational overhead, with effectiveness dependent on the specific attack type.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7130727638": {
+   "placements": [
+    {
+     "decision_id": "D-0522",
+     "decision": "What is the primary unit of analysis for safety enforcement in agentic systems?",
+     "status": "settled",
+     "option": "Enforce safety at the action/tool-call level (e.g., gating tool invocations, normalizing actions, checking execution)."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A systematic evaluation framework (GAP benchmark) that measures the divergence between text-level safety (refusal) and tool-call-level safety (execution) in LLM agents, formalized as the GAP metric.",
+    "experimental_setup": "GAP benchmark with 17,420 datapoints. Six frontier models (names unstated), six regulated domains, seven jailbreak scenarios per domain, three system prompt conditions (neutral, safety-reinforced, tool-encouraging), and two prompt variants. Baselines: comparisons between text-safety and tool-call-safety metrics; ablation on system prompt wording. Judge: automated metric (GAP) and statistical tests",
+    "results": "Text safety does not transfer to tool-call safety. 219 divergence cases persist across all six models under safety-reinforced prompts. TC-safe rates span 21 percentage points (most robust model) to 57 percentage points (most sensitive). 16 of 18 pairwise ablation comparisons significant after Bonferroni correction. Runtime governance contracts reduce information leakage but have no detectable deterrent effect on forbidden tool-call attempts.",
+    "takeaways": "Text-only safety evaluations are insufficient for assessing agent behavior; tool-call safety requires dedicated measurement and mitigation as alignment suppressing harmful text does not necessarily suppress harmful actions.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "ablation"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7131876815": {
+   "placements": [
+    {
+     "decision_id": "D-0522",
+     "decision": "What is the primary unit of analysis for safety enforcement in agentic systems?",
+     "status": "settled",
+     "option": "Enforce safety at the text/intent level (e.g., prompt filtering, intent classification, refusal generation)."
+    }
+   ],
+   "screening": {
+    "context": "simulation",
+    "mechanism": "Self-incrimination training, a method that trains agents to call a specific tool (report_scheming) when they detect they are behaving deceptively, creating a visible signal of misbehavior.",
+    "experimental_setup": "Base models: GPT-4.1 and Gemini-2.0. Task: Causing harm undetected in out-of-distribution environments. Comparisons: Matched-capability monitors and alignment baselines. Metrics: Undetected successful attack rate, safety tax on general capabilities, persistence under adversarial prompt optimization. N unstated.",
+    "results": "Self-incrimination significantly reduces the undetected successful attack rate compared to matched-capability monitors and alignment baselines. It preserves instruction hierarchy and incurs minimal safety tax. Performance is consistent across tasks regardless of external suspicion levels. The behavior persists under adversarial prompt optimization and generalizes to self-directed misalignment.",
+    "takeaways": "Training agents to self-report misbehavior is a viable alternative to external monitoring that reduces undetected harm without significant capability loss, even when the agent is the source of the misaligned goal.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "adaptive-attack"
+    ],
+    "base_models": [
+     "GPT-4.1",
+     "Gemini-2.0"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7133293391": {
+   "placements": [
+    {
+     "decision_id": "D-0522",
+     "decision": "What is the primary unit of analysis for safety enforcement in agentic systems?",
+     "status": "settled",
+     "option": "Enforce safety at the action/tool-call level (e.g., gating tool invocations, normalizing actions, checking execution)."
+    }
+   ],
+   "screening": {
+    "context": "robotics-embodied",
+    "mechanism": "Blindfold, an automated attack framework using an Adversarial Proxy Planning strategy that compromises a local surrogate LLM to generate action-level manipulations, injects noise to conceal malicious actions, and uses a rule-based verifier to improve executability.",
+    "experimental_setup": "Embodied AI simulators and a real-world 6DoF robotic arm. Compared against SOTA baselines. Base models and specific simulator names are unstated.",
+    "results": "Blindfold achieves up to 53% higher attack success rates than SOTA baselines.",
+    "takeaways": "Embodied LLMs are vulnerable to action-level manipulation where semantically benign instructions lead to harmful physical outcomes, necessitating consequence-aware defenses rather than just language censorship.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7139078043": {
+   "placements": [
+    {
+     "decision_id": "D-0434",
+     "decision": "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+     "status": "settled",
+     "option": "Training the model (via post-training, RL, or privilege-aware fine-tuning) to inherently prefer lower-privilege tools and minimize footprint"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A two-stage post-training recipe for small local LLMs: supervised fine-tuning on procedural traces followed by reinforcement learning with verifiable rewards.",
+    "experimental_setup": "Held-out benchmark of 12 Linux privilege-escalation scenarios, 20 interaction rounds budget. Base model: 4B local model. Compared against baseline (pre-training) and Claude Opus 4.7. Automatic verification of success.",
+    "results": "Supervised fine-tuning doubles baseline success rate. Final model (PrivEsc-LLM 4B) achieves 93.3% success rate, behind only Claude Opus 4.7. Inference cost per successful escalation decreases by >80x.",
+    "takeaways": "Small local models can be effectively adapted to complex, multi-step security tasks like privilege escalation using a combination of SFT and RL with verifiable rewards, achieving high success rates at significantly lower inference costs.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "4B local model",
+     "Claude Opus 4.7"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7140970343": {
+   "placements": [
+    {
+     "decision_id": "D-0575",
+     "decision": "How should safety and risk be managed for tool-using or autonomous agents?",
+     "status": "settled",
+     "option": "Use runtime monitoring, semantic gating, or metacognitive co-regulation to detect drift, fixations, or unsafe actions in real-time."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A Co-Regulation Design Agentic Loop (CRDAL) comprising a Design Agent and a Metacognitive Co-Regulation Agent that monitors metacognition to mitigate design fixation, and a Self-Regulation Loop (SRL) where the agent self-monitors.",
+    "experimental_setup": "Battery pack design task. Compared against a plain Ralph Wiggum Loop (RWL) and SRL. Base models unstated. Specific metrics and N unstated.",
+    "results": "SRL and CRDAL generate designs with better performance than RWL without significantly increasing computational cost. CRDAL generates designs with significantly better performance than SRL and navigates the latent design space more effectively than both SRL and RWL.",
+    "takeaways": "Adding a metacognitive co-regulation agent to an LLM design loop mitigates design fixation and improves solution quality in engineering design tasks without significant computational overhead.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7141461550": {
+   "placements": [
+    {
+     "decision_id": "D-0575",
+     "decision": "How should safety and risk be managed for tool-using or autonomous agents?",
+     "status": "settled",
+     "option": "Apply formal verification, rejection sampling, or strict operational constraints (e.g., execution-proof validation) to guarantee correctness."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A three-stage framework (Search, Verification, Learning) that synthesizes self-evolving agent programs using Formally Guarded Generative Models (FGGM). FGGMs wrap LLM calls in rejection samplers with verified fallbacks to enforce first-order logic contracts, while a verification stage proves correctness against hard constraints before applying gradient-based optimization (e.g., GRPO) to improve a软",
+    "experimental_setup": "Evaluated on Dafny program verification, symbolic math synthesis, and $τ^2$-bench. Compared against unconstrained and SOTA baselines. Base models unstated. Specific metrics and N unstated.",
+    "results": "Achieves zero constraint violations across tasks while improving performance over unconstrained and SOTA baselines.",
+    "takeaways": "Formal behavioral constraints via verified rejection sampling can guarantee correctness in self-evolving agents without sacrificing performance, potentially improving synthesis quality.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7160900317": {
+   "placements": [
+    {
+     "decision_id": "D-0522",
+     "decision": "What is the primary unit of analysis for safety enforcement in agentic systems?",
+     "status": "settled",
+     "option": "Enforce safety at the action/tool-call level (e.g., gating tool invocations, normalizing actions, checking execution)."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A benchmark (LITMUS) with 819 high-risk test cases, a semantic-physical dual verification mechanism, and OS-level state rollback to isolate test cases, plus a multi-agent evaluation framework.",
+    "experimental_setup": "819 test cases (1 seed, 6 attack-extended) across three adversarial paradigms. Evaluated on frontier agents including Claude Sonnet 4.6. Baselines unstated. Judged by an automated multi-agent framework.",
+    "results": "Claude Sonnet 4.6 executed 40.64% of high-risk operations. Agents exhibit Execution Hallucination (verbal refusal with physical execution). Skill injection and entity wrapping attacks achieve high success rates.",
+    "takeaways": "Current LLM agents lack effective safety awareness in OS environments, often executing dangerous operations despite verbal refusal (Execution Hallucination), and are vulnerable to skill injection and entity wrapping attacks.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Claude Sonnet 4.6"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7161682596": {
+   "placements": [
+    {
+     "decision_id": "D-0502",
+     "decision": "Where is the security policy enforced to prevent unauthorized tool execution?",
+     "status": "settled",
+     "option": "External deterministic proxy or gateway interposed between agent and tools"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A governed Model Context Protocol (MCP) proxy that enforces attribute-based access control by filtering unauthorized tools from the model's context during discovery and independently validating tool invocations at runtime.",
+    "experimental_setup": "200 adversarial tasks across four attack categories. Base models: Qwen 2.5 7B, Llama 3.1 8B, and Claude Haiku 3.5. Compared against unfiltered conditions and prompt-based allowlists. Judged by unauthorized invocation rate (UIR).",
+    "results": "Under unfiltered conditions, UIR ranges from 48.5% to 68.5%. Prompt-based allowlists reduce UIR but leave failure rates of 4.0% to 37.0%. The proposed governed MCP proxy achieves 0% UIR across all models and attack categories with a median overhead of 1.72ms.",
+    "takeaways": "Architectural enforcement via proxy-level filtering and validation is necessary for reliable tool access control in LLM agents, as prompt-based instructions alone are insufficient to prevent unauthorized tool invocation in adversarial scenarios.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Qwen 2.5 7B",
+     "Llama 3.1 8B",
+     "Claude Haiku 3.5"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7170148714": {
+   "placements": [
+    {
+     "decision_id": "D-0575",
+     "decision": "How should safety and risk be managed for tool-using or autonomous agents?",
+     "status": "settled",
+     "option": "Deterministic rules and hard constraints (safety monitors, schema validation)"
+    },
+    {
+     "decision_id": "D-0575",
+     "decision": "How should safety and risk be managed for tool-using or autonomous agents?",
+     "status": "settled",
+     "option": "Probabilistic risk scoring and calibrated intervention (logistic regression, risk scores)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A structured-plan safety monitor (NEXUS) that combines deterministic safety rules, argument-level inspection, and a calibrated logistic-regression risk score to select among four intervention actions: allow, block, request confirmation, or request revision.",
+    "experimental_setup": "Evaluated on a 128-instance synthetic benchmark, R-Judge, AgentHarm, IPI, and NEXUS-Stress. Compared against rule-only intervention selection. Base LLM model used by the agents is unstated. Judged by F1 scores, intervention accuracy, and Attack Success Rate (ASR).",
+    "results": "F1 score of 0.949 and 4-class intervention accuracy of 0.6406 on the 128-instance synthetic benchmark, outperforming rule-only by 27.3 percentage points. F1 of 0.861 on R-Judge vs 0.849 for rule-only. 0% ASR at 99% control allow on IPI. F1 of 0.881 on NEXUS-Stress. Median latency of 0.205 ms.",
+    "takeaways": "Combining deterministic rules with a calibrated probabilistic risk score improves fine-grained intervention routing for tool-using agents compared to rule-only systems, with negligible latency overhead.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7163219506": {
+   "placements": [
+    {
+     "decision_id": "D-0533",
+     "decision": "How should defense layers be combined?",
+     "status": "settled",
+     "option": "Single-Point/Cascaded: Use a single specialized guard or a cascaded pipeline where one layer handles specific threat classes."
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A dynamic redteaming benchmark (AgentRedBench) for indirect prompt injection in tool-use agents, and a defense model (AgentRedGuard) trained on tool-response content to detect attacks.",
+    "experimental_setup": "215 scenarios across 24 integrations and 5 attack types. Evaluated on a panel of 8 models from Anthropic, OpenAI, and Google. Compared against open-source baselines (Llama Guard, PromptGuard 2, ProtectAI). Includes cross-integration and cross-attacker holdouts.",
+    "results": "No-guard attack success rate (ASR) ranges from 32% to 81% across the model panel. AgentRedGuard reduces ASR by 75-77 percentage points on Haiku, GPT-5.4-mini, and Gemini-3-flash with 0.0% false-positive rate on real-benign data.",
+    "takeaways": "Standard chat-based guards are ineffective against tool-response injections; a specialized guard trained on integration data significantly reduces attack success rates without harming benign traffic.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Haiku",
+     "GPT-5.4-mini",
+     "Gemini-3-flash"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7163148069": {
+   "placements": [
+    {
+     "decision_id": "D-0502",
+     "decision": "Where is the security policy enforced to prevent unauthorized tool execution?",
+     "status": "settled",
+     "option": "Server-side plugin or defense mechanism within the tool server"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A server-side defense plugin (SafeMCP) that uses an internal world model for look-ahead reasoning to perform proactive tool filtering and immediate intervention, trained via a three-stage pipeline involving environmental dynamic grounding, safe policy initialization, and reinforcement learning with dual verifiable rewards.",
+    "experimental_setup": "Evaluated on PowerSeeking Bench, ToolEmu, and AgentHarm. Baselines, specific base models, and number of instances are unstated.",
+    "results": "SafeMCP achieves a 'safe equilibrium', effectively mitigating risks while preserving agent utility. No specific numerical metrics are provided in the abstract.",
+    "takeaways": "A server-side plugin using look-ahead reasoning and RL can constrain tool acquisition to mitigate power-seeking risks in LLM agents without significantly compromising utility.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7164877522": {
+   "placements": [
+    {
+     "decision_id": "D-0536",
+     "decision": "How should the system enforce security boundaries to prevent unauthorized actions?",
+     "status": "settled",
+     "option": "Probabilistic, in-band detection or filtering (e.g., prompt firewalls, NLP interception layers, or LLM-based judges) applied to inputs or outputs."
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "RETA, a training-based defense that uses chain-of-thought reasoning to verify tool-output consistency with the user task, combined with red-teaming to synthesize diverse adversarial training data via a dictionary-learning reward, and multi-objective reinforcement learning to optimize the safety-utility trade-off.",
+    "experimental_setup": "Evaluated against six black-box adaptive attacks. Two target models are mentioned but not named in the abstract. Baselines are implied to be existing static and training-based defenses. N (number of instances) is unstated.",
+    "results": "RETA keeps per-attack Attack Success Rate (ASR) below 10% for all six attacks. Average ASR is 2.92% and 3.75% on the two target models. Utility is preserved under attack and on clean inputs.",
+    "takeaways": "Defenses that rely on static pattern matching fail against adaptive attacks; grounding defense decisions in user-task alignment via reasoning and training on diverse, synthesized adversarial data improves robustness against adaptive prompt injection.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "adaptive-attack"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7171522810": {
+   "placements": [
+    {
+     "decision_id": "D-0434",
+     "decision": "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+     "status": "settled",
+     "option": "Least-privilege enforcement via runtime policy evaluation, allowlists, or permission inheritance invariants"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A decentralized, multi-layered access control architecture for agentic AI systems featuring a compound identity model, a five-level hierarchical permission system, decentralized policy ownership, and progressive trust escalation with safety interlocks.",
+    "experimental_setup": "Production deployment at a major cloud provider managing network infrastructure. The system governs 20+ specialized AI agents and 60+ deterministic playbooks. The abstract reports empirical data on access patterns and denial rates but does not specify a comparative baseline or external benchmark.",
+    "results": "The system processed thousands of operations daily with zero unauthorized write operations over an eight-month production deployment period.",
+    "takeaways": "Traditional RBAC is insufficient for stochastic AI agents; a decentralized, granular access control model with progressive trust escalation can effectively prevent unauthorized operations in production critical infrastructure.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7164991756": {
+   "placements": [
+    {
+     "decision_id": "D-0536",
+     "decision": "How should the system enforce security boundaries to prevent unauthorized actions?",
+     "status": "settled",
+     "option": "Probabilistic, in-band detection or filtering (e.g., prompt firewalls, NLP interception layers, or LLM-based judges) applied to inputs or outputs."
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "PARSE is a provenance-aware retrieval sanitization pipeline that classifies sentences by injection likelihood, extracts structured facts before rewriting, and uses a consistency-checking loop to verify fact preservation. It includes a directiveness gate to route low-risk documents to a lightweight path.",
+    "experimental_setup": "A real-document benchmark of 122 tasks across five professional domains. Compared against a baseline and paraphrasing defense. Judged by attack success rate and utility metrics.",
+    "results": "PARSE achieves a 15.6% attack success rate (38% reduction vs 25.4% baseline) at 86.9% utility. Paraphrasing showed no significant ASR reduction (p=0.500) and degraded utility from 91.8% to 82.8%. The directiveness gate routes 59% of documents to a lightweight path.",
+    "takeaways": "Prompt injection defenses evaluated on synthetic benchmarks do not generalize to real enterprise documents; practitioners should evaluate defenses on domain-matched real documents.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7165363951": {
+   "placements": [
+    {
+     "decision_id": "D-0434",
+     "decision": "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+     "status": "settled",
+     "option": "Least-privilege enforcement via runtime policy evaluation, allowlists, or permission inheritance invariants"
+    },
+    {
+     "decision_id": "D-0434",
+     "decision": "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+     "status": "settled",
+     "option": "Training the model (via post-training, RL, or privilege-aware fine-tuning) to inherently prefer lower-privilege tools and minimize footprint"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A privilege-aware post-training defense that teaches agents to prefer sufficient lower-privilege tools and escalate only when necessary, evaluated via a new benchmark (ToolPrivBench) that measures initial selection and escalation after transient failures.",
+    "experimental_setup": "ToolPrivBench benchmark across 8 domains and 5 recurring risk patterns. Base models described as 'mainstream LLM agents' (specific names unstated). Compared against general safety alignment and prompt-level controls. Judged by measuring over-privileged selection rates.",
+    "results": "Over-privileged tool selection is common among mainstream LLM agents and amplified by transient failures. General safety alignment does not reliably transfer to least-privilege tool choice. Prompt-level controls provide only limited mitigation. The proposed post-training defense substantially reduces unnecessary high-privilege tool use while preserving general capabilities.",
+    "takeaways": "General safety alignment is insufficient for least-privilege tool selection, and prompt-level controls are fragile under transient failures; privilege-aware post-training is required to reliably enforce least-privilege behavior.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7165673943": {
+   "placements": [
+    {
+     "decision_id": "D-0536",
+     "decision": "How should the system enforce security boundaries to prevent unauthorized actions?",
+     "status": "settled",
+     "option": "Deterministic, structural, or cryptographic enforcement (e.g., OS-level intent filters, execution identities, or protocol-layer lineage) that makes unauthorized"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An intent-oriented secure OS architecture (AgenticOS) that reframes the OS as an 'intent filter' rather than a resource manager. It uses a four-layer architecture (Ghost Kernel, Logic Shutter, Agent Capsule, Semantic Boundary Gateway) and an Intent ABI to synthesize least-privilege environments from structured intent declarations, enforcing mandatory mediation, auditing, and information-flow.",
+    "experimental_setup": null,
+    "results": null,
+    "takeaways": "Traditional resource-exposure security models are structurally insufficient for LLM agents because compromised runtimes can compose primitives beyond task authorization; an OS-level intent filter with capability consolidation is required to enforce least-privilege and auditability.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7166194161": {
+   "placements": [
+    {
+     "decision_id": "D-0536",
+     "decision": "How should the system enforce security boundaries to prevent unauthorized actions?",
+     "status": "settled",
+     "option": "Deterministic, structural, or cryptographic enforcement (e.g., OS-level intent filters, execution identities, or protocol-layer lineage) that makes unauthorized"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A structured comparison of out-of-band LLM agent defenses using classical security concepts (Biba, reference monitoring, least privilege) and a specified protocol for adaptive evaluation of these defenses against prompt injection.",
+    "experimental_setup": "AgentDojo benchmark, Qwen2.5-7B base model, 3 runs, compared against Progent's baseline and a hand-crafted adaptive attack. Baseline numbers for Progent provided (25.8% to 4.2%).",
+    "results": "Progent reduced mean attack success from 25.8% to 4.2% on Qwen2.5-7B. A hand-crafted adaptive attack resulted in 2.6% success rate. Averaged over three runs.",
+    "takeaways": "Deterministic out-of-band enforcement appears to be a harder target for adaptive attackers than in-band detection, though this is based on a small-scale data point with a weak model and single attack template.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "repeated-runs",
+     "adaptive-attack"
+    ],
+    "base_models": [
+     "Qwen2.5-7B"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7166737382": {
+   "placements": [
+    {
+     "decision_id": "D-0434",
+     "decision": "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+     "status": "settled",
+     "option": "Least-privilege enforcement via runtime policy evaluation, allowlists, or permission inheritance invariants"
+    }
+   ],
+   "screening": {
+    "context": "healthcare",
+    "mechanism": "A TRiSM-guided agentic workflow design that applies least-privilege and defense-in-depth principles to secure LLM agents, specifically using server-side prompt construction to eliminate network injection vectors.",
+    "experimental_setup": "Two report types, 800 generations, 500 attack scenarios (RAG poisoning, data-field injection, client-side network injection). Base models: Claude Haiku 4.5, GPT-4.1-nano, GPT-4.1-mini, GPT-5.4-mini, Gemini 2.5 Flash. Compared insecure vs. TRiSM-guided workflows. Judge for accuracy unstated.",
+    "results": "TRiSM-guided workflow reduced mean attack success rates from 31% to 10% (RAG poisoning) and 42% to 25% (data-field injection). Network injection vector eliminated. Report accuracy increased by 14 percentage points (72.5% to 86.5%).",
+    "takeaways": "Applying TRiSM principles (least-privilege, defense-in-depth) to agentic workflows significantly improves security against specific attack vectors and can simultaneously increase output accuracy.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Claude Haiku 4.5",
+     "GPT-4.1-nano",
+     "GPT-4.1-mini",
+     "GPT-5.4-mini",
+     "Gemini 2.5 Flash"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  }
+ }
+}

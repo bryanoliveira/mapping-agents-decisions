@@ -1,0 +1,35 @@
+{
+ "theme": "Simulation and Modeling",
+ "eligible_for_agreement": false,
+ "n_works": 4,
+ "oa_pool": 2,
+ "works": [
+  {
+   "id": "W4415952350",
+   "title": "Integrating LLM and Diffusion-Based Agents for Social Simulation",
+   "date": "2025-10-18",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415952350.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415952350/W4415952350.p01.L0001-0294.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415952350/W4415952350.p02.L0295-0594.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415952350/W4415952350.p03.L0595-0720.txt"
+   ]
+  },
+  {
+   "id": "W4415910175",
+   "title": "Simulating hashtag dynamics with networked groups of generative agents",
+   "date": "2025-10-29",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415910175.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415910175/W4415910175.p01.L0001-0584.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415910175/W4415910175.p02.L0585-0668.txt"
+   ]
+  }
+ ]
+}

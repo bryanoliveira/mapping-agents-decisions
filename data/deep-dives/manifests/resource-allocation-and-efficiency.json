@@ -1,0 +1,132 @@
+{
+ "theme": "Resource Allocation and Efficiency",
+ "eligible_for_agreement": true,
+ "n_works": 289,
+ "oa_pool": 101,
+ "works": [
+  {
+   "id": "W4393247776",
+   "title": "AIOS: LLM Agent Operating System",
+   "date": "2024-03-25",
+   "cites": 9,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4393247776.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4393247776/W4393247776.p01.L0001-0478.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393247776/W4393247776.p02.L0479-1033.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393247776/W4393247776.p03.L1034-1887.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393247776/W4393247776.p04.L1888-2486.txt"
+   ]
+  },
+  {
+   "id": "W4405023514",
+   "title": "XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models",
+   "date": "2024-11-22",
+   "cites": 8,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4405023514.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4405023514/W4405023514.p01.L0001-0336.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405023514/W4405023514.p02.L0337-0675.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405023514/W4405023514.p03.L0676-1024.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405023514/W4405023514.p04.L1025-1151.txt"
+   ]
+  },
+  {
+   "id": "W4415769872",
+   "title": "Empowering smart app development with SolidGPT: an edgecloud hybrid AI agent framework",
+   "date": "2025-07-18",
+   "cites": 8,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415769872.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415769872/W4415769872.p01.L0001-0305.txt"
+   ]
+  },
+  {
+   "id": "W7172173203",
+   "title": "ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents",
+   "date": "2026-07-30",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7172173203.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7172173203/W7172173203.p01.L0001-0265.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172173203/W7172173203.p02.L0266-0510.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172173203/W7172173203.p03.L0511-0527.txt"
+   ]
+  },
+  {
+   "id": "W7203662383",
+   "title": "Learning Agent Execution for KV-Cache Management in Agentic Serving",
+   "date": "2026-07-16",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7203662383.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7203662383/W7203662383.p01.L0001-0311.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203662383/W7203662383.p02.L0312-0618.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203662383/W7203662383.p03.L0619-0908.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203662383/W7203662383.p04.L0909-1195.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203662383/W7203662383.p05.L1196-1253.txt"
+   ]
+  },
+  {
+   "id": "W7170155906",
+   "title": "TOWARDS REDUCING FOREIGN LANGUAGE ANXIETY USING LEVEL-APPROPRIATE EMBODIED CONVERSATIONAL AGENTS",
+   "date": "2026-06-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7170155906.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7170155906/W7170155906.p01.L0001-0359.txt"
+   ]
+  },
+  {
+   "id": "W4415913012",
+   "title": "FlowMesh: A Service Fabric for Composable LLM Workflows",
+   "date": "2025-10-30",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415913012.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415913012/W4415913012.p01.L0001-0323.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415913012/W4415913012.p02.L0324-0694.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415913012/W4415913012.p03.L0695-0864.txt"
+   ]
+  },
+  {
+   "id": "W4407759866",
+   "title": "Towards more Contextual Agents: An extractor-Generator Optimization Framework",
+   "date": "2025-02-18",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4407759866.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4407759866/W4407759866.p01.L0001-0388.txt"
+   ]
+  },
+  {
+   "id": "W4416781458",
+   "title": "ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration",
+   "date": "2025-11-26",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416781458.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416781458/W4416781458.p01.L0001-0377.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416781458/W4416781458.p02.L0378-0825.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416781458/W4416781458.p03.L0826-1403.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "question": "Q4",
+ "extractions": {
+  "W7151322664": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A multi-agent system (SASAV) that autonomously orchestrates scientific data analysis and visualization workflows using components for automated data profiling, context-aware knowledge retrieval, and reasoning-driven visualization parameter exploration, eliminating the need for human-in-the-loop feedback.",
+    "experimental_setup": "null",
+    "results": "null",
+    "takeaways": "It is possible to build a fully autonomous multi-agent system for scientific visualization that removes the dependency on domain expert prior knowledge and iterative human feedback, potentially scaling better to large datasets than reactive HITL paradigms.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7151795601": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    },
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human oversight for compliance and reliability"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A governance-aware agentic AI platform (LanG) featuring an LLM-based orchestrator on LangGraph with human-in-the-loop checkpoints, a unified incident context record with a correlation engine, an LLM-based rule generator fine-tuned on four base models, a three-phase attack reconstructor using community detection and Bayesian scoring, and a layered architecture exposing tools via the Model Context (",
+    "experimental_setup": "Intrusion-detection benchmarks, live IDS engines, and a systematic comparison against eight SOC platforms. Base models: four unstated models for rule generation, Llama Prompt Guard 2 for semantic classification. Baselines: eight other SOC platforms. Judging: automated metrics (F1, accuracy, acceptance rate) and deployability checks on live engines.",
+    "results": "Correlation engine F1 = 87%; Rule generator average acceptance rate 96.2%; Attack reconstructor kill-chain accuracy 87.5%; Governance guardrail pipeline F1 = 98.1% with zero false positives; Anomaly detector weighted F1 = 99.0%; Threat detector weighted F1 = 91.0%; Inference time ~21 ms; Mean time to detect 1.58 s; Rule deployability >91% on live IDS engines.",
+    "takeaways": "A unified agentic platform can integrate correlation, rule generation, and attack reconstruction while enforcing AI governance policies via a two-layer guardrail pipeline, achieving high accuracy and low latency in security operations tasks.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Llama Prompt Guard 2"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7154688343": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human oversight for compliance and reliability"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A role-specialized multi-agent workflow where LLM components generate legal scenarios, formal rules, and atomic facts, coupled with independent verification modules that include human reviewers assessing representational, logical, and legal correctness.",
+    "experimental_setup": "Task: automatic formalization of GDPR provisions. Base models: unstated. Baselines: unstated. N: unstated. Judged by: human reviewers and independent verification modules. The abstract omits specific model names, dataset size, and comparison baselines.",
+    "results": "The work constructs a high-quality dataset for GDPR auto-formalization and analyzes successful and problematic cases. No specific quantitative metrics (e.g., accuracy, F1) are reported in the abstract.",
+    "takeaways": "Structured verification and targeted human oversight are essential for reliable legal formalization, particularly when dealing with legal nuance and context-sensitive reasoning.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7161261042": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human oversight for compliance and reliability"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A framework (HarnessAudit) for auditing full LLM agent execution trajectories to check compliance with permission boundaries, information-flow constraints, and execution fidelity, rather than just final outputs.",
+    "experimental_setup": "Evaluated on HarnessAudit-Bench (210 tasks) using 10 harness configurations across frontier models and 3 multi-agent frameworks. Baselines are the different harness configurations themselves. Judge is the automated audit framework.",
+    "results": "Found that task completion is misaligned with safe execution, violations accumulate with trajectory length, and multi-agent collaboration expands the safety risk surface.",
+    "takeaways": "Output-level safety evaluation is insufficient because violations often occur mid-trajectory; harness design determines the upper bound of safe deployment, particularly in multi-agent settings where information transfer risks are high.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7164045105": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A load-aware agent oversight system that frames human-in-the-loop approval as selective classification under asymmetric cost, modeling the human reviewer as an endogenous, fatiguing resource to optimize the escalation policy.",
+    "experimental_setup": "Hand-labeled set of 125 adversarially-weighted agent actions. Base models unstated. Baselines unstated. Judged by human reviewers for agreement metrics and simulation for fatigue effects.",
+    "results": "Fleiss' kappa = 0.52 for inter-reviewer agreement on risk labels. Realized safety exhibits an inverted-U relationship with escalation rate, with the safety-optimal guard escalating below full escalation. A load-aware policy resists a flooding attack.",
+    "takeaways": "Human attention is a finite resource in agent oversight; optimizing the escalation policy based on reviewer fatigue and asymmetric costs is more effective than assuming a perfect oracle or fixed ground-truth risk labels.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7165378460": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "education",
+    "mechanism": "A four-layer verification architecture (planning, reasoning, execution, uncertainty quantification) combined with mandatory Human-on-the-Loop (HOTL) escalation thresholds to intercept 'trajectory collapse' in LLM agent workflows.",
+    "experimental_setup": "Preliminary simulation study on a synthetic e-discovery corpus. Compared against fully autonomous baselines. Specific model names, corpus size, and number of instances are unstated.",
+    "results": "Calibrated uncertainty thresholds reduce privilege-waiver risk by up to 61% versus fully autonomous deployment, while routing fewer than one quarter of documents to attorney review.",
+    "takeaways": "Mandatory human escalation thresholds based on calibrated uncertainty can significantly reduce the risk of error propagation (privilege waiver) in legal LLM agents without requiring full human review of all documents.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7166657907": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A framework named Just Furnish Context (JFC) that integrates coding agents, literature-based knowledge retrieval, broad-scope specification documents, and multi-agent review to automate physics analysis stages.",
+    "experimental_setup": "Analyses on open data from ALEPH, DELPHI, and CMS experiments for electroweak, QCD, and Higgs boson measurements. Base model: Claude Code. Baseline: Human intervention (specifically 'no human intervention beyond an unblinding approval gate'). Specific metrics and comparison systems unstated.",
+    "results": "Claude Code succeeded in automating all stages of a typical analysis (event selection, background estimation, uncertainty quantification, statistical inference, and paper drafting) for the specified measurements.",
+    "takeaways": "LLM-based agents can autonomously execute substantial portions of a complex scientific analysis pipeline when provided with specific context, retrieval, and review mechanisms, potentially offloading repetitive technical tasks from researchers.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [
+     "Claude Code"
+    ],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  }
+ }
+}

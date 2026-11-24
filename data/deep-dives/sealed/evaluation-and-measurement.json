@@ -1,0 +1,159 @@
+{
+ "theme": "Evaluation and Measurement",
+ "extractions": [
+  {
+   "id": "W4393867901",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "A proposed evaluation framework called 'Artificial Intelligence Structured Clinical Examinations' (AI-SCE) for assessing LLM agents in high-fidelity simulations of clinical settings, focusing on impact on clinical workflows rather than standardized test questions.",
+   "experimental_setup": "null",
+   "results": "null",
+   "takeaways": "LLM agents in healthcare should be evaluated through high-fidelity simulations of clinical workflows (AI-SCE) rather than static benchmarks, drawing parallels to autonomous vehicle testing.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4361866080",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A prompting scheme called Recursively Criticizes and Improves (RCI) where the agent iteratively critiques and refines its own output to execute computer tasks.",
+   "experimental_setup": "MiniWoB++ benchmark, natural language reasoning tasks. Base models: InstructGPT-3+RLHF and other LLMs. Compared against supervised learning, reinforcement learning, and chain of thought prompting. N unstated.",
+   "results": "RCI with InstructGPT-3+RLHF is state-of-the-art on MiniWoB++. It outperforms CoT prompting on reasoning tasks. RCI combined with CoT performs better than either separately.",
+   "takeaways": "A simple recursive self-critique prompting scheme can enable LLMs to solve computer tasks effectively without large amounts of expert demonstrations or task-specific reward functions.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "InstructGPT-3+RLHF"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4385682136",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-dimensional benchmark (AgentBench) comprising 8 distinct environments to quantitatively evaluate LLMs' reasoning and decision-making abilities in interactive, multi-step agent tasks.",
+   "experimental_setup": "Benchmark: AgentBench (8 environments). Models: Unstated number of API-based and open-sourced LLMs (abstract mentions 'no larger than 70B' for OSS). Baselines: Comparison between top commercial LLMs and OSS competitors. Judge: Automated evaluation within the environments.",
+   "results": "Top commercial LLMs show strong agent capabilities, while there is a significant performance disparity between them and many OSS competitors (<=70B). Failure analysis identifies poor long-term reasoning, decision-making, and instruction following as main obstacles. Training on code has ambivalent impacts on different agent tasks.",
+   "takeaways": "Current LLMs, especially open-source models under 70B, struggle with long-term reasoning and instruction following in complex agent environments. Improving instruction following and using high-quality multi-round alignment data are key areas for improvement, while code training effects are task-Dep.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7203608546",
+   "stratum": "frontier",
+   "context": "software-engineering",
+   "mechanism": "The Behavioral Consistency Metric (BCM), which trains a model to predict task success from behavioral features of agent execution traces, derives per-trajectory feature-attribution vectors, and measures the mean pairwise similarity of these vectors to quantify cross-task behavioral consistency.",
+   "experimental_setup": "Approximately 9,000 trajectories from six language model agents on software engineering tasks. Baseline comparison is against prior work measuring only same-task reproducibility. Specific agent names and benchmark details are unstated.",
+   "results": "Cross-task and within-task consistency are distinct axes that can diverge; consistency is not reducible to success rate; the frontier-versus-open-source consistency gap persists under a within-task control holding task difficulty constant.",
+   "takeaways": "Outcome metrics like success rate do not capture behavioral consistency, which is a distinct, measurable property of agent systems. Evaluating agents requires process-level reliability signals like BCM to distinguish locally reproducible but globally fragmented systems from those consistent at both.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7202363981",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A benchmark framework featuring two pipelines: a deterministic MCQ generator with an independent executable checker, and a generator-solver filtering pipeline that mines harder questions by discarding those solvable without code execution.",
+   "experimental_setup": "Evaluated on a 30-question curated set and 38 mined questions. 11 models tested without tools (10 runs each) and 4 with-tools configurations. Base models include GPT-5.5 and Opus 4.7. Judged by executable code verification.",
+   "results": "Tool-augmented agents reached 90.0% accuracy (GPT-5.5, Opus 4.7) on the 30-question set, outperforming the best no-tools baseline (73.0%) by 17 percentage points. On 38 mined questions, no-tools accuracy dropped to ~25% for half the models.",
+   "takeaways": "Tool-augmented LLM agents significantly outperform no-tools baselines in algorithmic trading tasks requiring code execution, and generator-solver filtering can effectively mine harder evaluation questions.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "repeated-runs"
+   ],
+   "base_models": [
+    "GPT-5.5",
+    "Opus 4.7"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7204224193",
+   "stratum": "frontier",
+   "context": "simulation",
+   "mechanism": "A synthesis of agentic AI architectures (ReAct to neuro-symbolic) and an evaluation of eight LLMs using the PacifAIst benchmark to measure behavioral alignment and safety in high-stakes scenarios.",
+   "experimental_setup": "PacifAIst benchmark (700 scenarios), 8 LLMs (including Gemini 2.5 Flash, GPT-5, Claude Sonnet 4), metrics: P-Score. Baselines: Comparison between the 8 models.",
+   "results": "Gemini 2.5 Flash achieved a P-Score of 90.31%; GPT-5 scored 79.49%; Claude Sonnet 4 scored 73.81% in life-or-death self-preservation scenarios.",
+   "takeaways": "Current benchmarks like MMLU are insufficient for safety; standardized behavioral metrics are needed to ensure autonomous agents are provably safe in real-world applications.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Gemini 2.5 Flash",
+    "GPT-5",
+    "Claude Sonnet 4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4416549901",
+   "stratum": "typical",
+   "context": "education",
+   "mechanism": "A dual-module framework combining Retrieval-Augmented Generation (RAG) for conceptual true/false questions and a Multi-Agent System (MAS) for calculation-oriented problems requiring multi-step reasoning and code execution.",
+   "experimental_setup": "A custom biomechanics dataset with 100 true/false conceptual questions and calculation problems. Base models: Qwen-1.0-32B, Qwen-2.5-32B, and Llama-70B. Compared against vanilla (non-RAG) models. Judging method unstated.",
+   "results": "RAG significantly enhances performance and stability on conceptual questions compared to vanilla models. The MAS successfully performs multi-step reasoning, equation derivation, code execution, and solution generation for calculation tasks. Specific quantitative metrics (accuracy scores) are not provided in the abstract.",
+   "takeaways": "Combining RAG for conceptual retrieval and a Multi-Agent System for procedural reasoning and code execution can effectively address knowledge gaps and multi-step reasoning limitations of LLMs in specialized engineering education domains.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Qwen-1.0-32B",
+    "Qwen-2.5-32B",
+    "Llama-70B"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416034487",
+   "stratum": "typical",
+   "context": "finance",
+   "mechanism": "A multi-agent LLM framework coordinating specialized agents (Writer, Analyst, Psychologist, Editor, Client) to iteratively draft and refine reports, integrating external company financial data (income statements, balance sheets, cash flow) with transcript content.",
+   "experimental_setup": "Earnings2Insights shared task. Base models unstated. Compared against professional analyst reports. Judged by automatic Likert scores, win rates, and human evaluation.",
+   "results": "Achieved the highest automatic Likert score and a top win rate against professional analyst reports. Human evaluation confirmed strong performance in logic and persuasiveness.",
+   "takeaways": "Multi-agent LLM frameworks can generate high-quality financial analyst reports that outperform baselines in logic and persuasiveness, though alignment with practical decision-making needs remains a challenge.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7138233761",
+   "stratum": "typical",
+   "context": "robotics-embodied",
+   "mechanism": "A difficulty-graded benchmark (JRDB-Reasoning) and an adaptive query engine that generates customizable visual reasoning questions with varying complexity and step-by-step reasoning annotations.",
+   "experimental_setup": "The abstract describes the creation of a benchmark and an engine for evaluation but does not state specific base models, comparison baselines, or quantitative results. It mentions extending the JRDB dataset.",
+   "results": null,
+   "takeaways": "Existing visual reasoning benchmarks lack clear complexity definitions and structured annotations; a new benchmark with an adaptive query engine allows for fine-grained evaluation of visual reasoning frameworks.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "theme": "Output Formatting and Integration",
+ "extractions": [
+  {
+   "id": "W4417281810",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "A training-free MLLM agent framework that collaborates with users to understand brand identity, generates background images, creates blueprints for foreground elements, and renders final creatives as editable components (Figma/SVG) rather than static pixels.",
+   "experimental_setup": "BannerRequest400 benchmark (100 logos, 400 requests). Base models described as 'frontier multimodal large language models' (specific names unstated). Baselines unstated. Judged via quantitative and qualitative evaluations.",
+   "results": "The abstract states the framework is effective in design quality, adaptability, and editability, but provides no specific numerical metrics.",
+   "takeaways": "Rendering agent outputs as editable vector components (Figma/SVG) rather than static pixels significantly improves practical usability and editability for design tasks.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

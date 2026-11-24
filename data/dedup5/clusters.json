@@ -1,0 +1,758 @@
+[
+ {
+  "kept": "W4396999789",
+  "kept_title": "Large language models illuminate a progressive pathway to artificial intelligent healthcare assistant",
+  "dropped": [
+   {
+    "id": "W4388444724",
+    "title": "Large Language Models Illuminate a Progressive Pathway to Artificial Healthcare Assistant: A Review",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2311.01918"
+   }
+  ]
+ },
+ {
+  "kept": "W4412874358",
+  "kept_title": "MARSHA: multi-agent RAG system for hazard adaptation",
+  "dropped": [
+   {
+    "id": "W4415306940",
+    "title": "A RAG-Based Multi-Agent LLM System for Natural Hazard Resilience and Adaptation",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2504.17200"
+   }
+  ]
+ },
+ {
+  "kept": "W4412017310",
+  "kept_title": "Aitomia: Your Intelligent Assistant for AI-Driven Atomistic and Quantum Chemical Simulations",
+  "dropped": [
+   {
+    "id": "W4414384245",
+    "title": "Aitomia: Your Intelligent Assistant for AI-Driven Atomistic and Quantum Chemical Simulations",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2505.08195"
+   }
+  ]
+ },
+ {
+  "kept": "W7125774231",
+  "kept_title": "Large Language Model\u2013Based Chatbots and Agentic AI for Mental Health Counseling: Systematic Review of Methodologies, Evaluation Frameworks, and Ethical Safeguards",
+  "dropped": [
+   {
+    "id": "W4412138383",
+    "title": "Large Language Model\u2013Based Chatbots and Agentic AI for Mental Health Counseling: Systematic Review of Methodologies, Evaluation Frameworks, and Ethical Safeguards (Preprint)",
+    "source": "facet",
+    "doi": "10.2196/preprints.80348"
+   }
+  ]
+ },
+ {
+  "kept": "W7128440866",
+  "kept_title": "Large Language Model Agent for Modular Task Execution in Drug Discovery",
+  "dropped": [
+   {
+    "id": "W4412054121",
+    "title": "Large Language Model Agent for Modular Task Execution in Drug Discovery",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.1101/2025.07.02.662875"
+   }
+  ]
+ },
+ {
+  "kept": "W4407366508",
+  "kept_title": "Enhancing Generative AI Reliability via Agentic AI in 6G-Enabled Edge Computing",
+  "dropped": [
+   {
+    "id": "W7147137927",
+    "title": "Reducing hullucination of Generative AI via Agentic AI and Edge Computing",
+    "source": "facet",
+    "doi": "10.36227/techrxiv.173931080.06536297/v2"
+   }
+  ]
+ },
+ {
+  "kept": "W7125964876",
+  "kept_title": "RFCAudit: AI Agent for Auditing Protocol Implementations Against RFC Specifications",
+  "dropped": [
+   {
+    "id": "W4414891824",
+    "title": "RFCAudit: An LLM Agent for Functional Bug Detection in Network Protocols",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2506.00714"
+   }
+  ]
+ },
+ {
+  "kept": "W4416251435",
+  "kept_title": "A Framework for Embedding Generative and Agentic AI in Open Source Intelligence",
+  "dropped": [
+   {
+    "id": "W4413681016",
+    "title": "A Framework for Embedding Generative and Agentic AI in Open Source Intelligence (OSINT)",
+    "source": "facet",
+    "doi": "10.36227/techrxiv.175623135.54287545/v1"
+   }
+  ]
+ },
+ {
+  "kept": "W4410986371",
+  "kept_title": "Harnessing Multi-Agent LLMs for Complex Engineering Problem-Solving: A Framework for Senior Design Projects",
+  "dropped": [
+   {
+    "id": "W4406033223",
+    "title": "Harnessing Multi-Agent LLMs for Complex Engineering Problem-Solving: A Framework for Senior Design Projects",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2501.01205"
+   }
+  ]
+ },
+ {
+  "kept": "W7138887361",
+  "kept_title": "LLM-Based Agent for Competitive Landscape Mapping in Drug Asset Due Diligence",
+  "dropped": [
+   {
+    "id": "W4414430236",
+    "title": "LLM-Based Agents for Competitive Landscape Mapping in Drug Asset Due Diligence",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2508.16571"
+   }
+  ]
+ },
+ {
+  "kept": "W7164177072",
+  "kept_title": "EVOKE: Reversible KV-Cache Eviction as Agent Working Memory",
+  "dropped": [
+   {
+    "id": "W7162850511",
+    "title": "EVOKE: A KV-Cache Memory Hierarchy with Recompute-Free Block Recovery for Agent Working Memory",
+    "source": "facet",
+    "doi": "10.5281/zenodo.20467232"
+   }
+  ]
+ },
+ {
+  "kept": "W7161790121",
+  "kept_title": "The Personalization Paradox: Semantic Loss Vs. Reasoning Gains in Agentic AI Q & A",
+  "dropped": [
+   {
+    "id": "W7109062493",
+    "title": "The Personalization Paradox: Semantic Loss vs. Reasoning Gains in Agentic AI Q&A",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2512.04343"
+   }
+  ]
+ },
+ {
+  "kept": "W4417201747",
+  "kept_title": "Wireless Agentic AI with Retrieval-Augmented Multimodal Semantic Perception",
+  "dropped": [
+   {
+    "id": "W4416610408",
+    "title": "Wireless Agentic AI with Retrieval-Augmented Multimodal Semantic Perception",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2505.23275"
+   }
+  ]
+ },
+ {
+  "kept": "W4415003518",
+  "kept_title": "ORFS-agent: Tool-Using Agents for Chip Design Optimization",
+  "dropped": [
+   {
+    "id": "W4417256299",
+    "title": "ORFS-agent: Tool-Using Agents for Chip Design Optimization",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2506.08332"
+   }
+  ]
+ },
+ {
+  "kept": "W7171830044",
+  "kept_title": "\u0411\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u044c \u043e\u043f\u0435\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0445 \u0441\u0438\u0441\u0442\u0435\u043c \u0432 \u044d\u043f\u043e\u0445\u0443 \u0418\u0418-\u0430\u0433\u0435\u043d\u0442\u043e\u0432. \u041e\u0442 \u0440\u0430\u0437\u0440\u044b\u0432\u043e\u0432 \u043a\u043b\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u043c\u043e\u0434\u0435\u043b\u0435\u0439 \u0434\u043e \u043f\u0440\u0438\u0447\u0438\u043d\u043d\u043e-\u0431\u044e\u0434\u0436\u0435\u0442\u043d\u043e\u0439 \u043a\u043e\u043c\u043f\u043e\u0437\u0438\u0446\u0438\u0438",
+  "dropped": [
+   {
+    "id": "W7169564728",
+    "title": "A Causal-Budget Composition of AI Agents with Secure Operating Systems: From MROSL DP-Model Theorems to a Provably Secure Terminal Assistant",
+    "source": "facet",
+    "doi": "10.5281/zenodo.21413594"
+   }
+  ]
+ },
+ {
+  "kept": "W4417200314",
+  "kept_title": "Automated Clinical Problem Detection from SOAP Notes using a Collaborative Multi-Agent LLM Architecture",
+  "dropped": [
+   {
+    "id": "W4415994364",
+    "title": "Automated Clinical Problem Detection from SOAP Notes using a Collaborative Multi-Agent LLM Architecture",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2508.21803"
+   }
+  ]
+ },
+ {
+  "kept": "W7164671512",
+  "kept_title": "Local Green, Global Red I - Evaluated Path Kernels for Composed Agent Reliability",
+  "dropped": [
+   {
+    "id": "W7162009281",
+    "title": "Local Green, Global Red Evaluated Path Kernels for Composed Agent Reliability",
+    "source": "facet",
+    "doi": "10.5281/zenodo.20319750"
+   }
+  ]
+ },
+ {
+  "kept": "W7166685391",
+  "kept_title": "SWE Data Construction, Automatically!",
+  "dropped": [
+   {
+    "id": "W4417357156",
+    "title": "SWE-Factory: Your Automated Factory for Issue Resolution Training Data and Evaluation Benchmarks",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2506.10954"
+   }
+  ]
+ },
+ {
+  "kept": "W7166881348",
+  "kept_title": "MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering",
+  "dropped": [
+   {
+    "id": "W7128606983",
+    "title": "MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2602.09642"
+   }
+  ]
+ },
+ {
+  "kept": "W7127995181",
+  "kept_title": "Chat as front end, structured data as output: A whatsappnative AI agent for the AEC industry; Chat como front-end, datos estructurados como output: un agente de IA nativo de Whatsapp para la industria AEC",
+  "dropped": [
+   {
+    "id": "W7116965812",
+    "title": "Chat as front end, structured data as output: a whatsapp-native ai agent for the Aec industry",
+    "source": "facet",
+    "doi": "10.7764/ric.00164.21"
+   }
+  ]
+ },
+ {
+  "kept": "W7160282722",
+  "kept_title": "Evaluating Agentic AI in the Wild: Failure Modes, Drift Patterns, and a Production Evaluation Framework",
+  "dropped": [
+   {
+    "id": "W7159570219",
+    "title": "Evaluating Agentic AI in the Wild: Failure Modes, Drift Patterns, and a Production Evaluation Framework",
+    "source": "facet",
+    "doi": "10.5281/zenodo.19947459"
+   }
+  ]
+ },
+ {
+  "kept": "W7128767029",
+  "kept_title": "MetaMind: A multi-agent transformer-driven framework for automated network meta-analyses",
+  "dropped": [
+   {
+    "id": "W4413124043",
+    "title": "MetaMind: A Multi-Agent Transformer-Driven Framework for Automated Network Meta-Analyses",
+    "source": "facet",
+    "doi": "10.1101/2025.08.04.25332893"
+   }
+  ]
+ },
+ {
+  "kept": "W7163180538",
+  "kept_title": "Agent System Operations: Categorization, Challenges, and Future Directions",
+  "dropped": [
+   {
+    "id": "W4417102180",
+    "title": "A Survey on AgentOps: Categorization, Challenges, and Future Directions",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2508.02121"
+   }
+  ]
+ },
+ {
+  "kept": "W4412888928",
+  "kept_title": "Exploring Multi-Modal Data with Tool-Augmented LLM Agents for Precise Causal Discovery",
+  "dropped": [
+   {
+    "id": "W4405876111",
+    "title": "Exploring Multi-Modal Data with Tool-Augmented LLM Agents for Precise Causal Discovery",
+    "source": "facet",
+    "doi": "10.48550/arxiv.2412.13667"
+   }
+  ]
+ },
+ {
+  "kept": "W7167303816",
+  "kept_title": "Data Privacy and Accountability in Agentic AI Systems",
+  "dropped": [
+   {
+    "id": "W7162956579",
+    "title": "Data Privacy and Accountability in Agentic AI Systems",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.17605/osf.io/xp4ns"
+   }
+  ]
+ },
+ {
+  "kept": "W4391610230",
+  "kept_title": "The perils and promises of fact-checking with large language models",
+  "dropped": [
+   {
+    "id": "W4387892129",
+    "title": "The Perils & Promises of Fact-checking with Large Language Models",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2310.13549"
+   }
+  ]
+ },
+ {
+  "kept": "W4396833486",
+  "kept_title": "How AI Processing Delays Foster Creativity: Exploring Research Question Co-Creation with an LLM-based Agent",
+  "dropped": [
+   {
+    "id": "W4387560770",
+    "title": "CoQuest: Exploring Research Question Co-Creation with an LLM-based Agent",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2310.06155"
+   }
+  ]
+ },
+ {
+  "kept": "W4406892424",
+  "kept_title": "Self-Reflection in Large Language Model Agents: Effects on Problem-Solving Performance",
+  "dropped": [
+   {
+    "id": "W4396912858",
+    "title": "Self-Reflection in LLM Agents: Effects on Problem-Solving Performance",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2405.06682"
+   }
+  ]
+ },
+ {
+  "kept": "W4403384238",
+  "kept_title": "Application of LLM Agents in Recruitment: A Novel Framework for Automated Resume Screening",
+  "dropped": [
+   {
+    "id": "W4390962914",
+    "title": "Application of LLM Agents in Recruitment: A Novel Framework for Resume Screening",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2401.08315"
+   }
+  ]
+ },
+ {
+  "kept": "W4401907288",
+  "kept_title": "Intent-Driven Mobile GUI Testing with Autonomous Large Language Model Agents",
+  "dropped": [
+   {
+    "id": "W4388747885",
+    "title": "Autonomous Large Language Model Agents Enabling Intent-Driven Mobile GUI Testing",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2311.08649"
+   }
+  ]
+ },
+ {
+  "kept": "W4409368288",
+  "kept_title": "A Survey of Reasoning with Foundation Models: Concepts, Methodologies, and Outlook",
+  "dropped": [
+   {
+    "id": "W4390136243",
+    "title": "A Survey of Reasoning with Foundation Models",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2312.11562"
+   }
+  ]
+ },
+ {
+  "kept": "W4403577431",
+  "kept_title": "AI Agent for Information Retrieval: Generating and Ranking",
+  "dropped": [
+   {
+    "id": "W4411549774",
+    "title": "The 3rd Workshop on AI Agent for Information Retrieval: Generating and Ranking",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.1145/3701716.3717866"
+   }
+  ]
+ },
+ {
+  "kept": "W4411120204",
+  "kept_title": "Tooling or Not Tooling? The Impact of Tools on Language Agents for Chemistry Problem Solving",
+  "dropped": [
+   {
+    "id": "W4404403125",
+    "title": "ChemToolAgent: The Impact of Tools on Language Agents for Chemistry Problem Solving",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2411.07228"
+   }
+  ]
+ },
+ {
+  "kept": "W4403517928",
+  "kept_title": "Large Language Model Agentic Approach to Fact Checking and Fake News Detection",
+  "dropped": [
+   {
+    "id": "W4396788613",
+    "title": "Large Language Model Agent for Fake News Detection",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2405.01593"
+   }
+  ]
+ },
+ {
+  "kept": "W4410566931",
+  "kept_title": "A Self-Supervised Multi-Agent Large Language Model Framework for Customized Traffic Mobility Analysis Using Machine Learning Models",
+  "dropped": [
+   {
+    "id": "W4415338591",
+    "title": "Independent Mobility GPT (IDM-GPT): A Self-Supervised Multi-Agent Large Language Model Framework for Customized Traffic Mobility Analysis Using Machine Learning Models",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2502.18652"
+   }
+  ]
+ },
+ {
+  "kept": "W4415230474",
+  "kept_title": "Evaluating Goal Drift in Language Model Agents",
+  "dropped": [
+   {
+    "id": "W4415032297",
+    "title": "Technical Report: Evaluating Goal Drift in Language Model Agents",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2505.02709"
+   }
+  ]
+ },
+ {
+  "kept": "W4416748900",
+  "kept_title": "AssistantX: An LLM-Powered Proactive Assistant in Collaborative Human-Populated Environments",
+  "dropped": [
+   {
+    "id": "W4403796072",
+    "title": "AssistantX: An LLM-Powered Proactive Assistant in Collaborative Human-Populated Environment",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2409.17655"
+   }
+  ]
+ },
+ {
+  "kept": "W4410987199",
+  "kept_title": "Towards Inclusive Educational AI: Auditing Frontier LLMs for Cultural Biases through a Multiplexity Lens",
+  "dropped": [
+   {
+    "id": "W4406165121",
+    "title": "Toward Inclusive Educational AI: Auditing Frontier LLMs through a Multiplexity Lens",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2501.03259"
+   }
+  ]
+ },
+ {
+  "kept": "W4416232557",
+  "kept_title": "Structured Agentic Workflows for Financial Time-Series Modelling with LLMs and Reflective Feedback",
+  "dropped": [
+   {
+    "id": "W4415014129",
+    "title": "Structured Agentic Workflows for Financial Time-Series Modeling with LLMs and Reflective Feedback",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2508.13915"
+   }
+  ]
+ },
+ {
+  "kept": "W4416679317",
+  "kept_title": "LLM-Based AI Agent for Sizing of Analog and Mixed Signal Circuit",
+  "dropped": [
+   {
+    "id": "W7117161728",
+    "title": "EEsizer: LLM-Based AI Agent for Sizing of Analog and Mixed Signal Circuit",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.1109/tcsi.2025.3646359"
+   }
+  ]
+ },
+ {
+  "kept": "W4407127924",
+  "kept_title": "Interacting Large Language Model Agents. Bayesian Social Learning Based Interpretable Models",
+  "dropped": [
+   {
+    "id": "W4404351657",
+    "title": "Interacting Large Language Model Agents. Interpretable Models and Social Learning",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2411.01271"
+   }
+  ]
+ },
+ {
+  "kept": "W4402684000",
+  "kept_title": "360\u2218REA: Towards A Reusable Experience Accumulation with 360\u2218 Assessment for Multi-Agent System",
+  "dropped": [
+   {
+    "id": "W4394673387",
+    "title": "360$^\\circ$REA: Towards A Reusable Experience Accumulation with 360\u00b0 Assessment for Multi-Agent System",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2404.05569"
+   }
+  ]
+ },
+ {
+  "kept": "W7165400518",
+  "kept_title": "Simulating students with large language models: A review of architecture, mechanisms, and role modeling in education with generative AI",
+  "dropped": [
+   {
+    "id": "W7105207104",
+    "title": "Simulating Students with Large Language Models: A Review of Architecture, Mechanisms, and Role Modelling in Education with Generative AI",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2511.06078"
+   }
+  ]
+ },
+ {
+  "kept": "W4412876971",
+  "kept_title": "ToolSQL: A Tool-Assisted Agent for SQL Verification and Refinement",
+  "dropped": [
+   {
+    "id": "W4403556373",
+    "title": "Tool-Assisted Agent on SQL Inspection and Refinement in Real-World Scenarios",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2408.16991"
+   }
+  ]
+ },
+ {
+  "kept": "W4400281131",
+  "kept_title": "Using LLMs for Augmenting Hierarchical Agents with Common Sense Priors",
+  "dropped": [
+   {
+    "id": "W4388585638",
+    "title": "LLM Augmented Hierarchical Agents",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2311.05596"
+   }
+  ]
+ },
+ {
+  "kept": "W4410004015",
+  "kept_title": "A Survey on Large Language Model based Human-Agent Systems",
+  "dropped": [
+   {
+    "id": "W7106585729",
+    "title": "LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.25417/uic.28876364.v4"
+   }
+  ]
+ },
+ {
+  "kept": "W7117132077",
+  "kept_title": "LLM-based Few-Shot Early Rumor Detection with Imitation Agent",
+  "dropped": [
+   {
+    "id": "W7125760751",
+    "title": "LLM-based early rumor detection with imitation agent",
+    "source": "anchor-gap",
+    "doi": null
+   }
+  ]
+ },
+ {
+  "kept": "W4414889678",
+  "kept_title": "Metacognition for Unknown Situations and Environments (MUSE)",
+  "dropped": [
+   {
+    "id": "W4404649816",
+    "title": "Competence-Aware AI Agents with Metacognition for Unknown Situations and Environments (MUSE)",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2411.13537"
+   }
+  ]
+ },
+ {
+  "kept": "W7113733072",
+  "kept_title": "\u0412\u0438\u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0440\u043e\u043b\u0435\u0439 \u0430\u0433\u0435\u043d\u0442\u0456\u0432 \u0432\u0435\u043b\u0438\u043a\u0438\u0445 \u043c\u043e\u0432\u043d\u0438\u0445 \u043c\u043e\u0434\u0435\u043b\u0435\u0439 (LLM) \u0443 \u043c\u043e\u0434\u0435\u043b\u0456 \u0434\u0438\u0437\u0430\u0439\u043d-\u043f\u0440\u043e\u0446\u0435\u0441\u0443",
+  "dropped": [
+   {
+    "id": "W4414847976",
+    "title": "Defining the roles of large language models (LLM) agents in the model of design",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.30837/2522-9818.2025.3.058"
+   }
+  ]
+ },
+ {
+  "kept": "W7137927306",
+  "kept_title": "Model Editing as a Double-Edged Sword: Steering Agent Behavior Toward Beneficence or Harm",
+  "dropped": [
+   {
+    "id": "W4414989933",
+    "title": "Model Editing as a Double-Edged Sword: Steering Agent Ethical Behavior Toward Beneficence or Harm",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2506.20606"
+   }
+  ]
+ },
+ {
+  "kept": "W4417119512",
+  "kept_title": "RefGrader: Automated Grading of Mathematical Competition Proofs using Agentic Workflows",
+  "dropped": [
+   {
+    "id": "W4415914855",
+    "title": "CombiGraph-Vis: A Curated Multimodal Olympiad Benchmark for Discrete Mathematical Reasoning",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2510.27094"
+   }
+  ]
+ },
+ {
+  "kept": "W7146968975",
+  "kept_title": "Al Compute Architecture and Evolution Trends [Feature]",
+  "dropped": [
+   {
+    "id": "W4415990074",
+    "title": "AI Compute Architecture and Evolution Trends",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2508.21394"
+   }
+  ]
+ },
+ {
+  "kept": "W7105660764",
+  "kept_title": "From Legacy to Portable: An Agentic AI Workflow for Fortran Code Translation and Cross-Architecture Optimization",
+  "dropped": [
+   {
+    "id": "W4416439972",
+    "title": "From Legacy Fortran to Portable Kokkos: An Autonomous Agentic AI Workflow",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2509.12443"
+   }
+  ]
+ },
+ {
+  "kept": "W7166026278",
+  "kept_title": "InferPilot: Autonomous Inference Attacks Against ML Services With LLM-Based Agents",
+  "dropped": [
+   {
+    "id": "W4416765897",
+    "title": "AttackPilot: Autonomous Inference Attacks Against ML Services With LLM-Based Agents",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2511.19536"
+   }
+  ]
+ },
+ {
+  "kept": "W7131832063",
+  "kept_title": "A Systematic Survey of Self-Evolving Agents: From Model-Centric to Environment-Driven Co-Evolution",
+  "dropped": [
+   {
+    "id": "W7131379958",
+    "title": "Agentic Self-Evolution for Large Language Models: Taxonomy, Techniques, and Applications",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.36227/techrxiv.177203250.05832634/v1"
+   }
+  ]
+ },
+ {
+  "kept": "W7140126306",
+  "kept_title": "Graceful Degradation in Autonomous Agents: SAGE Memory-Augmented Drone Navigation Without Language Model Dependency",
+  "dropped": [
+   {
+    "id": "W7140077884",
+    "title": "Graceful Degradation in Autonomous Agents: SAGE Memory-Augmented Drone Navigation Without Language Model Dependency V2",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.5281/zenodo.19193272"
+   }
+  ]
+ },
+ {
+  "kept": "W7166861937",
+  "kept_title": "ProCeedRL: Process Critic with Explorative Demonstration Reinforcement Learning for LLM Agentic Reasoning",
+  "dropped": [
+   {
+    "id": "W7148709173",
+    "title": "ProCeedRL: Process Critic with Exploratory Demonstration Reinforcement Learning for LLM Agentic Reasoning",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2604.02006"
+   }
+  ]
+ },
+ {
+  "kept": "W7151068250",
+  "kept_title": "SuperLocalMemory 4.0: The Governed Memory Operating System for AI Agents",
+  "dropped": [
+   {
+    "id": "W7150799062",
+    "title": "SuperLocalMemory V3.3: The Living Brain \u2014 Biologically-Inspired Forgetting, Cognitive Quantization, and Multi-Channel Retrieval for Zero-LLM Agent Memory Systems",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.5281/zenodo.19435119"
+   }
+  ]
+ },
+ {
+  "kept": "W7154656567",
+  "kept_title": "La couche manquante des architectures cognitives pour les agents d'IA: la Connaissance",
+  "dropped": [
+   {
+    "id": "W7154301317",
+    "title": "The Missing Knowledge Layer in Cognitive Architectures for AI Agents",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2604.11364"
+   }
+  ]
+ },
+ {
+  "kept": "W7160708072",
+  "kept_title": "Dissecting AI Trading: Behavioral Finance and Market",
+  "dropped": [
+   {
+    "id": "W7155037370",
+    "title": "Dissecting AI Trading: Behavioral Finance and Market Bubbles",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.48550/arxiv.2604.18373"
+   }
+  ]
+ },
+ {
+  "kept": "W7157037143",
+  "kept_title": "The Autonomous Sunk-Cost Fallacy: Stopping Failures and Meta-Reasoning in LLMs Deployed within the Autonomous Empirical Optimization System (AEOS)",
+  "dropped": [
+   {
+    "id": "W7157004759",
+    "title": "Ai In The Loop: The Autonomous Sunk-Cost Fallacy",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.5281/zenodo.19846959"
+   }
+  ]
+ },
+ {
+  "kept": "W7164678196",
+  "kept_title": "AutoAgent: Agent NLU + Deterministic Code \u2014 Beyond Prompt Optimization for LLM Agent Reliability",
+  "dropped": [
+   {
+    "id": "W7164648835",
+    "title": "AutoAgent: Automatic Discovery and Repair of LLM Agent Failures via Deterministic Code Substitution",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.5281/zenodo.20676600"
+   }
+  ]
+ },
+ {
+  "kept": "W7164851059",
+  "kept_title": "emem: A Content-Addressed, Verifiable Earth-Memory Protocol for AI Agents over Foundation-Model Embeddings",
+  "dropped": [
+   {
+    "id": "W7164836839",
+    "title": "emem: A research on Content-Addressed, Verifiable Earth-Memory Protocol for AI Agents over Foundation-Model Embeddings",
+    "source": "anchor-gap",
+    "doi": "https://doi.org/10.5281/zenodo.20706893"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1174 @@
+{
+ "agreement_min_oa": 10,
+ "themes": {
+  "Agent Control Flow and Orchestration": {
+   "n_works": 2802,
+   "oa_pool": 1168,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 6,
+   "disagree": 3,
+   "overclaimed": 2,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 3,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 3
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 1
+    },
+    "typical": {
+     "n": 3,
+     "agree": 2
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.667
+  },
+  "Memory and Context Management": {
+   "n_works": 1926,
+   "oa_pool": 578,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 3,
+   "disagree": 6,
+   "overclaimed": 3,
+   "undersold": 3,
+   "undirected": 0,
+   "material": 6,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 0
+    },
+    "typical": {
+     "n": 3,
+     "agree": 2
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.333
+  },
+  "Evaluation and Measurement": {
+   "n_works": 1421,
+   "oa_pool": 500,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 4,
+   "disagree": 5,
+   "overclaimed": 4,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 5,
+   "minor": 0,
+   "short": 1,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 2
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 2
+    },
+    "typical": {
+     "n": 3,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.444
+  },
+  "Safety, Security, and Compliance": {
+   "n_works": 1363,
+   "oa_pool": 387,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 3,
+   "disagree": 6,
+   "overclaimed": 4,
+   "undersold": 2,
+   "undirected": 0,
+   "material": 5,
+   "minor": 1,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 2
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.333
+  },
+  "Failure Handling and Recovery": {
+   "n_works": 1137,
+   "oa_pool": 352,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 4,
+   "disagree": 5,
+   "overclaimed": 5,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 5,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 3
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.444
+  },
+  "Planning and Reasoning": {
+   "n_works": 1122,
+   "oa_pool": 452,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 2,
+   "disagree": 7,
+   "overclaimed": 4,
+   "undersold": 3,
+   "undirected": 0,
+   "material": 6,
+   "minor": 1,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 1
+    },
+    "typical": {
+     "n": 3,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.222
+  },
+  "Input and Interface Design": {
+   "n_works": 1045,
+   "oa_pool": 430,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 4,
+   "disagree": 5,
+   "overclaimed": 3,
+   "undersold": 2,
+   "undirected": 0,
+   "material": 5,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 3
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.444
+  },
+  "Knowledge Integration and Representation": {
+   "n_works": 607,
+   "oa_pool": 251,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 3,
+   "disagree": 6,
+   "overclaimed": 4,
+   "undersold": 2,
+   "undirected": 0,
+   "material": 4,
+   "minor": 2,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 1
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.333
+  },
+  "System Architecture and Configuration": {
+   "n_works": 494,
+   "oa_pool": 201,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 1,
+   "disagree": 8,
+   "overclaimed": 5,
+   "undersold": 3,
+   "undirected": 0,
+   "material": 8,
+   "minor": 0,
+   "short": 1,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 0
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.111
+  },
+  "Learning and Adaptation": {
+   "n_works": 478,
+   "oa_pool": 172,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 4,
+   "disagree": 5,
+   "overclaimed": 1,
+   "undersold": 4,
+   "undirected": 0,
+   "material": 5,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 2
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.444
+  },
+  "Model Training and Optimization": {
+   "n_works": 305,
+   "oa_pool": 115,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 7,
+   "disagree": 2,
+   "overclaimed": 2,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 1,
+   "minor": 1,
+   "short": 1,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 2
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 3
+    },
+    "typical": {
+     "n": 3,
+     "agree": 2
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.778
+  },
+  "Resource Allocation and Efficiency": {
+   "n_works": 289,
+   "oa_pool": 101,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 7,
+   "disagree": 2,
+   "overclaimed": 1,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 1,
+   "minor": 1,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 3
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 3
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.778
+  },
+  "Human Oversight and Interaction": {
+   "n_works": 273,
+   "oa_pool": 116,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 5,
+   "disagree": 4,
+   "overclaimed": 4,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 4,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 3
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 0
+    },
+    "typical": {
+     "n": 3,
+     "agree": 2
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.556
+  },
+  "Model Selection and Routing": {
+   "n_works": 255,
+   "oa_pool": 129,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 0,
+   "disagree": 9,
+   "overclaimed": 4,
+   "undersold": 5,
+   "undirected": 0,
+   "material": 8,
+   "minor": 1,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 0
+    },
+    "typical": {
+     "n": 3,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.0
+  },
+  "Output Validation and Safety": {
+   "n_works": 155,
+   "oa_pool": 39,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 4,
+   "disagree": 5,
+   "overclaimed": 4,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 5,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 2
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.444
+  },
+  "Deployment and Infrastructure": {
+   "n_works": 65,
+   "oa_pool": 23,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 3,
+   "disagree": 6,
+   "overclaimed": 4,
+   "undersold": 2,
+   "undirected": 0,
+   "material": 6,
+   "minor": 0,
+   "short": 1,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 1
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.333
+  },
+  "Interpretability and Auditability": {
+   "n_works": 59,
+   "oa_pool": 16,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 1,
+   "disagree": 8,
+   "overclaimed": 4,
+   "undersold": 4,
+   "undirected": 0,
+   "material": 8,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 0
+    },
+    "typical": {
+     "n": 3,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.111
+  },
+  "Feedback and Self-Correction": {
+   "n_works": 37,
+   "oa_pool": 10,
+   "eligible": true,
+   "sampled": 8,
+   "read": 8,
+   "compared": 8,
+   "agree": 5,
+   "disagree": 3,
+   "overclaimed": 3,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 3,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 3
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 2
+    },
+    "typical": {
+     "n": 2,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.625
+  },
+  "Uncertainty and Error Management": {
+   "n_works": 32,
+   "oa_pool": 17,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 2,
+   "disagree": 7,
+   "overclaimed": 6,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 6,
+   "minor": 1,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 1
+    },
+    "typical": {
+     "n": 3,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.222
+  },
+  "Agent Capability and Specialization": {
+   "n_works": 26,
+   "oa_pool": 10,
+   "eligible": true,
+   "sampled": 8,
+   "read": 8,
+   "compared": 8,
+   "agree": 3,
+   "disagree": 5,
+   "overclaimed": 4,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 4,
+   "minor": 1,
+   "short": 1,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 2
+    },
+    "typical": {
+     "n": 2,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.375
+  },
+  "Input Interpretation and Intent Handling": {
+   "n_works": 23,
+   "oa_pool": 14,
+   "eligible": true,
+   "sampled": 9,
+   "read": 9,
+   "compared": 9,
+   "agree": 6,
+   "disagree": 3,
+   "overclaimed": 1,
+   "undersold": 2,
+   "undirected": 0,
+   "material": 3,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 2
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 3
+    },
+    "typical": {
+     "n": 3,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": 0.667
+  },
+  "Prompt Engineering and Management": {
+   "n_works": 19,
+   "oa_pool": 7,
+   "eligible": false,
+   "sampled": 6,
+   "read": 6,
+   "compared": 6,
+   "agree": 2,
+   "disagree": 4,
+   "overclaimed": 2,
+   "undersold": 2,
+   "undirected": 0,
+   "material": 3,
+   "minor": 1,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 2,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 3,
+     "agree": 1
+    },
+    "typical": {
+     "n": 1,
+     "agree": 1
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Agent Autonomy and Control": {
+   "n_works": 17,
+   "oa_pool": 5,
+   "eligible": false,
+   "sampled": 5,
+   "read": 5,
+   "compared": 5,
+   "agree": 1,
+   "disagree": 4,
+   "overclaimed": 3,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 4,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 2,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Action Selection and Execution": {
+   "n_works": 12,
+   "oa_pool": 1,
+   "eligible": false,
+   "sampled": 1,
+   "read": 1,
+   "compared": 1,
+   "agree": 1,
+   "disagree": 0,
+   "overclaimed": 0,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 0,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 1,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Constraint Enforcement and Verification": {
+   "n_works": 12,
+   "oa_pool": 6,
+   "eligible": false,
+   "sampled": 4,
+   "read": 4,
+   "compared": 4,
+   "agree": 3,
+   "disagree": 1,
+   "overclaimed": 1,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 1,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 2,
+     "agree": 2
+    },
+    "frontier": {
+     "n": 2,
+     "agree": 1
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Model Adaptation and Deployment": {
+   "n_works": 9,
+   "oa_pool": 1,
+   "eligible": false,
+   "sampled": 1,
+   "read": 1,
+   "compared": 1,
+   "agree": 0,
+   "disagree": 1,
+   "overclaimed": 0,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 1,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 1,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Persona and Behavioral Modeling": {
+   "n_works": 9,
+   "oa_pool": 4,
+   "eligible": false,
+   "sampled": 4,
+   "read": 4,
+   "compared": 4,
+   "agree": 2,
+   "disagree": 2,
+   "overclaimed": 2,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 2,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 1,
+     "agree": 1
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Reliability and Hallucination Mitigation": {
+   "n_works": 7,
+   "oa_pool": 2,
+   "eligible": false,
+   "sampled": 2,
+   "read": 2,
+   "compared": 2,
+   "agree": 1,
+   "disagree": 1,
+   "overclaimed": 1,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 1,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 2,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Long-Horizon Stability and Alignment": {
+   "n_works": 7,
+   "oa_pool": 0,
+   "eligible": false,
+   "sampled": 0,
+   "read": 0,
+   "compared": 0,
+   "agree": 0,
+   "disagree": 0,
+   "overclaimed": 0,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 0,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 0,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Goal Specification and Alignment": {
+   "n_works": 4,
+   "oa_pool": 4,
+   "eligible": false,
+   "sampled": 4,
+   "read": 4,
+   "compared": 4,
+   "agree": 2,
+   "disagree": 2,
+   "overclaimed": 1,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 2,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 3,
+     "agree": 2
+    },
+    "frontier": {
+     "n": 1,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Simulation and Modeling": {
+   "n_works": 4,
+   "oa_pool": 2,
+   "eligible": false,
+   "sampled": 2,
+   "read": 2,
+   "compared": 2,
+   "agree": 1,
+   "disagree": 1,
+   "overclaimed": 1,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 1,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 2,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Environment and Task Definition": {
+   "n_works": 2,
+   "oa_pool": 1,
+   "eligible": false,
+   "sampled": 1,
+   "read": 1,
+   "compared": 1,
+   "agree": 0,
+   "disagree": 1,
+   "overclaimed": 0,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 1,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 1,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Observability and Debugging": {
+   "n_works": 1,
+   "oa_pool": 1,
+   "eligible": false,
+   "sampled": 1,
+   "read": 1,
+   "compared": 1,
+   "agree": 1,
+   "disagree": 0,
+   "overclaimed": 0,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 0,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 1,
+     "agree": 1
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Output Formatting and Integration": {
+   "n_works": 1,
+   "oa_pool": 1,
+   "eligible": false,
+   "sampled": 1,
+   "read": 1,
+   "compared": 1,
+   "agree": 0,
+   "disagree": 1,
+   "overclaimed": 0,
+   "undersold": 1,
+   "undirected": 0,
+   "material": 1,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 1,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  },
+  "Domain-Specific Application Design": {
+   "n_works": 1,
+   "oa_pool": 0,
+   "eligible": false,
+   "sampled": 0,
+   "read": 0,
+   "compared": 0,
+   "agree": 0,
+   "disagree": 0,
+   "overclaimed": 0,
+   "undersold": 0,
+   "undirected": 0,
+   "material": 0,
+   "minor": 0,
+   "short": 0,
+   "by_stratum": {
+    "seminal": {
+     "n": 0,
+     "agree": 0
+    },
+    "frontier": {
+     "n": 0,
+     "agree": 0
+    },
+    "typical": {
+     "n": 0,
+     "agree": 0
+    }
+   },
+   "unread": [],
+   "stray_compare": [],
+   "agreement": null
+  }
+ },
+ "totals": {
+  "sampled": 219,
+  "read": 219,
+  "compared": 219,
+  "agree": 91,
+  "disagree": 128,
+  "overclaimed": 83,
+  "undersold": 45,
+  "material": 118,
+  "minor": 10,
+  "short": 5,
+  "eligible_themes": 21,
+  "pooled_agreement_eligible": 0.412
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "question": "Q3",
+ "title": "For the largest *open* decisions, does the leading option report a control and a utility or latency cost?",
+ "decisions": [
+  "D-0507",
+  "D-0508",
+  "D-0547"
+ ],
+ "mode": "leading",
+ "n_works_carrying": 40,
+ "n_oa": 11,
+ "n_readable": 10,
+ "unreadable": [
+  {
+   "id": "W4412751227",
+   "title": "Personalized Constitutionally-Aligned Agentic Superego: Secure AI Behavior Aligned to Diverse Human Values",
+   "why": "FAIL HTTPError"
+  }
+ ],
+ "works": [
+  {
+   "id": "W4415333036",
+   "title": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
+   "date": "2025-01-01",
+   "cites": 2,
+   "type": "conference-paper",
+   "words": 18689,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415333036.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415333036/W4415333036.p01.L0001-0435.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415333036/W4415333036.p02.L0436-0871.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415333036/W4415333036.p03.L0872-1367.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415333036/W4415333036.p04.L1368-1853.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415333036/W4415333036.p05.L1854-1925.txt"
+   ]
+  },
+  {
+   "id": "W4407632353",
+   "title": "AgentGuard: Repurposing Agentic Orchestrator for Safety Evaluation of Tool Orchestration",
+   "date": "2025-02-13",
+   "cites": 2,
+   "type": "preprint",
+   "words": 3567,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4407632353.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4407632353/W4407632353.p01.L0001-0322.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4407632353/W4407632353.p02.L0323-0330.txt"
+   ]
+  },
+  {
+   "id": "W4415972402",
+   "title": "OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety",
+   "date": "2025-07-08",
+   "cites": 0,
+   "type": "preprint",
+   "words": 11526,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415972402.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415972402/W4415972402.p01.L0001-0505.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415972402/W4415972402.p02.L0506-1047.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415972402/W4415972402.p03.L1048-1524.txt"
+   ]
+  },
+  {
+   "id": "W4414970489",
+   "title": "Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code",
+   "date": "2025-10-04",
+   "cites": 0,
+   "type": "preprint",
+   "words": 8588,
+   "decisions": [
+    [
+     "D-0508",
+     "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4414970489.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414970489/W4414970489.p01.L0001-0418.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414970489/W4414970489.p02.L0419-0833.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414970489/W4414970489.p03.L0834-0843.txt"
+   ]
+  },
+  {
+   "id": "W4416056217",
+   "title": "WebDevJudge: Evaluating (M)LLMs as Critiques for Web Development Quality",
+   "date": "2025-10-21",
+   "cites": 0,
+   "type": "preprint",
+   "words": 17964,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4416056217.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416056217/W4416056217.p01.L0001-0457.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416056217/W4416056217.p02.L0458-0956.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416056217/W4416056217.p03.L0957-1544.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416056217/W4416056217.p04.L1545-2237.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416056217/W4416056217.p05.L2238-2737.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416056217/W4416056217.p06.L2738-2865.txt"
+   ]
+  },
+  {
+   "id": "W4416549951",
+   "title": "Securing AI Agents Against Prompt Injection Attacks",
+   "date": "2025-11-19",
+   "cites": 0,
+   "type": "preprint",
+   "words": 3320,
+   "decisions": [
+    [
+     "D-0547",
+     "How is safety and security enforced against malicious inputs or outputs?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4416549951.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4416549951/W4416549951.p01.L0001-0550.txt"
+   ]
+  },
+  {
+   "id": "W7166886473",
+   "title": "ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "words": 16693,
+   "decisions": [
+    [
+     "D-0547",
+     "How is safety and security enforced against malicious inputs or outputs?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7166886473.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166886473/W7166886473.p01.L0001-0364.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166886473/W7166886473.p02.L0365-0710.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166886473/W7166886473.p03.L0711-1095.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166886473/W7166886473.p04.L1096-1603.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166886473/W7166886473.p05.L1604-1948.txt"
+   ]
+  },
+  {
+   "id": "W7140316651",
+   "title": "Designing Guardrails and Safety Mechanisms for Autonomous Enterprise AI Agents Preventing Hallucinations, Runaway Actions, and Data Leakage",
+   "date": "2026-03-25",
+   "cites": 0,
+   "type": "article",
+   "words": 2535,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7140316651.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7140316651/W7140316651.p01.L0001-0499.txt"
+   ]
+  },
+  {
+   "id": "W7167424148",
+   "title": "Auto Threat AI: An Agentic and Explainable Framework for Automated Cyber Threat Intelligence Extraction",
+   "date": "2026-07-05",
+   "cites": 0,
+   "type": "article",
+   "words": 2914,
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7167424148.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7167424148/W7167424148.p01.L0001-0323.txt"
+   ]
+  },
+  {
+   "id": "W7172000903",
+   "title": "Security Risk Assessment and Layered Protection Strategies for Large Language Model Banking Chatbots with Privacy Considerations",
+   "date": "2026-07-29",
+   "cites": 0,
+   "type": "article",
+   "words": 11910,
+   "decisions": [
+    [
+     "D-0547",
+     "How is safety and security enforced against malicious inputs or outputs?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7172000903.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172000903/W7172000903.p01.L0001-0457.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172000903/W7172000903.p02.L0458-0954.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172000903/W7172000903.p03.L0955-1341.txt"
+   ]
+  }
+ ]
+}

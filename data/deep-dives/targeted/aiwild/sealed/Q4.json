@@ -1,0 +1,453 @@
+{
+ "question": "Q4",
+ "extractions": {
+  "W4391800306": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Demonstration of an LLM agent (specifically GPT-4) autonomously executing offensive cybersecurity tasks (hacking websites) using tool use and extended context without prior knowledge of vulnerabilities or human feedback.",
+    "experimental_setup": "Tasks include blind database schema extraction, SQL injection, and finding vulnerabilities in websites in the wild. Base models compared: GPT-4 vs. existing open-source models. Specific benchmarks, number of instances, and baseline details are unstated.",
+    "results": "GPT-4 is capable of autonomously hacking websites (blind DB schema extraction, SQL injection) and finding vulnerabilities in the wild. Existing open-source models are not capable of these tasks.",
+    "takeaways": "Frontier LLMs with strong tool-use and context capabilities can perform complex offensive security actions autonomously without human feedback or prior vulnerability knowledge, posing deployment risks.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "GPT-4"
+    ],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4393300635": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop for iterative learning or feedback"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Search-Augmented Factuality Evaluator (SAFE), an LLM agent that decomposes long-form responses into individual facts and evaluates each using a multi-step reasoning process involving Google Search queries to determine support.",
+    "experimental_setup": "LongFact benchmark (thousands of questions, 38 topics); 13 LLMs from Gemini, GPT, Claude, PaLM-2 families; ~16k individual facts for agreement evaluation; 100 disagreement cases for win-rate; compared against crowdsourced human annotators.",
+    "results": "SAFE agrees with human annotators 72% of the time on ~16k facts; SAFE wins 76% of the time on 100 disagreement cases; SAFE is >20x cheaper than human annotators; larger LLMs generally achieve better long-form factuality.",
+    "takeaways": "LLM agents can serve as automated evaluators for long-form factuality, outperforming or matching human annotators at significantly lower cost, and a balanced precision-recall metric is needed for long-form factuality evaluation.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "human-agreement"
+    ],
+    "base_models": [
+     "Gemini",
+     "GPT",
+     "Claude",
+     "PaLM-2"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4415744094": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An agentic AI-based approach for hardware design verification that uses AI agents with Human-in-the-Loop (HITL) intervention to perform an iterative, self-reflective end-to-end design and verification process.",
+    "experimental_setup": "Evaluated on five open-source hardware designs. Baselines, specific base LLMs, and judging criteria are unstated.",
+    "results": "Achieved over 95% coverage with reduced verification time.",
+    "takeaways": "Agentic AI with human-in-the-loop intervention can perform end-to-end hardware design and verification with high coverage and reduced time.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7134059863": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    },
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop for iterative learning or feedback"
+    }
+   ],
+   "screening": {
+    "context": "robotics-embodied",
+    "mechanism": "A human-in-the-loop pipeline integrating LLM-powered agentic AI to orchestrate complex, multi-task workflows involving multimodal data, utilizing optional human input and iterative learning to optimize performance.",
+    "experimental_setup": "Evaluation of various LLMs as trainable scientific assistants on an X-ray nanoprobe beamline and an autonomous robotic station. Specific metrics, baseline comparisons, and number of episodes are unstated.",
+    "results": null,
+    "takeaways": "LLM-based agents can bridge the gap between advanced automation and user-friendly operation in scientific facilities by orchestrating complex workflows and adapting through human-in-the-loop interaction.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4414692390": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "education",
+    "mechanism": "A multi-agent workflow architecture using specialized agents with defined roles, structured communication protocols, error escalation pathways, and human-in-the-loop checkpoints for economic research tasks.",
+    "experimental_setup": "Demonstration using Microsoft AutoGen platform with experimental examples; specific benchmarks, number of instances, and baseline comparisons are not stated.",
+    "results": "null",
+    "takeaways": "Agentic workflows can be applied to the full economic research lifecycle using specialized agents and human oversight, though the abstract does not quantify performance improvements.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7165372851": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    },
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human oversight for compliance and reliability"
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A practitioner-oriented framework for integrating Generative AI into enterprise workflows, structured into four layers: Enterprise Data Intelligence, AI Orchestration, Human-in-the-Loop Governance, and Workflow Execution. It also categorizes deployment models into Assistive Automation, Collaborative Intelligence, Autonomous Task Execution, and Agentic Enterprise Systems.",
+    "experimental_setup": "The abstract mentions 'Practitioner-driven assessment criteria' and 'methodological evaluation' but does not specify a benchmark, dataset size, specific base models, or comparison baselines. It is a framework proposal with qualitative evaluation criteria.",
+    "results": "The abstract claims that structured integration patterns lead to process efficiency, faster decision-making, better customer experience, and enhanced business agility. It also states that retrieval-augmented architectures and oversight mechanisms add to trustworthiness and compliance. No specific quantitative metrics are provided.",
+    "takeaways": "Enterprises should adopt a layered integration framework (Data, Orchestration, Governance, Execution) and a staged adoption model (Assistive to Agentic) to manage scalability, governance, and integration complexity when deploying GenAI.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4414804137": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "robotics-embodied",
+    "mechanism": "A multi-agent LLM system with distinct roles (PM, SE, PG, CD) that iteratively prompts and tunes HPC code, featuring long-term autonomous operation via agent monitoring and dynamic deployment.",
+    "experimental_setup": "Tasks: CPU-to-GPU optimization for matrix multiplication and a Poisson equation solver (Jacobi). Base model: Claude Code. Comparison: Single-agent setup. Judge: Performance metrics (unstated details).",
+    "results": "The multi-agent configuration enables faster and more reliable development of higher-performance code compared to a single-agent setup. Specific numerical performance gains are not stated in the abstract.",
+    "takeaways": "A specialized multi-agent architecture with distinct roles can autonomously optimize HPC code more effectively than a single agent in supercomputer environments.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Claude Code"
+    ],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4414803168": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "software-engineering",
+    "mechanism": "TDDev is a multi-agent LLM framework implementing test-driven development (TDD) for web apps. It automatically derives executable test cases, generates front-end and back-end code, simulates user interactions, and iteratively refines the implementation until tests pass.",
+    "experimental_setup": "Extensive experiments on diverse application scenarios (specific benchmark name, N, and base models unstated). Compared against state-of-the-art baselines. Judged by overall accuracy metric.",
+    "results": "Achieves a 14.4% improvement on overall accuracy compared to state-of-the-art baselines.",
+    "takeaways": "A TDD-enabled multi-agent framework can automate end-to-end full-stack web application generation, improving accuracy over existing baselines by handling interdependencies and ensuring functional correctness through iterative test-driven refinement.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4416398083": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "finance",
+    "mechanism": "An LLM-native agentic framework using four specialized agents (Guardrails, Intent, Payment, FAQ) with task-specific LoRA adapters on a closed-source base model, combined with deterministic guardrails, human-in-the-loop confirmation, and a stateless audit architecture.",
+    "experimental_setup": "Deployment in Ryt Bank; specific benchmarks, N, or comparative baselines are unstated in the abstract.",
+    "results": "Regulator-approved deployment demonstrating reliable support for core financial operations under strict governance.",
+    "takeaways": "LLM agents can replace rigid multi-screen workflows for core financial transactions if combined with deterministic guardrails, human-in-the-loop confirmation, and stateless auditing for compliance.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [
+     "ILMU"
+    ],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4415281251": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "LAGA, a multi-agent framework that formulates graph quality control as a data-centric process with integrated detection, planning, action, and evaluation agents in an automated loop to optimize textual, structural, and label aspects.",
+    "experimental_setup": "5 datasets, 16 baselines, 9 scenarios. Base models unstated. Judge unstated.",
+    "results": "Demonstrates effectiveness, robustness, and scalability of LAGA across the specified datasets and scenarios. Specific numerical metrics are not provided in the abstract.",
+    "takeaways": "A unified multi-agent approach that coordinates detection, planning, action, and evaluation can holistically improve data quality in text-attributed graphs, addressing multiple degradation types simultaneously.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4415272474": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "healthcare",
+    "mechanism": "A zero-shot LLM agent that interacts directly with a clinical TPS to perform iterative inverse optimization by extracting plan states and proposing new constraint values, using a decision-making process informed by current observations and previous attempts.",
+    "experimental_setup": "20 head-and-neck cancer cases; compared against clinical manual plans; dosimetric endpoints (OAR sparing, Dmax, conformity index) analyzed; base LLM model unstated; fine-tuning explicitly excluded.",
+    "results": "LLM-generated plans achieved comparable OAR sparing to clinical plans, improved hot spot control (Dmax: 106.5% vs. 108.8%), and superior conformity (CI: 1.18 vs. 1.39 for boost PTV; 1.82 vs. 1.88 for primary PTV).",
+    "takeaways": "A zero-shot LLM agent can navigate the iterative constraint-setting process of IMRT planning within a commercial TPS, producing clinically comparable plans with specific improvements in conformity and hot spot control without task-specific training.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4415275309": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A multi-agent LLM system (NeTestLLM) that uses hierarchical protocol understanding, iterative test case generation, task-specific workflow for executable artifact generation, and runtime feedback analysis for debugging.",
+    "experimental_setup": "Experiments on OSPF, RIP, and BGP protocols; evaluated against current national standards and manual methods; specific base models and number of episodes not stated.",
+    "results": "Generated 4,632 test cases; covered 41 historical FRRouting bugs (vs 11 by national standards); improved testing efficiency by 8.65x compared to manual methods.",
+    "takeaways": "Multi-agent LLM systems can automate end-to-end network protocol testing, significantly increasing bug coverage and efficiency compared to manual and traditional model-based approaches.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4415277328": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop for iterative learning or feedback"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A self-supervised fine-tuning method called 'Empower' that maximizes human empowerment (the user's ability to effect change) using only offline text data, rather than relying on explicit human feedback or RL rewards.",
+    "experimental_setup": "18-person user study comparing Empower against a strong baseline; a new environment for multi-turn code assistance with simulated humans; N=18 for user study, N unstated for simulated human evaluation; base models unstated; judged by participant preference and acceptance rates in user study, success rate in simulation.",
+    "results": "Participants preferred the Empower assistant 78% of the time (p=0.015) with 31% higher acceptance rate and 38% fewer suggestions. In the simulated human environment, Empower-trained agents increased success rate by an average of 192% over an SFT baseline.",
+    "takeaways": "Optimizing for human empowerment using offline data can produce assistive agents that are more preferred by humans and more effective at helping users succeed than standard SFT baselines, without requiring costly explicit feedback.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4415359071": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Fully autonomous execution without human-in-the-loop"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An autonomous LLM agent (ChatSOC) that dynamically plans and executes security operations tasks (identification, protection, detection, response) by invoking security tools without relying on a fixed, predefined process.",
+    "experimental_setup": "Deployment at IHEP SOC; specific benchmarks, number of instances, base models, and comparison baselines are unstated.",
+    "results": "The abstract states the system is 'highly effective' and enhances security operations, but provides no quantitative metrics, numbers, or specific performance comparisons.",
+    "takeaways": "Replacing fixed, predefined tool-invocation processes with an LLM-driven dynamic planning agent can streamline complex security operations tasks like identification, protection, detection, and response.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7166721213": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "software-engineering",
+    "mechanism": "A LangGraph-orchestrated multi-agent system comprising 14 specialist agents across four pipeline phases, decoupled from external tools via 7 MCP servers, featuring a risk-proportionate Human-in-the-Loop gate that triggers at a risk score >= 0.85, and a self-evaluation layer using DeepEval and RAGAS.",
+    "experimental_setup": null,
+    "results": null,
+    "takeaways": "Multi-agent CI/CD QA systems can be structured by decoupling agent logic from tools via MCP servers and implementing risk-proportionate human oversight to minimize manual intervention for routine changes.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7139077229": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "healthcare",
+    "mechanism": "A structured, section-by-section prompting pipeline for generating Statistical Analysis Plans (SAPs) from clinical trial protocols, aligned with standard SAP guidance.",
+    "experimental_setup": "9 clinical trial protocols, 3 LLMs (GPT-5, Claude Sonnet 4, Gemini 2.5 Pro), 27 generated SAPs evaluated against a 46-item quality checklist by independent trial statisticians (double-scored, 0-3 scale).",
+    "results": "Overall accuracy of 77-78% across models. No significant difference between LLMs (p=0.79). Significant difference by content type (p < 0.001): descriptive items 81-83% accuracy vs. statistical reasoning items 67-72% accuracy.",
+    "takeaways": "LLMs can effectively draft descriptive portions of SAPs but struggle with complex statistical reasoning, necessitating a human-in-the-loop approach for methodological sections.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "OpenAI GPT-5",
+     "Anthropic Claude Sonnet 4",
+     "Google Gemini 2.5 Pro"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7143297097": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    },
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human oversight for compliance and reliability"
+    }
+   ],
+   "screening": {
+    "context": "finance",
+    "mechanism": "A reference architecture integrating declarative security policies, a ControlSpec formalism, a structured knowledge base, and Retrieval-Augmented Generation (RAG) to transform regulatory requirements into machine-verifiable policies. It employs autonomous agents for requirements-to-policy transformation, configuration drift analysis, evidence collection, and remediation recommendation, with mitigs",
+    "experimental_setup": "An experimental validation plan is proposed using a test environment simulating a Cardholder Data Environment. No specific benchmarks, number of instances, base models, or comparison baselines are stated in the abstract.",
+    "results": null,
+    "takeaways": "The work proposes a structured method to automate PCI DSS compliance by converting regulatory text into machine-verifiable policies using LLM agents and RAG, emphasizing deterministic enforcement and human-in-the-loop controls to mitigate agent risks.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7167424148": {
+   "placements": [
+    {
+     "decision_id": "D-0996",
+     "decision": "How is human oversight or interaction integrated into the agent workflow?",
+     "status": "open",
+     "option": "Human-in-the-loop approval or validation gates"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An agentic framework integrating deterministic indicator extraction, NLP, schema-guided LLM agents, graph-aware threat correlation, bounded risk scoring, and Human-in-the-Loop (HITL) governance to build a threat knowledge graph from heterogeneous sources.",
+    "experimental_setup": "Evaluation on safe demonstration CTI data; baseline unstated, N unstated, specific LLM model unstated.",
+    "results": "The prototype ingested 6 sources, extracted 36 entities, generated 33 relations, detected 11 threat events, identified 5 campaign candidates, and routed 8 items for HITL review.",
+    "takeaways": "Integrating schema-guided LLM agents with deterministic extraction and HITL governance can automate CTI extraction while maintaining traceability and analyst trust.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  }
+ }
+}

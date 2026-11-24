@@ -1,0 +1,134 @@
+{
+ "theme": "Human Oversight and Interaction",
+ "eligible_for_agreement": true,
+ "n_works": 273,
+ "oa_pool": 116,
+ "works": [
+  {
+   "id": "W4404782367",
+   "title": "Large Language Model-based Human-Agent Collaboration for Complex Task Solving",
+   "date": "2024-01-01",
+   "cites": 19,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4404782367.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4404782367/W4404782367.p01.L0001-0448.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404782367/W4404782367.p02.L0449-0810.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404782367/W4404782367.p03.L0811-1274.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404782367/W4404782367.p04.L1275-1372.txt"
+   ]
+  },
+  {
+   "id": "W4391800306",
+   "title": "LLM Agents can Autonomously Hack Websites",
+   "date": "2024-02-06",
+   "cites": 10,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4391800306.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4391800306/W4391800306.p01.L0001-0365.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4391800306/W4391800306.p02.L0366-0695.txt"
+   ]
+  },
+  {
+   "id": "W4393300635",
+   "title": "Long-form factuality in large language models",
+   "date": "2024-03-27",
+   "cites": 10,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4393300635.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p01.L0001-0444.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p02.L0445-0925.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p03.L0926-1417.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p04.L1418-1997.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p05.L1998-2490.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p06.L2491-2966.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p07.L2967-3529.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393300635/W4393300635.p08.L3530-4120.txt"
+   ]
+  },
+  {
+   "id": "W7171601327",
+   "title": "Systematic Literature Reviews With Two Multi-Agentic Systems And Human-In-The-Loop",
+   "date": "2026-07-24",
+   "cites": 0,
+   "type": "review",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171601327.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171601327/W7171601327.p01.L0001-0440.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171601327/W7171601327.p02.L0441-0917.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171601327/W7171601327.p03.L0918-1410.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171601327/W7171601327.p04.L1411-1459.txt"
+   ]
+  },
+  {
+   "id": "W4409048589",
+   "title": "TAMA: A Human-AI Collaborative Thematic Analysis Framework Using Multi-Agent LLMs for Clinical Interviews",
+   "date": "2026-07-06",
+   "cites": 1,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4409048589.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4409048589/W4409048589.p01.L0001-0372.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4409048589/W4409048589.p02.L0373-0724.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4409048589/W4409048589.p03.L0725-0799.txt"
+   ]
+  },
+  {
+   "id": "W7167424148",
+   "title": "Auto Threat AI: An Agentic and Explainable Framework for Automated Cyber Threat Intelligence Extraction",
+   "date": "2026-07-05",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7167424148.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7167424148/W7167424148.p01.L0001-0323.txt"
+   ]
+  },
+  {
+   "id": "W4415359071",
+   "title": "ChatSOC: A Large Language Model Powered Autonomous Agent for Security Operations Center",
+   "date": "2025-10-20",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415359071.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415359071/W4415359071.p01.L0001-0449.txt"
+   ]
+  },
+  {
+   "id": "W4394661742",
+   "title": "Challenges Faced by Large Language Models in Solving Multi-Agent Flocking",
+   "date": "2024-04-06",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4394661742.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4394661742/W4394661742.p01.L0001-0469.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4394661742/W4394661742.p02.L0470-0833.txt"
+   ]
+  },
+  {
+   "id": "W4416023759",
+   "title": "ArchPilot: A Proxy-Guided Multi-Agent Approach for Machine Learning Engineering",
+   "date": "2025-11-06",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416023759.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416023759/W4416023759.p01.L0001-0444.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416023759/W4416023759.p02.L0445-0607.txt"
+   ]
+  }
+ ]
+}

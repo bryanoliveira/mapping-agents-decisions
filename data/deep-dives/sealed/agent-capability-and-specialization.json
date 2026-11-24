@@ -1,0 +1,129 @@
+{
+ "theme": "Agent Capability and Specialization",
+ "extractions": [
+  {
+   "id": "W4415189319",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A post-training paradigm (MAPoRL) that uses multi-agent reinforcement learning to co-train multiple LLMs. It employs a verifier that scores both the final answer and the multi-turn discussion process to provide rewards that incentivize corrective and persuasive collaborative behaviors.",
+   "experimental_setup": "Benchmarks used for collaboration performance and generalization to unseen domains are mentioned but not named. Base models are not named. Baselines include training individual LLMs alone. Specific metrics and N are unstated.",
+   "results": "The abstract states that multi-agent co-training boosts collaboration performance across benchmarks and generalizes to unseen domains, whereas training individual LLMs alone is insufficient. No specific numerical metrics are provided.",
+   "takeaways": "Co-training multiple LLMs jointly with reinforcement learning is more effective for inducing collaborative behaviors and generalizing to new domains than training individual models in isolation.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415248033",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Explores the steganographic capabilities of LLMs fine-tuned via reinforcement learning to develop covert encoding schemes, engage in steganography when prompted, and utilize steganography in realistic scenarios.",
+   "experimental_setup": "Fine-tuning experiments and behavioral non-fine-tuning evaluations. Base models unstated. Baselines unstated. N unstated. Judging method unstated.",
+   "results": "Current models exhibit rudimentary steganographic abilities in terms of security and capacity; explicit algorithmic guidance markedly enhances their capacity for information concealment.",
+   "takeaways": "LLMs can be fine-tuned to perform steganography, and explicit algorithmic guidance significantly improves their ability to conceal information.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416451834",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A psychology-driven generative agent framework (PsychoAgent) that uses LLM-based role-playing agents to simulate individual psychological chains for explainable panic emotion prediction, grounded in emotion arousal theory and risk perception modeling.",
+   "experimental_setup": "Evaluated on the custom COPE dataset. Compared against baseline models. Base models unstated. Number of instances unstated. Judging method unstated.",
+   "results": "Improves panic emotion prediction performance by 12.6% to 21.7% compared to baseline models. Validated explainability and generalization.",
+   "takeaways": "Integrating psychological mechanisms and role-playing agents into LLMs can improve the accuracy and interpretability of emotion prediction in crisis contexts.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7161682426",
+   "stratum": "frontier",
+   "context": "finance",
+   "mechanism": "A multi-agent framework where LLM-based agents specialize in distinct tasks to interpret unstructured text, monitor real-time operations, process regulations/policies, and identify non-compliance risks.",
+   "experimental_setup": "null",
+   "results": "null",
+   "takeaways": "Agentic AI can transform continuous compliance monitoring in dynamic industries by autonomously processing regulations and generating actionable insights, though limited human oversight is required.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415269918",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A method (T3) that tracks belief deviation in LLM agents during active reasoning and truncates reinforcement learning training trajectories when excessive deviation is detected to suppress uninformative tail effects and preserve credit for informative prefixes.",
+   "experimental_setup": "5 challenging tasks, base models unstated, baselines unstated, N unstated",
+   "results": "Performance gains of up to 30 points and token cost reduction of up to 34% across 5 tasks.",
+   "takeaways": "Tracking and controlling belief deviation by truncating RL trajectories improves training stability and performance in active reasoning agents.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415254049",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM-based Multi-Agent System (MAS) copilot for evaluating SLR quality, featuring specialized agents for protocol validation, methodological assessment, and topic relevance checks aligned with PRISMA guidelines.",
+   "experimental_setup": "5 published SLRs from diverse domains. Base models unstated. Compared against expert-annotated PRISMA scores. Judged by expert annotation.",
+   "results": "84% agreement between system outputs and expert-annotated PRISMA scores on the 5 SLRs.",
+   "takeaways": "A multi-agent architecture aligned with PRISMA guidelines can achieve high agreement with expert scores on a small set of SLRs, suggesting potential for automating quality assessment in systematic reviews.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416515930",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A neurosymbolic framework that augments LLMs with Prolog predicates and composable toolsets to decompose queries into verifiable sub-tasks using first-order logic.",
+   "experimental_setup": "DABStep benchmark. Base models unstated. Baselines unstated. N unstated. Judge unstated.",
+   "results": "Improved precision, coverage, and system documentation in multi-step reasoning tasks. No specific numerical values provided.",
+   "takeaways": "Integrating modular logic reasoning (Prolog) with LLMs can mitigate hallucination and improve the reliability of multi-step discrete reasoning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415183987",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A lightweight LLM agent for psychological counseling based on InternLM2.5-7B-chat, enhanced via a two-stage training strategy (hybrid distillation fine-tuning and ORPO) and equipped with a custom workflow featuring conditional RAG for humor insertion and safety refusal.",
+   "experimental_setup": "Evaluated on CEval, CPsyCounE, and SafeDialBench. Baselines are referred to as 'baseline models' but are not specifically named. N (number of instances) is unstated. Judging method is unstated.",
+   "results": "PsyLite outperforms baseline models. CPsyCounE score improved by 47.6%. SafeDialBench score improved by 2.4%. Model runs on 5GB memory using GGUF q4_k_m quantization.",
+   "takeaways": "A two-stage training approach combined with conditional RAG can significantly improve domain-specific counseling capabilities and safety in lightweight LLMs suitable for resource-constrained deployment.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "InternLM2.5-7B-chat"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

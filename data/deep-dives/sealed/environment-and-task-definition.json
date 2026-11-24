@@ -1,0 +1,19 @@
+{
+ "theme": "Environment and Task Definition",
+ "extractions": [
+  {
+   "id": "W7166854776",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A unified LLM-based agent framework ('Law in Silico') that simulates legal scenarios involving individual decision-making and institutional mechanisms (legislation, adjudication, enforcement), structured via a 'Micro-to-Macro' process where laws evolve from micro-level interactions and are tested on macro-scale populations.",
+   "experimental_setup": "Calibration against real-world crime data; micro-level simulations in conflict-driven scenarios; macro-scale population evaluation. Specific base models, number of instances, and baselines are unstated.",
+   "results": "Demonstrated that LLM-based agents capture realistic sociological correlations; revealed that a well-functioning, transparent, and adaptive legal system mitigates 'cat-and-mouse' regulatory dynamics and offers better protection for vulnerable individuals.",
+   "takeaways": "LLM-based agents can be calibrated to capture realistic sociological correlations in legal contexts, and a micro-to-macro simulation structure allows for the evaluation of evolved legal rules on population-level behavior.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

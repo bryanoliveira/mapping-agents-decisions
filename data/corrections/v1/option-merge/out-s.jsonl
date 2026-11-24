@@ -1,0 +1,148 @@
+{"decision_id": "D-0585", "groups": [[4, 13]], "note": "Safety evaluated in tool-enabled agentic settings via the animal-welfare (TAC) travel benchmark."}
+{"decision_id": "D-1002", "groups": [], "note": ""}
+{"decision_id": "D-0501", "groups": [[1, 8], [2, 10]], "note": "Checks enforced at the action point before execution. Checks distributed across multiple independent checkpoints in the lifecycle (defense in depth)."}
+{"decision_id": "D-1018", "groups": [], "note": ""}
+{"decision_id": "D-0442", "groups": [], "note": ""}
+{"decision_id": "D-1014", "groups": [[1, 2]], "note": "Actions validated by external symbolic or formal verification tools."}
+{"decision_id": "D-0444", "groups": [], "note": ""}
+{"decision_id": "D-0539", "groups": [], "note": ""}
+{"decision_id": "D-0547", "groups": [], "note": ""}
+{"decision_id": "D-0479", "groups": [[1, 5, 9, 19], [11, 15]], "note": "Memory trust bound to tracked provenance or origin of entries. Stage-specific defense gates placed along the memory lifecycle."}
+{"decision_id": "D-1007", "groups": [], "note": ""}
+{"decision_id": "D-0490", "groups": [], "note": ""}
+{"decision_id": "D-0570", "groups": [], "note": ""}
+{"decision_id": "D-0535", "groups": [], "note": ""}
+{"decision_id": "D-0504", "groups": [[0, 1]], "note": "Enforcement lives in an external deterministic layer decoupled from the LLM."}
+{"decision_id": "D-0500", "groups": [[3, 5]], "note": "Tools and code run in an isolated sandboxed execution environment."}
+{"decision_id": "D-0540", "groups": [], "note": ""}
+{"decision_id": "D-0488", "groups": [], "note": ""}
+{"decision_id": "D-0995", "groups": [], "note": ""}
+{"decision_id": "D-0509", "groups": [], "note": ""}
+{"decision_id": "D-0522", "groups": [], "note": ""}
+{"decision_id": "D-0516", "groups": [], "note": ""}
+{"decision_id": "D-0434", "groups": [], "note": ""}
+{"decision_id": "D-0443", "groups": [], "note": ""}
+{"decision_id": "D-0472", "groups": [], "note": ""}
+{"decision_id": "D-0497", "groups": [], "note": ""}
+{"decision_id": "D-0542", "groups": [], "note": ""}
+{"decision_id": "D-0546", "groups": [], "note": ""}
+{"decision_id": "D-0450", "groups": [], "note": ""}
+{"decision_id": "D-0598", "groups": [], "note": ""}
+{"decision_id": "D-0578", "groups": [], "note": ""}
+{"decision_id": "D-0520", "groups": [], "note": ""}
+{"decision_id": "D-0997", "groups": [], "note": ""}
+{"decision_id": "D-0438", "groups": [], "note": ""}
+{"decision_id": "D-0588", "groups": [], "note": ""}
+{"decision_id": "D-0590", "groups": [], "note": ""}
+{"decision_id": "D-0576", "groups": [], "note": ""}
+{"decision_id": "D-0517", "groups": [[1, 3]], "note": "Behavior defined by an explicit state machine that sequences skills or tools."}
+{"decision_id": "D-0571", "groups": [], "note": ""}
+{"decision_id": "D-0523", "groups": [], "note": ""}
+{"decision_id": "D-0575", "groups": [], "note": ""}
+{"decision_id": "D-0510", "groups": [], "note": ""}
+{"decision_id": "D-0521", "groups": [[0, 1]], "note": "Actions verified through an immutable hash-chained (blockchain or Merkle) audit trail."}
+{"decision_id": "D-0607", "groups": [], "note": ""}
+{"decision_id": "D-0456", "groups": [], "note": ""}
+{"decision_id": "D-0589", "groups": [], "note": ""}
+{"decision_id": "D-0569", "groups": [], "note": ""}
+{"decision_id": "D-0595", "groups": [], "note": ""}
+{"decision_id": "D-0534", "groups": [], "note": ""}
+{"decision_id": "D-0502", "groups": [], "note": ""}
+{"decision_id": "D-0579", "groups": [], "note": ""}
+{"decision_id": "D-0499", "groups": [], "note": ""}
+{"decision_id": "D-0566", "groups": [[1, 2]], "note": "Optimize for low attack success while preserving benign task utility."}
+{"decision_id": "D-0503", "groups": [], "note": ""}
+{"decision_id": "D-0543", "groups": [], "note": ""}
+{"decision_id": "D-0987", "groups": [], "note": ""}
+{"decision_id": "D-0518", "groups": [], "note": ""}
+{"decision_id": "D-0432", "groups": [], "note": ""}
+{"decision_id": "D-0453", "groups": [], "note": ""}
+{"decision_id": "D-0592", "groups": [], "note": ""}
+{"decision_id": "D-0561", "groups": [], "note": ""}
+{"decision_id": "D-0562", "groups": [], "note": ""}
+{"decision_id": "D-0505", "groups": [], "note": ""}
+{"decision_id": "D-0435", "groups": [], "note": ""}
+{"decision_id": "D-0429", "groups": [], "note": ""}
+{"decision_id": "D-0533", "groups": [], "note": ""}
+{"decision_id": "D-0545", "groups": [], "note": ""}
+{"decision_id": "D-0436", "groups": [], "note": ""}
+{"decision_id": "D-0466", "groups": [], "note": ""}
+{"decision_id": "D-0536", "groups": [[0, 2], [1, 3]], "note": "Deterministic structural or cryptographic enforcement that makes unauthorized actions impossible. Probabilistic in-band detection or filtering of inputs and outputs."}
+{"decision_id": "D-0603", "groups": [], "note": ""}
+{"decision_id": "D-0445", "groups": [], "note": ""}
+{"decision_id": "D-0428", "groups": [], "note": ""}
+{"decision_id": "D-0514", "groups": [], "note": ""}
+{"decision_id": "D-0988", "groups": [], "note": ""}
+{"decision_id": "D-0574", "groups": [], "note": ""}
+{"decision_id": "D-0439", "groups": [], "note": ""}
+{"decision_id": "D-0492", "groups": [], "note": ""}
+{"decision_id": "D-0572", "groups": [], "note": ""}
+{"decision_id": "D-0601", "groups": [], "note": ""}
+{"decision_id": "D-0512", "groups": [], "note": ""}
+{"decision_id": "D-0483", "groups": [], "note": ""}
+{"decision_id": "D-0565", "groups": [], "note": ""}
+{"decision_id": "D-0586", "groups": [], "note": ""}
+{"decision_id": "D-0451", "groups": [], "note": ""}
+{"decision_id": "D-0529", "groups": [], "note": ""}
+{"decision_id": "D-0538", "groups": [], "note": ""}
+{"decision_id": "D-0554", "groups": [], "note": ""}
+{"decision_id": "D-0446", "groups": [], "note": ""}
+{"decision_id": "D-0440", "groups": [], "note": ""}
+{"decision_id": "D-0580", "groups": [], "note": ""}
+{"decision_id": "D-0531", "groups": [], "note": ""}
+{"decision_id": "D-1017", "groups": [], "note": ""}
+{"decision_id": "D-1003", "groups": [], "note": ""}
+{"decision_id": "D-1016", "groups": [], "note": ""}
+{"decision_id": "D-1013", "groups": [], "note": ""}
+{"decision_id": "D-0511", "groups": [], "note": ""}
+{"decision_id": "D-0467", "groups": [], "note": ""}
+{"decision_id": "D-0465", "groups": [], "note": ""}
+{"decision_id": "D-0591", "groups": [], "note": ""}
+{"decision_id": "D-0596", "groups": [], "note": ""}
+{"decision_id": "D-0563", "groups": [], "note": ""}
+{"decision_id": "D-0600", "groups": [], "note": ""}
+{"decision_id": "D-0481", "groups": [], "note": ""}
+{"decision_id": "D-0437", "groups": [], "note": ""}
+{"decision_id": "D-0463", "groups": [], "note": ""}
+{"decision_id": "D-0555", "groups": [], "note": ""}
+{"decision_id": "D-0552", "groups": [], "note": ""}
+{"decision_id": "D-0471", "groups": [], "note": ""}
+{"decision_id": "D-0475", "groups": [], "note": ""}
+{"decision_id": "D-0525", "groups": [[0, 1]], "note": "Compliance guaranteed by a deterministic enforcement layer that governs actions before execution."}
+{"decision_id": "D-0564", "groups": [], "note": ""}
+{"decision_id": "D-0430", "groups": [], "note": ""}
+{"decision_id": "D-0464", "groups": [], "note": ""}
+{"decision_id": "D-0515", "groups": [], "note": ""}
+{"decision_id": "D-0455", "groups": [], "note": ""}
+{"decision_id": "D-0441", "groups": [], "note": ""}
+{"decision_id": "D-0460", "groups": [], "note": ""}
+{"decision_id": "D-0557", "groups": [], "note": ""}
+{"decision_id": "D-0494", "groups": [], "note": ""}
+{"decision_id": "D-0495", "groups": [[0, 3]], "note": "Risk-aware routing that sends high-risk queries to a deterministic path in place of free generation."}
+{"decision_id": "D-0582", "groups": [], "note": ""}
+{"decision_id": "D-0587", "groups": [], "note": ""}
+{"decision_id": "D-0544", "groups": [], "note": ""}
+{"decision_id": "D-0452", "groups": [], "note": ""}
+{"decision_id": "D-0541", "groups": [], "note": ""}
+{"decision_id": "D-0581", "groups": [], "note": ""}
+{"decision_id": "D-0993", "groups": [], "note": ""}
+{"decision_id": "D-0999", "groups": [], "note": ""}
+{"decision_id": "D-1015", "groups": [], "note": ""}
+{"decision_id": "D-1004", "groups": [], "note": ""}
+{"decision_id": "D-1006", "groups": [], "note": ""}
+{"decision_id": "D-0991", "groups": [], "note": ""}
+{"decision_id": "D-1011", "groups": [], "note": ""}
+{"decision_id": "D-1010", "groups": [], "note": ""}
+{"decision_id": "D-1009", "groups": [], "note": ""}
+{"decision_id": "D-0486", "groups": [[0, 2]], "note": "A central orchestrator isolates agents and mediates their data access."}
+{"decision_id": "D-1000", "groups": [], "note": ""}
+{"decision_id": "D-0476", "groups": [], "note": ""}
+{"decision_id": "D-0527", "groups": [], "note": ""}
+{"decision_id": "D-0506", "groups": [[1, 6, 10]], "note": "Formal rule or logic constraints (e.g., LTL, PDL) verified symbolically to validate or prune agent actions."}
+{"decision_id": "D-0994", "groups": [], "note": ""}
+{"decision_id": "D-0433", "groups": [], "note": ""}
+{"decision_id": "D-1008", "groups": [], "note": ""}
+{"decision_id": "D-0537", "groups": [[23, 38], [26, 27]], "note": "Record-and-replay of agent state and external interactions for deterministic diagnosis and reproducibility. Tool calls gated at inference time on an estimate of whether the tool is needed."}
+{"decision_id": "D-0507", "groups": [[7, 8, 18]], "note": "Deterministic policy gates or engines that intercept and mediate actions at runtime before execution."}
+{"decision_id": "D-0996", "groups": [[0, 12]], "note": "Humans approve or authorize actions at explicit gates or pause points."}
+{"decision_id": "D-0508", "groups": [[5, 35], [12, 56], [49, 64], [50, 69, 83]], "note": "Runtime pre-execution gate that intercepts actions and checks them against policy. Typed schema or contract validation of tool parameters and outputs. Cryptographic identity isolation. Human checkpoints or validation layers within the automated workflow."}

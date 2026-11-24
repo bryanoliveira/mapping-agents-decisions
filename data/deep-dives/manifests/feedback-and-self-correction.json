@@ -1,0 +1,123 @@
+{
+ "theme": "Feedback and Self-Correction",
+ "eligible_for_agreement": true,
+ "n_works": 37,
+ "oa_pool": 10,
+ "works": [
+  {
+   "id": "W4412692453",
+   "title": "GeneAgent: self-verification language agent for gene-set analysis using domain databases",
+   "date": "2025-07-28",
+   "cites": 52,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4412692453.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4412692453/W4412692453.p01.L0001-0318.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412692453/W4412692453.p02.L0319-0657.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412692453/W4412692453.p03.L0658-0944.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412692453/W4412692453.p04.L0945-1032.txt"
+   ]
+  },
+  {
+   "id": "W4403334501",
+   "title": "WaitGPT: Monitoring and Steering Conversational LLM Agent in Data Analysis with On-the-Fly Code Visualization",
+   "date": "2024-10-11",
+   "cites": 45,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4403334501.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4403334501/W4403334501.p01.L0001-0291.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403334501/W4403334501.p02.L0292-0577.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403334501/W4403334501.p03.L0578-0819.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403334501/W4403334501.p04.L0820-0870.txt"
+   ]
+  },
+  {
+   "id": "W4413340985",
+   "title": "AI vs Human Performance in Conversational Hospital-Based Neurological Diagnosis",
+   "date": "2025-08-14",
+   "cites": 4,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4413340985.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4413340985/W4413340985.p01.L0001-0467.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4413340985/W4413340985.p02.L0468-0963.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4413340985/W4413340985.p03.L0964-1069.txt"
+   ]
+  },
+  {
+   "id": "W7202396178",
+   "title": "RecSys Factory: Bounding LLM Agent Autonomy to Decision Points in the Industrial Recommender Lifecycle",
+   "date": "2026-07-31",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7202396178.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7202396178/W7202396178.p01.L0001-0292.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202396178/W7202396178.p02.L0293-0616.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202396178/W7202396178.p03.L0617-0918.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202396178/W7202396178.p04.L0919-1176.txt"
+   ]
+  },
+  {
+   "id": "W7133301652",
+   "title": "Random Forest and LLM Synergies Framework for Autonomous DDoS Mitigation",
+   "date": "2026-02-15",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7133301652.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7133301652/W7133301652.p01.L0001-0484.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7133301652/W7133301652.p02.L0485-0726.txt"
+   ]
+  },
+  {
+   "id": "W7140110429",
+   "title": "Autonomous AI Agents in Enterprise CRM: Architecture, Governance, and Operational Safety",
+   "date": "2026-02-13",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7140110429.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7140110429/W7140110429.p01.L0001-0425.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7140110429/W7140110429.p02.L0426-0632.txt"
+   ]
+  },
+  {
+   "id": "W4412889644",
+   "title": "Completing A Systematic Review in Hours instead of Months with Interactive AI Agents",
+   "date": "2025-01-01",
+   "cites": 3,
+   "type": "review",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4412889644.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889644/W4412889644.p01.L0001-0403.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889644/W4412889644.p02.L0404-0748.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889644/W4412889644.p03.L0749-1249.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889644/W4412889644.p04.L1250-1735.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889644/W4412889644.p05.L1736-2008.txt"
+   ]
+  },
+  {
+   "id": "W4416131248",
+   "title": "HADA: Human-AI Agent Decision Alignment Architecture",
+   "date": "2025-06-01",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416131248.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416131248/W4416131248.p01.L0001-0418.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416131248/W4416131248.p02.L0419-0912.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416131248/W4416131248.p03.L0913-1056.txt"
+   ]
+  }
+ ]
+}

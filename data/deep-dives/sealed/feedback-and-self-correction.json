@@ -1,0 +1,130 @@
+{
+ "theme": "Feedback and Self-Correction",
+ "extractions": [
+  {
+   "id": "W4412692453",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM-based agent that autonomously interacts with biological databases to self-verify its generated functional descriptions, thereby reducing hallucinations.",
+   "experimental_setup": "1,106 gene sets from different sources and 7 novel gene sets from mouse B2905 melanoma cell lines. Compared against GPT-4. Judged by expert review for the novel sets and accuracy metrics for the larger set. Base model for GeneAgent unstated.",
+   "results": "GeneAgent is consistently more accurate than GPT-4 by a significant margin on 1,106 gene sets. Expert review confirmed GeneAgent produces more relevant and comprehensive descriptions than GPT-4 on 7 novel gene sets.",
+   "takeaways": "Incorporating autonomous database interaction for self-verification into an LLM agent significantly improves factual accuracy and relevance in domain-specific analysis tasks compared to standard LLM outputs.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4403334501",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A system that transforms LLM-generated code into an interactive, step-by-step visual representation in real time, allowing users to monitor, verify, and modify individual data operations.",
+   "experimental_setup": "Formative study (N=8) and a user study (N=12) evaluating the WaitGPT prototype. Baselines unstated, specific models unstated, automated metrics unstated.",
+   "results": "User study findings indicate WaitGPT facilitates monitoring and steering, enhancing error detection and increasing overall confidence in results. No specific numerical metrics provided.",
+   "takeaways": "Real-time, step-by-step visualization of LLM-generated code allows users to effectively monitor and steer data analysis, improving error detection and confidence.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4413340985",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "A specialized multi-agent system (Gregory) that systematically generates differential diagnoses, challenges initial hypotheses, and strategically selects high-yield diagnostic tests within a simulated clinical interaction platform (DiagnosticXchange).",
+   "experimental_setup": "DiagnosticXchange platform with 16 neurological diagnostic challenges. Participants: 14 neurologists (residents and specialists) and multiple state-of-the-art LLMs. Metrics: diagnostic accuracy, procedural cost efficiency (CPT codes), and time to diagnosis. Compared against human neurologists and base LLMs.",
+   "results": "Gregory achieved 100% diagnostic accuracy with an average cost of $1,423 (95% CI: $450-$2,860) and time to diagnosis of 23 days (95% CI: 6-48). This was significantly lower cost than human neurologists ($3,041; p=0.008) and base LLMs ($2,759; p=0.002), and faster than human neurologists (43 days; p=0.002).",
+   "takeaways": "A well-designed multi-agent system can outperform both human physicians and base LLMs in diagnostic accuracy while significantly reducing costs and time in complex, sequential clinical reasoning tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7202396178",
+   "stratum": "frontier",
+   "context": "industry",
+   "mechanism": "An LLM-agent platform that bounds autonomy to specific decision points within pre-committed pipelines, using a 29-file skill ecosystem with a compiled PitfallStore to constrain typed decision surfaces, and a host-emitted event-driven runtime that avoids long-running daemons during wait phases.",
+   "experimental_setup": "78-day deployment across three heterogeneous Tencent recommender business lines. No controlled pre-platform baseline is run for the onboarding compression claim. An 8-day 16-run pilot is used for the human-in-the-loop protocol evaluation. Baselines for the 78.6% success rate are unstated.",
+   "results": "1,624 CLI-tool dispatches with a 78.6% aggregate success rate over 78 days. Zero CPU consumption during the 94% of wall-clock time spent waiting on external jobs. Onboarding-time compression observed on two of three business lines (reported as case-study observation).",
+   "takeaways": "Bounding LLM agent autonomy to bounded, typed decision points within deterministic pipelines allows industrial deployment by resolving the tension between general autonomy, strict determinism, and efficiency. An event-driven runtime that offloads waiting to external systems improves resource usage.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7133301652",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A closed-loop framework where a fine-tuned Random Forest detector triggers an LLM-based cognitive agent that generates human-readable explanations and machine-executable mitigation commands, which are then validated for syntax and logic before execution.",
+   "experimental_setup": "UNSW-NB15 dataset. Base models: Random Forest (detector), LLM (agent, specific model unstated). Baselines unstated. N unstated. Judged by end-to-end cycle time and detection accuracy.",
+   "results": "Random Forest achieved 95.99% accuracy on UNSW-NB15. End-to-end detection-to-mitigation cycle completed in 24.20 seconds.",
+   "takeaways": "Combining a fast ML detector with an LLM agent for command generation and validation can create a transparent, automated DDoS mitigation loop with sub-30-second latency.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [
+    "Random Forest",
+    "LLM"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7140110429",
+   "stratum": "frontier",
+   "context": "enterprise",
+   "mechanism": "A reference architecture for autonomous AI agents in CRM with four layers (orchestration, policy enforcement, human-in-the-loop, auditable execution) and a bounded autonomy model using dynamic trust scoring and risk-based escalation.",
+   "experimental_setup": "Production deployment in a global B2B enterprise; benchmarking against traditional rule-based automation. Specific metrics, N, and base models are unstated in the abstract.",
+   "results": "Measurable improvements in lead qualification cycle time, opportunity win rates, customer communication response rates, and operational cost efficiency. Substantial efficiency gains compared to rule-based automation.",
+   "takeaways": "Integrating LLM agents into mission-critical enterprise systems requires a layered architecture with embedded governance, explainability, and bounded autonomy mechanisms to balance efficiency with compliance and safety.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4412889644",
+   "stratum": "typical",
+   "context": "healthcare",
+   "mechanism": "A human-centered interactive multi-agent system (InsightAgent) that partitions literature corpora semantically, uses multiple agents for focused processing, and provides visualizations of agent trajectories to allow real-time human feedback and monitoring.",
+   "experimental_setup": "User study with 9 medical professionals. Baseline comparison is implied against standard manual or non-interactive automated methods, but specific baseline system details and N for the corpus are unstated. Judged by medical professionals.",
+   "results": "Quality of synthesized systematic reviews improved by 27.2% (reaching 79.7% of human-written quality) and user satisfaction improved by 34.4% when using visualization and interaction mechanisms. Time to complete a review reduced to ~1.5 hours.",
+   "takeaways": "Interactive visualization of agent trajectories and real-time human feedback mechanisms significantly improve the quality and efficiency of LLM-based systematic review generation compared to non-interactive or black-box approaches.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416131248",
+   "stratum": "typical",
+   "context": "finance",
+   "mechanism": "A reference architecture (HADA) that wraps LLM agents and legacy algorithms in role-specific stakeholder agents (business, audit, ethics, etc.) exposing conversational APIs to propagate, log, and version alignment objectives and value constraints across a multi-agent system.",
+   "experimental_setup": "A cloud-native proof of concept using a production credit-scoring model deployed on Docker/Kubernetes. Evaluated via walkthrough observation and log inspection across five scripted retail-bank scenarios. No quantitative baselines or statistical comparisons stated.",
+   "results": "Qualitative demonstration of complete coverage of six predefined objectives: role-based conversational control, KPI tracing, ZIP-code bias detection/mitigation, and decision lineage reproduction.",
+   "takeaways": "A framework-agnostic architecture using role-specific stakeholder agents can improve transparency, accuracy, and ethical compliance in decision pipelines by allowing continuous propagation and auditing of value constraints.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

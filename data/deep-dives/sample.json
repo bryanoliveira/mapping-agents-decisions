@@ -1,0 +1,2650 @@
+{
+ "seed": 20260901,
+ "per_stratum": 3,
+ "generated": "2026-09-02",
+ "agreement_min_oa": 10,
+ "strata": {
+  "_order": "sequential partition: seminal, then frontier, then typical; each work in exactly one",
+  "seminal": "most-cited, no age floor",
+  "frontier": "newest by date, excluding works already taken",
+  "typical": "interquartile by citations, from the remainder"
+ },
+ "themes": {
+  "Agent Control Flow and Orchestration": {
+   "n_works": 2802,
+   "oa_pool": 1168,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4385963839",
+      "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+      "cites": 152,
+      "date": "2023-08-01",
+      "pdf": "https://arxiv.org/pdf/2308.00352",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4402670791",
+      "title": "MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning",
+      "cites": 124,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.findings-acl.33.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4401545735",
+      "title": "Designing Heterogeneous LLM Agents for Financial Sentiment Analysis",
+      "cites": 84,
+      "date": "2024-08-13",
+      "pdf": "https://centaur.reading.ac.uk/123572/1/3688399.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7202101559",
+      "title": "Multi-Agent Prescriptive Forecasting for Explainable EV Charging Load and Price Scheduling",
+      "cites": 0,
+      "date": "2026-08-01",
+      "pdf": "https://eprints.gla.ac.uk/392019/2/392019.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W7171776266",
+      "title": "From Single Chatbots to Governed Agent Ecosystems: An Agentic AI Pattern Catalogue and Orchestration Framework for Mission-Critical Hospital Information Management Systems",
+      "cites": 0,
+      "date": "2026-07-30",
+      "pdf": "https://www.ijisrt.com/assets/upload/files/IJISRT26JUL830.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7170656258",
+      "title": "Language Model Council: A Multi-Agent Framework using Explainable AI",
+      "cites": 0,
+      "date": "2026-07-24",
+      "pdf": "https://irjaeh.com/index.php/journal/article/download/1962/1795",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4406031118",
+      "title": "MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation",
+      "cites": 1,
+      "date": "2024-12-31",
+      "pdf": "https://arxiv.org/pdf/2501.00332",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4417098736",
+      "title": "MaRGen: Multi-Agent LLM Approach for Self-Directed Market Research and Analysis",
+      "cites": 0,
+      "date": "2025-08-02",
+      "pdf": "https://arxiv.org/pdf/2508.01370",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4414692390",
+      "title": "Agentic Workflows for Economic Research: Design and Implementation",
+      "cites": 1,
+      "date": "2025-04-13",
+      "pdf": "https://arxiv.org/pdf/2504.09736",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Memory and Context Management": {
+   "n_works": 1926,
+   "oa_pool": 578,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4393160747",
+      "title": "ExpeL: LLM Agents Are Experiential Learners",
+      "cites": 116,
+      "date": "2024-03-24",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/29936/31635",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4393160097",
+      "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+      "cites": 58,
+      "date": "2024-03-24",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/29858/31495",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4409346832",
+      "title": "AnalogCoder: Analog Circuit Design via Training-Free Code Generation",
+      "cites": 54,
+      "date": "2025-04-11",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/32016/34171",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7172172188",
+      "title": "MemHarness: Memory Is Reconstructed, Not Replayed",
+      "cites": 0,
+      "date": "2026-07-30",
+      "pdf": "https://arxiv.org/pdf/2607.28272",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7171797689",
+      "title": "Experiment automation agents: automating materials characterization with vision language model agents",
+      "cites": 0,
+      "date": "2026-07-30",
+      "pdf": "https://www.nature.com/articles/s41524-026-02213-8_reference.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7202167518",
+      "title": "Solar GenAI: An Offline LLM-Based Generative AI Agent for Solar Photovoltaics in Malaysia",
+      "cites": 0,
+      "date": "2026-07-28",
+      "pdf": "https://ijic.utm.my/index.php/ijic/article/download/689/393",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4403662537",
+      "title": "CodexGraph: Bridging Large Language Models and Code Repositories via Code Graph Databases",
+      "cites": 1,
+      "date": "2024-08-07",
+      "pdf": "https://arxiv.org/pdf/2408.03910",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7114782805",
+      "title": "Prompt Engineering in Finance: An LLM-Based Multi-Agent Architecture for Decision Support",
+      "cites": 0,
+      "date": "2025-07-01",
+      "pdf": "https://ersj.eu/journal/4220/download/Prompt+Engineering+in+Finance+An+LLM-Based+Multi-Agent+Architecture+for+Decision+Support.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4415269918",
+      "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning",
+      "cites": 0,
+      "date": "2025-10-14",
+      "pdf": "https://arxiv.org/pdf/2510.12264",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Evaluation and Measurement": {
+   "n_works": 1421,
+   "oa_pool": 500,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4393867901",
+      "title": "Evaluating large language models as agents in the clinic",
+      "cites": 133,
+      "date": "2024-04-03",
+      "pdf": "https://www.nature.com/articles/s41746-024-01083-y.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4361866080",
+      "title": "Language Models can Solve Computer Tasks",
+      "cites": 69,
+      "date": "2023-03-30",
+      "pdf": "https://arxiv.org/pdf/2303.17491",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4385682136",
+      "title": "AgentBench: Evaluating LLMs as Agents",
+      "cites": 55,
+      "date": "2023-08-07",
+      "pdf": "https://arxiv.org/pdf/2308.03688",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7203608546",
+      "title": "Measuring Cross-Task Behavioral Consistency in Language Model Agents",
+      "cites": 0,
+      "date": "2026-07-31",
+      "pdf": "https://arxiv.org/pdf/2608.13598",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7202363981",
+      "title": "Backtrader-Bench: Benchmarking LLM Agents on Algorithmic Trading with Self-Generated MCQs",
+      "cites": 0,
+      "date": "2026-07-31",
+      "pdf": "https://arxiv.org/pdf/2608.11232",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7204224193",
+      "title": "AutonomousAI Agents: Architecture, Capabilities and Limitations",
+      "cites": 0,
+      "date": "2026-07-31",
+      "pdf": "https://www.rame.org.in/pdf/ijceae/volume7/issue3/vol7-issue3-ijceae20260715.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4416549901",
+      "title": "Build AI Assistants using Large Language Models and Agents to Enhance the Engineering Education of Biomechanics",
+      "cites": 0,
+      "date": "2025-11-19",
+      "pdf": "https://arxiv.org/pdf/2511.15752",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416034487",
+      "title": "Multi-Agent Collaboration for Investment Guidance: Earnings2Insights Report Generation",
+      "cites": 1,
+      "date": "2025-01-01",
+      "pdf": "https://aclanthology.org/2025.finnlp-2.26.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W7138233761",
+      "title": "JRDB-Reasoning: A Difficulty-Graded Benchmark for Visual Reasoning in Robotics",
+      "cites": 0,
+      "date": "2026-03-14",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/37443/41405",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Safety, Security, and Compliance": {
+   "n_works": 1363,
+   "oa_pool": 387,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4404780931",
+      "title": "TrustAgent: Towards Safe and Trustworthy LLM-based Agents",
+      "cites": 24,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.findings-emnlp.585.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4412889952",
+      "title": "Unveiling Privacy Risks in LLM Agent Memory",
+      "cites": 19,
+      "date": "2025-01-01",
+      "pdf": "https://aclanthology.org/2025.acl-long.1227.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4404783595",
+      "title": "Triad: A Framework Leveraging a Multi-Role LLM-based Agent to Solve Knowledge Base Question Answering",
+      "cites": 16,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.emnlp-main.101.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7172005070",
+      "title": "Risk-Aware LLM Agents for Geospatial Data Retrieval: Design and Preliminary Adversarial Evaluation",
+      "cites": 0,
+      "date": "2026-07-31",
+      "pdf": "https://isprs-archives.copernicus.org/articles/XLIX-B3-2026/1419/2026/isprs-archives-XLIX-B3-2026-1419-2026.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7204245324",
+      "title": "An Integrated Ethical and Governance Framework for Agentic Artificial Intelligence Systems",
+      "cites": 0,
+      "date": "2026-07-31",
+      "pdf": "https://www.rame.org.in/pdf/ijceae/volume7/issue3/vol7-issue3-ijceae20260702.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7172000903",
+      "title": "Security Risk Assessment and Layered Protection Strategies for Large Language Model Banking Chatbots with Privacy Considerations",
+      "cites": 0,
+      "date": "2026-07-29",
+      "pdf": "https://doi.org/10.53348/jsst5st8",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4416341374",
+      "title": "Exposing Weak Links in Multi-Agent Systems under Adversarial Prompting",
+      "cites": 0,
+      "date": "2025-11-14",
+      "pdf": "https://arxiv.org/pdf/2511.10949",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4414959193",
+      "title": "MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science",
+      "cites": 0,
+      "date": "2025-06-04",
+      "pdf": "https://arxiv.org/pdf/2506.04405",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416549951",
+      "title": "Securing AI Agents Against Prompt Injection Attacks",
+      "cites": 0,
+      "date": "2025-11-19",
+      "pdf": "https://arxiv.org/pdf/2511.15759",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Failure Handling and Recovery": {
+   "n_works": 1137,
+   "oa_pool": 352,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4402952666",
+      "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+      "cites": 112,
+      "date": "2024-08-12",
+      "pdf": "https://arxiv.org/pdf/2408.06292",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4404641323",
+      "title": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+      "cites": 110,
+      "date": "2024-11-23",
+      "pdf": "https://www.nature.com/articles/s41467-024-54457-x.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4402671013",
+      "title": "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges",
+      "cites": 76,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.acl-long.737.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7203699722",
+      "title": "Belayer: Efficient Fault Tolerance for LLM Agentic RL Training",
+      "cites": 0,
+      "date": "2026-07-28",
+      "pdf": "https://arxiv.org/pdf/2608.14635",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7171328348",
+      "title": "TrafCopAgent: synergizing reinforcement learning and multi-agent collaboration for adaptive emergency traffic control",
+      "cites": 0,
+      "date": "2026-07-27",
+      "pdf": "https://www.nature.com/articles/s41598-026-63349-7_reference.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7172408172",
+      "title": "Metamorphic testing and AI agents in ensuring the reliability of corporate software",
+      "cites": 0,
+      "date": "2026-07-25",
+      "pdf": "https://gprosperity.org/index.php/journal/article/download/324/296",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W7166553275",
+      "title": "Small Language Models and Spec-Driven Development for High-Accuracy Agentic AI Systems",
+      "cites": 0,
+      "date": "2026-06-29",
+      "pdf": "https://journals.femington.com/ijisds/article/download/522/56",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7163565354",
+      "title": "Inference Cost Attacks for Retrieval-Augmented Large Language Models",
+      "cites": 0,
+      "date": "2026-05-31",
+      "pdf": "https://arxiv.org/pdf/2606.02643",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416023392",
+      "title": "PEFA-AI: Advancing Open-source LLMs for RTL generation using Progressive Error Feedback Agentic-AI",
+      "cites": 0,
+      "date": "2025-11-06",
+      "pdf": "https://arxiv.org/pdf/2511.03934",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Planning and Reasoning": {
+   "n_works": 1122,
+   "oa_pool": 452,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4411005431",
+      "title": "Biomni: A General-Purpose Biomedical AI Agent",
+      "cites": 112,
+      "date": "2025-06-02",
+      "pdf": "https://www.biorxiv.org/content/biorxiv/early/2025/06/02/2025.05.30.656746.full.pdf",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4411113092",
+      "title": "KnowAgent: Knowledge-Augmented Planning for LLM-Based Agents",
+      "cites": 30,
+      "date": "2025-01-01",
+      "pdf": "https://aclanthology.org/2025.findings-naacl.205.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4378715768",
+      "title": "AdaPlanner: Adaptive Planning from Feedback with Language Models",
+      "cites": 13,
+      "date": "2023-05-26",
+      "pdf": "https://arxiv.org/pdf/2305.16653",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7171468711",
+      "title": "An Agentic AI Framework for Sectional Analysis of Reinforced Concrete Columns when Subjected to Fire",
+      "cites": 0,
+      "date": "2026-07-27",
+      "pdf": "https://pp.bme.hu/ci/article/download/44369/24636",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7168428995",
+      "title": "Interpretable agentic AI system with localized reasoning for radiology",
+      "cites": 0,
+      "date": "2026-07-15",
+      "pdf": "https://www.nature.com/articles/s41746-026-02994-8_reference.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7168273629",
+      "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs",
+      "cites": 0,
+      "date": "2026-07-14",
+      "pdf": "https://www.medrxiv.org/content/medrxiv/early/2026/07/14/2026.07.10.26357759.full.pdf",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4400103790",
+      "title": "Octo-planner: On-device Language Model for Planner-Action Agents",
+      "cites": 0,
+      "date": "2024-06-26",
+      "pdf": "https://arxiv.org/pdf/2406.18082",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4415159404",
+      "title": "GraphCodeAgent: Dual Graph-Guided LLM Agent for Retrieval-Augmented Repo-Level Code Generation",
+      "cites": 2,
+      "date": "2025-04-14",
+      "pdf": "https://arxiv.org/pdf/2504.10046",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7163413045",
+      "title": "LLM-Based AI Agent for Virtual Network Function Deployment",
+      "cites": 0,
+      "date": "2026-06-03",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s10922-026-10078-x.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Input and Interface Design": {
+   "n_works": 1045,
+   "oa_pool": 430,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4411005431",
+      "title": "Biomni: A General-Purpose Biomedical AI Agent",
+      "cites": 112,
+      "date": "2025-06-02",
+      "pdf": "https://www.biorxiv.org/content/biorxiv/early/2025/06/02/2025.05.30.656746.full.pdf",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4364384540",
+      "title": "OpenAGI: When LLM Meets Domain Experts",
+      "cites": 76,
+      "date": "2023-04-10",
+      "pdf": "https://arxiv.org/pdf/2304.04370",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4402671013",
+      "title": "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges",
+      "cites": 76,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.acl-long.737.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7169581588",
+      "title": "From Messy Data to Actionable Insights: Benchmarking Agentic AI Frameworks Across Real-World SHM Data Scenarios",
+      "cites": 0,
+      "date": "2026-07-17",
+      "pdf": "https://www.ndt.net/article/ewshm2026/papers/EWSHM_2026_1686.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7204464530",
+      "title": "MCP-Driven Accessibility Tree Standardization for AI-Powered Screen Reader Agents",
+      "cites": 0,
+      "date": "2026-07-13",
+      "pdf": "https://arxiv.org/pdf/2608.24898",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7167502501",
+      "title": "Comparing Prompting Strategies and Backbone Choices for LLM Agents on Tabular Credit-Card Fraud Detection: An Empirical Study",
+      "cites": 0,
+      "date": "2026-07-04",
+      "pdf": "https://scipublication.com/index.php/AIMLR/article/download/416/384",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W7154499518",
+      "title": "A LLM - Based Agent Workflow for Financial Decision Support Using Financial Databases",
+      "cites": 0,
+      "date": "2026-04-11",
+      "pdf": "https://bcpublication.org/index.php/SJEMR/article/download/9311/9246",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4411120300",
+      "title": "Self Knowledge-Tracing for Tool Use (SKT-Tool): Helping LLM Agents Understand Their Capabilities in Tool Use",
+      "cites": 0,
+      "date": "2025-01-01",
+      "pdf": "https://aclanthology.org/2025.insights-1.14.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W7155722978",
+      "title": "Design and Implementation of Agentic AI Pipelines for Enterprise Decision-Making Architecture Patterns for Production Systems",
+      "cites": 0,
+      "date": "2026-04-27",
+      "pdf": "https://www.ijirmps.org/papers/2026/2/233041.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Knowledge Integration and Representation": {
+   "n_works": 607,
+   "oa_pool": 251,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4361866031",
+      "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+      "cites": 265,
+      "date": "2023-03-30",
+      "pdf": "https://arxiv.org/pdf/2303.17580",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4411100445",
+      "title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology",
+      "cites": 143,
+      "date": "2025-06-06",
+      "pdf": "https://www.nature.com/articles/s43018-025-00991-6.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4399177289",
+      "title": "SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments",
+      "cites": 62,
+      "date": "2024-05-30",
+      "pdf": "https://ojs.aaai.org/index.php/ICAPS/article/download/31506/33666",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7202167518",
+      "title": "Solar GenAI: An Offline LLM-Based Generative AI Agent for Solar Photovoltaics in Malaysia",
+      "cites": 0,
+      "date": "2026-07-28",
+      "pdf": "https://ijic.utm.my/index.php/ijic/article/download/689/393",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7171468711",
+      "title": "An Agentic AI Framework for Sectional Analysis of Reinforced Concrete Columns when Subjected to Fire",
+      "cites": 0,
+      "date": "2026-07-27",
+      "pdf": "https://pp.bme.hu/ci/article/download/44369/24636",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7169732189",
+      "title": "A knowledge-enhanced domain-aware large language model agent for atrial fibrillation management",
+      "cites": 0,
+      "date": "2026-07-20",
+      "pdf": "https://www.nature.com/articles/s41746-026-03038-x_reference.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4415307282",
+      "title": "DataScout: Automatic Data Fact Retrieval for Statement Augmentation with an LLM-Based Agent",
+      "cites": 0,
+      "date": "2025-04-24",
+      "pdf": "https://arxiv.org/pdf/2504.17334",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416368078",
+      "title": "AMANDA: Agentic Medical Knowledge Augmentation for Data-Efficient Medical Visual Question Answering",
+      "cites": 0,
+      "date": "2025-09-26",
+      "pdf": "https://arxiv.org/pdf/2510.02328",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4417106887",
+      "title": "Meta-RAG on Large Codebases Using Code Summarization",
+      "cites": 1,
+      "date": "2025-08-04",
+      "pdf": "https://arxiv.org/pdf/2508.02611",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "System Architecture and Configuration": {
+   "n_works": 494,
+   "oa_pool": 201,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4404641323",
+      "title": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+      "cites": 110,
+      "date": "2024-11-23",
+      "pdf": "https://www.nature.com/articles/s41467-024-54457-x.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4364384540",
+      "title": "OpenAGI: When LLM Meets Domain Experts",
+      "cites": 76,
+      "date": "2023-04-10",
+      "pdf": "https://arxiv.org/pdf/2304.04370",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4384812233",
+      "title": "ChatDev: Communicative Agents for Software Development",
+      "cites": 71,
+      "date": "2023-07-16",
+      "pdf": "https://arxiv.org/pdf/2307.07924",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7171468711",
+      "title": "An Agentic AI Framework for Sectional Analysis of Reinforced Concrete Columns when Subjected to Fire",
+      "cites": 0,
+      "date": "2026-07-27",
+      "pdf": "https://pp.bme.hu/ci/article/download/44369/24636",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7170144439",
+      "title": "LLM-Supervised Point Cloud Processing: From Unsupervised 3D Scene-Graph Generation to Interactive Scene Manipulation",
+      "cites": 0,
+      "date": "2026-07-23",
+      "pdf": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/1311/2026/isprs-archives-XLIX-B2-2026-1311-2026.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7168203863",
+      "title": "Sketch2Simulation: Automating Flowsheet Generation Via Multi-Agent Large Language Models",
+      "cites": 0,
+      "date": "2026-07-13",
+      "pdf": "https://psecommunity.org/wp-content/plugins/wpor/includes/file/2607/LAPSE-2026.1219-1v1.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W7131066418",
+      "title": "AI-Driven Production Support: Applying Large Language Models and Model Context Protocol to Distributed Systems Diagnostics",
+      "cites": 0,
+      "date": "2026-02-01",
+      "pdf": "https://www.eudoxuspress.com/index.php/pub/article/download/4908/3674",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4413703364",
+      "title": "Automated Market Intelligence: A Multi-Agent Approach with MCP",
+      "cites": 1,
+      "date": "2025-08-26",
+      "pdf": "https://doi.org/10.22214/ijraset.2025.73799",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4416170128",
+      "title": "Designing Agent-Native Automation in n8n: A Scalable Framework Integrating AI Agents, Multi-Agent Systems, and Retrieval-Augmented Generation",
+      "cites": 0,
+      "date": "2025-11-13",
+      "pdf": "https://doi.org/10.22214/ijraset.2025.75231",
+      "type": "article",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Learning and Adaptation": {
+   "n_works": 478,
+   "oa_pool": 172,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4364384540",
+      "title": "OpenAGI: When LLM Meets Domain Experts",
+      "cites": 76,
+      "date": "2023-04-10",
+      "pdf": "https://arxiv.org/pdf/2304.04370",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4399205331",
+      "title": "Stance Detection with Collaborative Role-Infused LLM-Based Agents",
+      "cites": 63,
+      "date": "2024-05-28",
+      "pdf": "https://ojs.aaai.org/index.php/ICWSM/article/download/31360/33520",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4393160097",
+      "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+      "cites": 58,
+      "date": "2024-03-24",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/29858/31495",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7165673607",
+      "title": "Towards Cybersecurity Superintelligence",
+      "cites": 0,
+      "date": "2026-06-23",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/42941/50501",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W7165950301",
+      "title": "BIM Design Assistant Driven by LLM Agents",
+      "cites": 0,
+      "date": "2026-06-22",
+      "pdf": "https://www.iaarc.org/./publications/fulltext/ISARC2026_1096.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W7165192912",
+      "title": "VERIFY-DD: An Evidence-Grounded Agentic AI Framework for Hallucination Detection and Mitigation in LLM-Assisted Drug Discovery",
+      "cites": 0,
+      "date": "2026-06-17",
+      "pdf": "https://doi.org/10.25258/ijddt.16.54s.157",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W7166010731",
+      "title": "AI-agent-based system for fact-checking support using large language models",
+      "cites": 0,
+      "date": "2025-02-07",
+      "pdf": "https://doi.org/10.55056/ceur-ws.org/vol-3917/paper50.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4415084824",
+      "title": "Improving Retrospective Language Agents via Joint Policy Gradient Optimization",
+      "cites": 0,
+      "date": "2025-03-03",
+      "pdf": "https://arxiv.org/pdf/2503.01490",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416744807",
+      "title": "Multi-Agent LLM Approach for Moderating E-Commerce Customer Service Responses",
+      "cites": 0,
+      "date": "2025-11-10",
+      "pdf": "https://sol.sbc.org.br/index.php/webmedia/article/download/37979/37757",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Model Training and Optimization": {
+   "n_works": 305,
+   "oa_pool": 115,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4396718668",
+      "title": "Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents",
+      "cites": 39,
+      "date": "2024-05-05",
+      "pdf": "https://arxiv.org/pdf/2405.02957",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4405425144",
+      "title": "BLADE: Benchmarking Language Model Agents for Data-Driven Science",
+      "cites": 2,
+      "date": "2024-08-19",
+      "pdf": "https://arxiv.org/pdf/2408.09667",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4409891286",
+      "title": "Optimization of Decision Making Capabilities of Intelligent Characters in Strategy Games Based on Large Language Model Agent",
+      "cites": 2,
+      "date": "2024-09-01",
+      "pdf": "http://www.stemmpress.com/uploadfile/202411/6ecd9f3f73f9940.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7203686134",
+      "title": "SKILL: Self-correcting Knowledge-guided Iterative Large Language Model Agent for Logic Optimization",
+      "cites": 0,
+      "date": "2026-06-12",
+      "pdf": "https://arxiv.org/pdf/2608.14579",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7161741859",
+      "title": "Pramāṇa: A Protocol-Layer Treatment of Claim Verification in Autonomous Agent Networks",
+      "cites": 0,
+      "date": "2026-05-19",
+      "pdf": "https://arxiv.org/pdf/2605.20312",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7139080621",
+      "title": "ProRefine: Inference-Time Prompt Refinement with Textual Feedback (Student Abstract)",
+      "cites": 0,
+      "date": "2026-03-14",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/42263/46224",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4414857785",
+      "title": "CREFT: Sequential Multi-Agent LLM for Character Relation Extraction",
+      "cites": 0,
+      "date": "2025-05-30",
+      "pdf": "https://arxiv.org/pdf/2505.24553",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7204714155",
+      "title": "Five Whys as an Epistemic-Honesty Scaffold for Multi-Agent LLM Analysis of Industrial Time Series",
+      "cites": 0,
+      "date": "2026-01-01",
+      "pdf": "https://thesai.org/Downloads/Volume17No8/Paper_3-Five_Whys_as_an_Epistemic_Honesty_Scaffold.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4412888169",
+      "title": "PGPO: Enhancing Agent Reasoning via Pseudocode-style Planning Guided Preference Optimization",
+      "cites": 0,
+      "date": "2025-01-01",
+      "pdf": "https://aclanthology.org/2025.findings-acl.774.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Resource Allocation and Efficiency": {
+   "n_works": 289,
+   "oa_pool": 101,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4393247776",
+      "title": "AIOS: LLM Agent Operating System",
+      "cites": 9,
+      "date": "2024-03-25",
+      "pdf": "https://arxiv.org/pdf/2403.16971",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4405023514",
+      "title": "XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models",
+      "cites": 8,
+      "date": "2024-11-22",
+      "pdf": "https://arxiv.org/pdf/2411.15100",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4415769872",
+      "title": "Empowering smart app development with SolidGPT: an edgecloud hybrid AI agent framework",
+      "cites": 8,
+      "date": "2025-07-18",
+      "pdf": "https://aei.ewapub.com/article/view/25283.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7172173203",
+      "title": "ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents",
+      "cites": 0,
+      "date": "2026-07-30",
+      "pdf": "https://arxiv.org/pdf/2607.27879",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7203662383",
+      "title": "Learning Agent Execution for KV-Cache Management in Agentic Serving",
+      "cites": 0,
+      "date": "2026-07-16",
+      "pdf": "https://arxiv.org/pdf/2608.14624",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7170155906",
+      "title": "TOWARDS REDUCING FOREIGN LANGUAGE ANXIETY USING LEVEL-APPROPRIATE EMBODIED CONVERSATIONAL AGENTS",
+      "cites": 0,
+      "date": "2026-06-01",
+      "pdf": "https://arxiv.org/pdf/2607.21887",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4415913012",
+      "title": "FlowMesh: A Service Fabric for Composable LLM Workflows",
+      "cites": 0,
+      "date": "2025-10-30",
+      "pdf": "https://arxiv.org/pdf/2510.26913",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4407759866",
+      "title": "Towards more Contextual Agents: An extractor-Generator Optimization Framework",
+      "cites": 0,
+      "date": "2025-02-18",
+      "pdf": "https://arxiv.org/pdf/2502.12926",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416781458",
+      "title": "ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration",
+      "cites": 0,
+      "date": "2025-11-26",
+      "pdf": "https://arxiv.org/pdf/2511.21689",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Human Oversight and Interaction": {
+   "n_works": 273,
+   "oa_pool": 116,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4404782367",
+      "title": "Large Language Model-based Human-Agent Collaboration for Complex Task Solving",
+      "cites": 19,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.findings-emnlp.72.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4391800306",
+      "title": "LLM Agents can Autonomously Hack Websites",
+      "cites": 10,
+      "date": "2024-02-06",
+      "pdf": "https://arxiv.org/pdf/2402.06664",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4393300635",
+      "title": "Long-form factuality in large language models",
+      "cites": 10,
+      "date": "2024-03-27",
+      "pdf": "https://arxiv.org/pdf/2403.18802",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7171601327",
+      "title": "Systematic Literature Reviews With Two Multi-Agentic Systems And Human-In-The-Loop",
+      "cites": 0,
+      "date": "2026-07-24",
+      "pdf": "https://arxiv.org/pdf/2607.21920",
+      "type": "review",
+      "pass": null
+     },
+     {
+      "id": "W4409048589",
+      "title": "TAMA: A Human-AI Collaborative Thematic Analysis Framework Using Multi-Agent LLMs for Clinical Interviews",
+      "cites": 1,
+      "date": "2026-07-06",
+      "pdf": "https://arxiv.org/pdf/2503.20666",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7167424148",
+      "title": "Auto Threat AI: An Agentic and Explainable Framework for Automated Cyber Threat Intelligence Extraction",
+      "cites": 0,
+      "date": "2026-07-05",
+      "pdf": "https://doi.org/10.22214/ijraset.2026.84088",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4415359071",
+      "title": "ChatSOC: A Large Language Model Powered Autonomous Agent for Security Operations Center",
+      "cites": 0,
+      "date": "2025-10-20",
+      "pdf": "https://pos.sissa.it/488/009/pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4394661742",
+      "title": "Challenges Faced by Large Language Models in Solving Multi-Agent Flocking",
+      "cites": 1,
+      "date": "2024-04-06",
+      "pdf": "https://arxiv.org/pdf/2404.04752",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416023759",
+      "title": "ArchPilot: A Proxy-Guided Multi-Agent Approach for Machine Learning Engineering",
+      "cites": 0,
+      "date": "2025-11-06",
+      "pdf": "https://arxiv.org/pdf/2511.03985",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Model Selection and Routing": {
+   "n_works": 255,
+   "oa_pool": 129,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4411005431",
+      "title": "Biomni: A General-Purpose Biomedical AI Agent",
+      "cites": 112,
+      "date": "2025-06-02",
+      "pdf": "https://www.biorxiv.org/content/biorxiv/early/2025/06/02/2025.05.30.656746.full.pdf",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4361866080",
+      "title": "Language Models can Solve Computer Tasks",
+      "cites": 69,
+      "date": "2023-03-30",
+      "pdf": "https://arxiv.org/pdf/2303.17491",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4389761608",
+      "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+      "cites": 52,
+      "date": "2023-12-08",
+      "pdf": "https://arxiv.org/pdf/2312.07559",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7202167518",
+      "title": "Solar GenAI: An Offline LLM-Based Generative AI Agent for Solar Photovoltaics in Malaysia",
+      "cites": 0,
+      "date": "2026-07-28",
+      "pdf": "https://ijic.utm.my/index.php/ijic/article/download/689/393",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7171468711",
+      "title": "An Agentic AI Framework for Sectional Analysis of Reinforced Concrete Columns when Subjected to Fire",
+      "cites": 0,
+      "date": "2026-07-27",
+      "pdf": "https://pp.bme.hu/ci/article/download/44369/24636",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7169732189",
+      "title": "A knowledge-enhanced domain-aware large language model agent for atrial fibrillation management",
+      "cites": 0,
+      "date": "2026-07-20",
+      "pdf": "https://www.nature.com/articles/s41746-026-03038-x_reference.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4403364962",
+      "title": "Benchmarking Agentic Workflow Generation",
+      "cites": 2,
+      "date": "2024-10-10",
+      "pdf": "https://arxiv.org/pdf/2410.07869",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416245478",
+      "title": "IM-Chat: A Multi-agent LLM Framework Integrating Tool-Calling and Diffusion Modeling for Knowledge Transfer in Injection Molding Industry",
+      "cites": 0,
+      "date": "2025-07-21",
+      "pdf": "https://arxiv.org/pdf/2507.15268",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416269571",
+      "title": "Test-Time Adaptation for LLM Agents via Environment Interaction",
+      "cites": 0,
+      "date": "2025-11-06",
+      "pdf": "https://arxiv.org/pdf/2511.04847",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Output Validation and Safety": {
+   "n_works": 155,
+   "oa_pool": 39,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4361866080",
+      "title": "Language Models can Solve Computer Tasks",
+      "cites": 69,
+      "date": "2023-03-30",
+      "pdf": "https://arxiv.org/pdf/2303.17491",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4402671543",
+      "title": "ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs",
+      "cites": 49,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.acl-long.381.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4404781701",
+      "title": "Towards Explainable Computerized Adaptive Testing with Large Language Model",
+      "cites": 2,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.findings-emnlp.149.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7164316657",
+      "title": "IAVRO: A FRAMEWORK FOR DEVELOPING AND INCORPORATING AI AGENTS IN DIGITAL EDUCATIONAL PROCESSES",
+      "cites": 0,
+      "date": "2026-06-10",
+      "pdf": "https://artefactumjournal.com/index.php/artefactum/article/download/2926/1667",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7150079490",
+      "title": "Design and Empirical Evaluation of a Four-Layer AI Agent Architecture for Automated Web Application Security Testing",
+      "cites": 1,
+      "date": "2026-04-04",
+      "pdf": "https://etasr.com/index.php/ETASR/article/download/16879/6421",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7131319040",
+      "title": "Gecko: A Simulation Environment with Stateful Feedback for Refining Agent Tool Calls",
+      "cites": 0,
+      "date": "2026-02-22",
+      "pdf": "https://arxiv.org/pdf/2602.19218",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4403344755",
+      "title": "PREDICT: Preference Reasoning by Evaluating Decomposed preferences Inferred from Candidate Trajectories",
+      "cites": 0,
+      "date": "2024-10-08",
+      "pdf": "https://arxiv.org/pdf/2410.06273",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4405767476",
+      "title": "LLM Agent for Fire Dynamics Simulations",
+      "cites": 0,
+      "date": "2024-12-22",
+      "pdf": "https://arxiv.org/pdf/2412.17146",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4415903159",
+      "title": "TRACE-CS: A Hybrid Logic–LLM System for Explainable Course Scheduling",
+      "cites": 0,
+      "date": "2025-11-01",
+      "pdf": "https://proceedings.kr.org/2025/63/kr2025-0063-vasileiou-et-al.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Deployment and Infrastructure": {
+   "n_works": 65,
+   "oa_pool": 23,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4394653911",
+      "title": "Autonomous Artificial Intelligence Agents for Clinical Decision Making in Oncology",
+      "cites": 12,
+      "date": "2024-04-06",
+      "pdf": "https://arxiv.org/pdf/2404.04667",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4403885061",
+      "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+      "cites": 11,
+      "date": "2024-07-23",
+      "pdf": "https://arxiv.org/pdf/2407.16741",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4389422760",
+      "title": "Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models",
+      "cites": 10,
+      "date": "2023-10-06",
+      "pdf": "https://arxiv.org/pdf/2310.04406",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7124227718",
+      "title": "Cost and Accuracy of Long-Term Memory in Distributed Multi-Agent Systems Based on Large Language Models",
+      "cites": 0,
+      "date": "2026-07-01",
+      "pdf": "https://arxiv.org/pdf/2601.07978",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4414581167",
+      "title": "CoopReflect: Towards Natural Language Communication for Cooperative Autonomous Driving via Multi-Agent Learning",
+      "cites": 1,
+      "date": "2026-05-24",
+      "pdf": "https://arxiv.org/pdf/2505.18334",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W7162760855",
+      "title": "Robotic process automation (RPA) and agents with BPMS to increase autonomous capability and operational improvement in organizations: a practical assessment",
+      "cites": 0,
+      "date": "2026-05-11",
+      "pdf": "https://sol.sbc.org.br/index.php/cibse/article/download/42480/42247",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W7154694279",
+      "title": "Autonomous Incident Remediation: A Closed-Loop RAG Framework for Real-Time Root Cause Analysis and Knowledge Synthesis in Distributed Cloud Systems",
+      "cites": 0,
+      "date": "2024-10-25",
+      "pdf": "https://doi.org/10.48175/ijarsct-19600a",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7154257579",
+      "title": "Beyond RAG: A LLM-Based FAQ Matching Framework for Real-Time Decision Support in Contact Centers",
+      "cites": 0,
+      "date": "2026-01-01",
+      "pdf": "https://scholarspace.manoa.hawaii.edu/bitstreams/74bea821-f071-435c-9294-bdabb4a48033/download",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W7154580928",
+      "title": "A Multi-Agent LLM System for Natural Language Querying of Operational Knowledge Graphs in Satellite Ground Stations",
+      "cites": 0,
+      "date": "2026-01-01",
+      "pdf": "https://doi.org/10.14428/esann/2026.es2026-42",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Interpretability and Auditability": {
+   "n_works": 59,
+   "oa_pool": 16,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4415199060",
+      "title": "Pre-Act: Multi-Step Planning and Reasoning Improves Acting in LLM Agents",
+      "cites": 1,
+      "date": "2025-05-15",
+      "pdf": "https://arxiv.org/pdf/2505.09970",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416018789",
+      "title": "Multi-agent AI enables evidence-based cell annotation in single-cell transcriptomics",
+      "cites": 1,
+      "date": "2025-11-07",
+      "pdf": "https://www.biorxiv.org/content/biorxiv/early/2025/11/07/2025.11.06.686964.full.pdf",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416457564",
+      "title": "RulePilot: An LLM-Powered Agent for Security Rule Generation",
+      "cites": 1,
+      "date": "2025-11-15",
+      "pdf": "https://arxiv.org/pdf/2511.12224",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7170656258",
+      "title": "Language Model Council: A Multi-Agent Framework using Explainable AI",
+      "cites": 0,
+      "date": "2026-07-24",
+      "pdf": "https://irjaeh.com/index.php/journal/article/download/1962/1795",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4416591440",
+      "title": "AudAgent: Automated Auditing of Privacy Policy Compliance in AI Agents",
+      "cites": 0,
+      "date": "2026-07-01",
+      "pdf": "https://petsymposium.org/popets/2026/popets-2026-0077.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7165865670",
+      "title": "Incremental IFC updates with 'why' and 'how': A case of IFC extension for LLM agent-enhanced simulation-based optimization for building energy efficiency",
+      "cites": 0,
+      "date": "2026-06-22",
+      "pdf": "https://www.iaarc.org/./publications/fulltext/ISARC2026_1425.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W7167630435",
+      "title": "A Multi-Agent AI Framework for Automated Research Data Analysis with Blockchain-Based Audit Trail",
+      "cites": 0,
+      "date": "2026-01-01",
+      "pdf": "https://ijmsrt.com/storages/download-paper/IJMSRT26JUL026",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4417071387",
+      "title": "Enabling Regulatory Multi-Agent Collaboration: Architecture, Challenges, and Solutions",
+      "cites": 0,
+      "date": "2025-09-11",
+      "pdf": "https://arxiv.org/pdf/2509.09215",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4392874047",
+      "title": "Enhancing Trust in Autonomous Agents: An Architecture for Accountability and Explainability through Blockchain and Large Language Models",
+      "cites": 0,
+      "date": "2024-03-14",
+      "pdf": "https://arxiv.org/pdf/2403.09567",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Feedback and Self-Correction": {
+   "n_works": 37,
+   "oa_pool": 10,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4412692453",
+      "title": "GeneAgent: self-verification language agent for gene-set analysis using domain databases",
+      "cites": 52,
+      "date": "2025-07-28",
+      "pdf": "https://www.nature.com/articles/s41592-025-02748-6.pdf",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W4403334501",
+      "title": "WaitGPT: Monitoring and Steering Conversational LLM Agent in Data Analysis with On-the-Fly Code Visualization",
+      "cites": 45,
+      "date": "2024-10-11",
+      "pdf": "https://arxiv.org/pdf/2408.01703",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4413340985",
+      "title": "AI vs Human Performance in Conversational Hospital-Based Neurological Diagnosis",
+      "cites": 4,
+      "date": "2025-08-14",
+      "pdf": "https://www.medrxiv.org/content/medrxiv/early/2025/08/14/2025.08.13.25333529.full.pdf",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7202396178",
+      "title": "RecSys Factory: Bounding LLM Agent Autonomy to Decision Points in the Industrial Recommender Lifecycle",
+      "cites": 0,
+      "date": "2026-07-31",
+      "pdf": "https://arxiv.org/pdf/2608.11241",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7133301652",
+      "title": "Random Forest and LLM Synergies Framework for Autonomous DDoS Mitigation",
+      "cites": 0,
+      "date": "2026-02-15",
+      "pdf": "https://jutif.if.unsoed.ac.id/index.php/jurnal/article/download/5300/1166",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7140110429",
+      "title": "Autonomous AI Agents in Enterprise CRM: Architecture, Governance, and Operational Safety",
+      "cites": 0,
+      "date": "2026-02-13",
+      "pdf": "https://jisem-journal.com/index.php/journal/article/download/14537/7001",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4412889644",
+      "title": "Completing A Systematic Review in Hours instead of Months with Interactive AI Agents",
+      "cites": 3,
+      "date": "2025-01-01",
+      "pdf": "https://aclanthology.org/2025.acl-long.1523.pdf",
+      "type": "review",
+      "pass": null
+     },
+     {
+      "id": "W4416131248",
+      "title": "HADA: Human-AI Agent Decision Alignment Architecture",
+      "cites": 0,
+      "date": "2025-06-01",
+      "pdf": "https://arxiv.org/pdf/2506.04253",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [
+    "typical"
+   ],
+   "n_selected": 8
+  },
+  "Uncertainty and Error Management": {
+   "n_works": 32,
+   "oa_pool": 17,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4399198544",
+      "title": "Can Graph Learning Improve Planning in LLM-based Agents?",
+      "cites": 2,
+      "date": "2024-05-29",
+      "pdf": "https://arxiv.org/pdf/2405.19119",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4399399983",
+      "title": "Large Language Model Assisted Optimal Bidding of BESS in FCAS Market: An AI-agent based Approach",
+      "cites": 2,
+      "date": "2024-06-03",
+      "pdf": "https://arxiv.org/pdf/2406.00974",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4404784209",
+      "title": "Athena: Safe Autonomous Agents with Verbal Contrastive Learning",
+      "cites": 1,
+      "date": "2024-01-01",
+      "pdf": "https://aclanthology.org/2024.emnlp-industry.84.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7166815286",
+      "title": "WebUncertainty: Dual-Level Uncertainty Driven Planning and Reasoning For Autonomous Web Agent",
+      "cites": 0,
+      "date": "2026-01-01",
+      "pdf": "https://aclanthology.org/2026.findings-acl.637.pdf",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4416056110",
+      "title": "Probabilistic Modeling of Intentions in Socially Intelligent LLM Agents",
+      "cites": 0,
+      "date": "2025-10-21",
+      "pdf": "https://arxiv.org/pdf/2510.18476",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416050519",
+      "title": "Flexible Agent Alignment with Goal Inference from Open-Ended Dialog",
+      "cites": 0,
+      "date": "2025-08-20",
+      "pdf": "https://arxiv.org/pdf/2508.15119",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4394867659",
+      "title": "Do LLMs Play Dice? Exploring Probability Distribution Sampling in Large Language Models for Behavioral Simulation",
+      "cites": 0,
+      "date": "2024-04-13",
+      "pdf": "https://arxiv.org/pdf/2404.09043",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4403966788",
+      "title": "UNMuTe: Unifying Navigation and Multimodal Dialogue-like Text Generation",
+      "cites": 0,
+      "date": "2024-08-08",
+      "pdf": "https://arxiv.org/pdf/2408.04423",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416032590",
+      "title": "Multi-Agent LLM Actor-Critic Framework for Social Robot Navigation",
+      "cites": 1,
+      "date": "2025-03-12",
+      "pdf": "https://arxiv.org/pdf/2503.09758",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Agent Capability and Specialization": {
+   "n_works": 26,
+   "oa_pool": 10,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4415189319",
+      "title": "MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning",
+      "cites": 0,
+      "date": "2025-02-25",
+      "pdf": "https://arxiv.org/pdf/2502.18439",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4415248033",
+      "title": "The Steganographic Potentials of Language Models",
+      "cites": 0,
+      "date": "2025-05-06",
+      "pdf": "https://arxiv.org/pdf/2505.03439",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416451834",
+      "title": "Psychology-driven LLM Agents for Explainable Panic Prediction on Social Media during Sudden Disaster Events",
+      "cites": 0,
+      "date": "2025-05-22",
+      "pdf": "https://arxiv.org/pdf/2505.16455",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7161682426",
+      "title": "Agentic AI: Autonomous Monitoring and Compliance",
+      "cites": 0,
+      "date": "2026-05-18",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/42542/50102",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4415269918",
+      "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning",
+      "cites": 0,
+      "date": "2025-10-14",
+      "pdf": "https://arxiv.org/pdf/2510.12264",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4415254049",
+      "title": "Can Agents Judge Systematic Reviews Like Humans? Evaluating SLRs with LLM-based Multi-Agent System",
+      "cites": 0,
+      "date": "2025-09-21",
+      "pdf": "https://arxiv.org/pdf/2509.17240",
+      "type": "review",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4416515930",
+      "title": "Do LLMs Dream of Discrete Algorithms?",
+      "cites": 0,
+      "date": "2025-06-29",
+      "pdf": "https://arxiv.org/pdf/2506.23408",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4415183987",
+      "title": "PsyLite Technical Report",
+      "cites": 0,
+      "date": "2025-06-26",
+      "pdf": "https://arxiv.org/pdf/2506.21536",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [
+    "typical"
+   ],
+   "n_selected": 8
+  },
+  "Input Interpretation and Intent Handling": {
+   "n_works": 23,
+   "oa_pool": 14,
+   "eligible_for_agreement": true,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4395443878",
+      "title": "Aligning LLM Agents by Learning Latent Preference from User Edits",
+      "cites": 4,
+      "date": "2024-04-23",
+      "pdf": "https://arxiv.org/pdf/2404.15269",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4410822280",
+      "title": "MuDoC: An Interactive Multimodal Document-grounded Conversational AI System",
+      "cites": 3,
+      "date": "2025-05-28",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/35619/37774",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4408985662",
+      "title": "Providing Domain Knowledge for Process Mining with ReWOO-Based Agents",
+      "cites": 2,
+      "date": "2025-01-01",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-82225-4_49.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W4415271900",
+      "title": "EmoDebt: Bayesian-Optimized Emotional Intelligence for Strategic Agent-to-Agent Debt Recovery",
+      "cites": 0,
+      "date": "2026-05-24",
+      "pdf": "https://arxiv.org/pdf/2503.21080",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4414971702",
+      "title": "Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents",
+      "cites": 2,
+      "date": "2025-12-08",
+      "pdf": "https://arxiv.org/pdf/2510.04637",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4415125663",
+      "title": "Muli-Agent LLMs as Ethics Advocates for AI based Systems",
+      "cites": 2,
+      "date": "2025-09-01",
+      "pdf": "https://arxiv.org/pdf/2507.08392",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4408042174",
+      "title": "From Rigid Robo-Advisors to Human-Like Interactions: Revolutionizing Financial Assistance with LLM-Powered Solutions",
+      "cites": 1,
+      "date": "2025-02-28",
+      "pdf": "https://doi.org/10.5121/csit.2024.150212",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4417163360",
+      "title": "Platonic Representations for Poverty Mapping: Unified Vision-Language Codes or Agent-Induced Novelty?",
+      "cites": 0,
+      "date": "2025-08-01",
+      "pdf": "https://arxiv.org/pdf/2508.01109",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4417239975",
+      "title": "RAVEN: An Agentic Framework for Multimodal Entity Discovery from Large-Scale Video Collections",
+      "cites": 0,
+      "date": "2025-03-03",
+      "pdf": "https://arxiv.org/pdf/2504.06272",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [],
+   "n_selected": 9
+  },
+  "Prompt Engineering and Management": {
+   "n_works": 19,
+   "oa_pool": 7,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4399912456",
+      "title": "APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts",
+      "cites": 0,
+      "date": "2024-06-19",
+      "pdf": "https://arxiv.org/pdf/2406.13161",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416872478",
+      "title": "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning",
+      "cites": 0,
+      "date": "2025-04-24",
+      "pdf": "https://arxiv.org/pdf/2504.17192",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7134893399",
+      "title": "Prompt Volatility: An Empirical Study of Identity Drift in Large Language Model Agents",
+      "cites": 0,
+      "date": "2026-03-11",
+      "pdf": "https://www.qeios.com/read/G4I339/pdf",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7127070812",
+      "title": "Socially Grounded Exemplars Improve Synthetic Conversations for Health-Related Social Needs Navigation",
+      "cites": 0,
+      "date": "2026-02-02",
+      "pdf": "https://www.medrxiv.org/content/medrxiv/early/2026/02/02/2026.01.30.26345239.full.pdf",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4416960184",
+      "title": "A Flexible Multi-Agent LLM-Human Framework for Fast Human Validated Tool Building",
+      "cites": 0,
+      "date": "2025-12-01",
+      "pdf": "https://arxiv.org/pdf/2512.01434",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "typical": [
+     {
+      "id": "W4416968708",
+      "title": "Agentic Policy Optimization via Instruction-Policy Co-Evolution",
+      "cites": 0,
+      "date": "2025-12-01",
+      "pdf": "https://arxiv.org/pdf/2512.01945",
+      "type": "preprint",
+      "pass": null
+     }
+    ]
+   },
+   "strata_short": [
+    "typical"
+   ],
+   "n_selected": 6
+  },
+  "Agent Autonomy and Control": {
+   "n_works": 17,
+   "oa_pool": 5,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W7172232045",
+      "title": "Experiences of Using Agentic AI to Fill Tooling Gaps in a Security Operations Centers",
+      "cites": 1,
+      "date": "2026-01-01",
+      "pdf": "https://doi.org/10.14722/wosoc.2026.23016",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4417275640",
+      "title": "Agent Safety Alignment via Reinforcement Learning",
+      "cites": 0,
+      "date": "2025-07-11",
+      "pdf": "https://arxiv.org/pdf/2507.08270",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4417002357",
+      "title": "STRIDE: A Systematic Framework for Selecting AI Modalities -- Agentic AI, AI Assistants, or LLM Calls",
+      "cites": 0,
+      "date": "2025-12-01",
+      "pdf": "https://arxiv.org/pdf/2512.02228",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W4416071110",
+      "title": "Comparative Analysis of Multi-Agent Architectures for Entity Relationship Classification",
+      "cites": 0,
+      "date": "2026-01-01",
+      "pdf": "https://arxiv.org/pdf/2506.02426",
+      "type": "conference-paper",
+      "pass": null
+     },
+     {
+      "id": "W4417295438",
+      "title": "EpiPlanAgent: Agentic Automated Epidemic Response Planning",
+      "cites": 0,
+      "date": "2025-12-11",
+      "pdf": "https://arxiv.org/pdf/2512.10313",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "typical": []
+   },
+   "strata_short": [
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 5
+  },
+  "Action Selection and Execution": {
+   "n_works": 12,
+   "oa_pool": 1,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4407029652",
+      "title": "Physical AI Agents: Integrating Cognitive Intelligence with Real-World Action",
+      "cites": 11,
+      "date": "2025-01-31",
+      "pdf": "https://www.qeios.com/read/HA0F5Z/pdf",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 1
+  },
+  "Constraint Enforcement and Verification": {
+   "n_works": 12,
+   "oa_pool": 6,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W7152711569",
+      "title": "Generative Intent Prediction Agentic AI empowered Edge Service Function Chain Orchestration",
+      "cites": 1,
+      "date": "2026-01-01",
+      "pdf": "https://arxiv.org/pdf/2601.13694",
+      "type": "article",
+      "pass": null
+     },
+     {
+      "id": "W7202355330",
+      "title": "Dynamic Governance of Multi-LLM Agent Systems for Collaborative Conversational Outcomes",
+      "cites": 0,
+      "date": "2026-04-25",
+      "pdf": "https://arxiv.org/pdf/2608.11207",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7168273629",
+      "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs",
+      "cites": 0,
+      "date": "2026-07-14",
+      "pdf": "https://www.medrxiv.org/content/medrxiv/early/2026/07/14/2026.07.10.26357759.full.pdf",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W7162330418",
+      "title": "AI-Readable Architecture: A New Abstraction Layer for AI-Augmented Software Development",
+      "cites": 0,
+      "date": "2026-05-19",
+      "pdf": "https://americanimpactreview.com/articles/e2026043.pdf",
+      "type": "article",
+      "pass": null
+     }
+    ],
+    "typical": []
+   },
+   "strata_short": [
+    "typical"
+   ],
+   "n_selected": 4
+  },
+  "Model Adaptation and Deployment": {
+   "n_works": 9,
+   "oa_pool": 1,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4416036821",
+      "title": "MultiAgentESC: A LLM-based Multi-Agent Collaboration Framework for Emotional Support Conversation",
+      "cites": 5,
+      "date": "2025-01-01",
+      "pdf": "https://aclanthology.org/2025.emnlp-main.232.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 1
+  },
+  "Persona and Behavioral Modeling": {
+   "n_works": 9,
+   "oa_pool": 4,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4417346886",
+      "title": "CheMatAgent: Enhancing LLMs for Chemistry and Materials Science through Tree-Search Based Tool Learning",
+      "cites": 1,
+      "date": "2025-06-09",
+      "pdf": "https://arxiv.org/pdf/2506.07551",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4417095564",
+      "title": "Exploring Big Five Personality and AI Capability Effects in LLM-Simulated Negotiation Dialogues",
+      "cites": 1,
+      "date": "2025-06-19",
+      "pdf": "https://arxiv.org/pdf/2506.15928",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4417537735",
+      "title": "SimuPanel: A Novel Immersive Multi-Agent System to Simulate Interactive Expert Panel Discussion",
+      "cites": 1,
+      "date": "2025-06-19",
+      "pdf": "https://arxiv.org/pdf/2506.16010",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W7138121464",
+      "title": "LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules",
+      "cites": 0,
+      "date": "2026-03-14",
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/40225/44186",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "typical": []
+   },
+   "strata_short": [
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 4
+  },
+  "Reliability and Hallucination Mitigation": {
+   "n_works": 7,
+   "oa_pool": 2,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4387635262",
+      "title": "GameGPT: Multi-agent Collaborative Framework for Game Development",
+      "cites": 3,
+      "date": "2023-10-12",
+      "pdf": "https://arxiv.org/pdf/2310.08067",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4417474898",
+      "title": "A medically grounded LLM agent–based tool to detect patient safety events in medical records",
+      "cites": 3,
+      "date": "2025-12-18",
+      "pdf": "https://www.medrxiv.org/content/medrxiv/early/2025/12/18/2025.12.16.25342438.full.pdf",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 2
+  },
+  "Long-Horizon Stability and Alignment": {
+   "n_works": 7,
+   "oa_pool": 0,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 0
+  },
+  "Goal Specification and Alignment": {
+   "n_works": 4,
+   "oa_pool": 4,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4398156927",
+      "title": "Rethinking ChatGPT's Success: Usability and Cognitive Behaviors Enabled by Auto-regressive LLMs' Prompting",
+      "cites": 0,
+      "date": "2024-05-17",
+      "pdf": "https://arxiv.org/pdf/2405.10474",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4399115805",
+      "title": "Attaining Human`s Desirable Outcomes in Human-AI Interaction via Structural Causal Games",
+      "cites": 0,
+      "date": "2024-05-26",
+      "pdf": "https://arxiv.org/pdf/2405.16588",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4399510221",
+      "title": "On The Importance of Reasoning for Context Retrieval in Repository-Level Code Editing",
+      "cites": 0,
+      "date": "2024-06-06",
+      "pdf": "https://arxiv.org/pdf/2406.04464",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [
+     {
+      "id": "W4399836710",
+      "title": "Dialogue Action Tokens: Steering Language Models in Goal-Directed Dialogue with a Multi-Turn Planner",
+      "cites": 0,
+      "date": "2024-06-17",
+      "pdf": "https://arxiv.org/pdf/2406.11978",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "typical": []
+   },
+   "strata_short": [
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 4
+  },
+  "Simulation and Modeling": {
+   "n_works": 4,
+   "oa_pool": 2,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4415952350",
+      "title": "Integrating LLM and Diffusion-Based Agents for Social Simulation",
+      "cites": 0,
+      "date": "2025-10-18",
+      "pdf": "https://arxiv.org/pdf/2510.16366",
+      "type": "preprint",
+      "pass": null
+     },
+     {
+      "id": "W4415910175",
+      "title": "Simulating hashtag dynamics with networked groups of generative agents",
+      "cites": 0,
+      "date": "2025-10-29",
+      "pdf": "https://arxiv.org/pdf/2510.26832",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 2
+  },
+  "Environment and Task Definition": {
+   "n_works": 2,
+   "oa_pool": 1,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W7166854776",
+      "title": "Law in Silico: Simulating Legal Society with LLM-Based Agents",
+      "cites": 0,
+      "date": "2026-01-01",
+      "pdf": "https://aclanthology.org/2026.findings-acl.396.pdf",
+      "type": "conference-paper",
+      "pass": null
+     }
+    ],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 1
+  },
+  "Observability and Debugging": {
+   "n_works": 1,
+   "oa_pool": 1,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4415067857",
+      "title": "Mind the Metrics: Patterns for Telemetry-Aware In-IDE AI Application Development using the Model Context Protocol (MCP)",
+      "cites": 1,
+      "date": "2025-05-14",
+      "pdf": "https://arxiv.org/pdf/2506.11019",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 1
+  },
+  "Output Formatting and Integration": {
+   "n_works": 1,
+   "oa_pool": 1,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [
+     {
+      "id": "W4417281810",
+      "title": "BannerAgency: Advertising Banner Design with Multimodal LLM Agents",
+      "cites": 0,
+      "date": "2025-03-14",
+      "pdf": "https://arxiv.org/pdf/2503.11060",
+      "type": "preprint",
+      "pass": null
+     }
+    ],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 1
+  },
+  "Domain-Specific Application Design": {
+   "n_works": 1,
+   "oa_pool": 0,
+   "eligible_for_agreement": false,
+   "selected": {
+    "seminal": [],
+    "frontier": [],
+    "typical": []
+   },
+   "strata_short": [
+    "seminal",
+    "frontier",
+    "typical"
+   ],
+   "n_selected": 0
+  }
+ },
+ "backfilled": {
+  "Agent Control Flow and Orchestration": [
+   "W7170656258"
+  ],
+  "Memory and Context Management": [
+   "W4409346832"
+  ],
+  "Evaluation and Measurement": [
+   "W4385682136",
+   "W7204224193",
+   "W7138233761"
+  ],
+  "Safety, Security, and Compliance": [
+   "W4416549951"
+  ],
+  "Failure Handling and Recovery": [
+   "W7172408172",
+   "W4416023392"
+  ],
+  "Planning and Reasoning": [
+   "W4411113092",
+   "W4378715768"
+  ],
+  "Input and Interface Design": [
+   "W4364384540",
+   "W4402671013",
+   "W7167502501"
+  ],
+  "Knowledge Integration and Representation": [
+   "W4399177289",
+   "W4417106887"
+  ],
+  "System Architecture and Configuration": [
+   "W4384812233",
+   "W7170144439",
+   "W7168203863",
+   "W4416170128"
+  ],
+  "Learning and Adaptation": [
+   "W4393160097",
+   "W4416744807"
+  ],
+  "Model Training and Optimization": [
+   "W7139080621"
+  ],
+  "Human Oversight and Interaction": [
+   "W4391800306",
+   "W4393300635",
+   "W7167424148",
+   "W4416023759"
+  ],
+  "Output Validation and Safety": [
+   "W4404781701",
+   "W7150079490",
+   "W7131319040"
+  ],
+  "Deployment and Infrastructure": [
+   "W7162760855"
+  ],
+  "Feedback and Self-Correction": [
+   "W4413340985"
+  ],
+  "Uncertainty and Error Management": [
+   "W4416050519"
+  ],
+  "Input Interpretation and Intent Handling": [
+   "W4408985662"
+  ]
+ },
+ "unreachable": [
+  "W4387993371",
+  "W4391940619",
+  "W4402442868",
+  "W4403099947",
+  "W4404134046",
+  "W4406842332",
+  "W4410636770",
+  "W4411269614",
+  "W4411449940",
+  "W4411932316",
+  "W4412087385",
+  "W4412107768",
+  "W4412143524",
+  "W4416078473",
+  "W4416754198",
+  "W7126086767",
+  "W7126421652",
+  "W7136075696",
+  "W7143820160",
+  "W7146967001",
+  "W7161969387",
+  "W7163884449",
+  "W7164007161",
+  "W7164783592",
+  "W7167468948",
+  "W7167721002",
+  "W7168291247",
+  "W7168396650",
+  "W7171376111",
+  "W7171389805",
+  "W7171787962",
+  "W7171935267",
+  "W7172001745",
+  "W7172436509",
+  "W7202267571"
+ ],
+ "strata_exhausted": [
+  "Prompt Engineering and Management/seminal: 2 of 3",
+  "Constraint Enforcement and Verification/seminal: 2 of 3",
+  "Constraint Enforcement and Verification/frontier: 2 of 3"
+ ]
+}

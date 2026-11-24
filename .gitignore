@@ -1,0 +1,25 @@
+# Build artifacts
+paper/automlr/latex/main.pdf
+paper/automlr/latex/build.log
+paper/automlr/latex/cited-works.json
+paper/automlr/latex/neurips_2026.sty
+
+# LaTeX byproducts
+*.aux
+*.bbl
+*.blg
+paper/automlr/latex/*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Unpacked facet rows (ship as search/results/facet-rows-2026-08-27.tar.gz)
+search/results/T1-*.json
+
+__pycache__/
+
+# Run logs are reproduction inputs under data/, even if a user's global ignore
+# file excludes *.log.
+!data/**/*.log

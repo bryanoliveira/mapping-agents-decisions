@@ -1,0 +1,55 @@
+{
+ "theme": "Model Selection and Routing",
+ "eligible_for_agreement": true,
+ "n_works": 255,
+ "oa_pool": 129,
+ "works": [
+  {
+   "id": "W4361866080",
+   "title": "Language Models can Solve Computer Tasks",
+   "date": "2023-03-30",
+   "cites": 69,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4361866080.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p01.L0001-0469.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p02.L0470-0937.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p03.L0938-1535.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p04.L1536-1650.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p05.L1651-1756.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p06.L1757-1913.txt"
+   ]
+  },
+  {
+   "id": "W4403364962",
+   "title": "Benchmarking Agentic Workflow Generation",
+   "date": "2024-10-10",
+   "cites": 2,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4403364962.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p01.L0001-0411.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p02.L0412-0860.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p03.L0861-1377.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403364962/W4403364962.p04.L1378-1748.txt"
+   ]
+  },
+  {
+   "id": "W4416269571",
+   "title": "Test-Time Adaptation for LLM Agents via Environment Interaction",
+   "date": "2025-11-06",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416269571.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p01.L0001-0464.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p02.L0465-0949.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p03.L0950-1522.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416269571/W4416269571.p04.L1523-2078.txt"
+   ]
+  }
+ ]
+}

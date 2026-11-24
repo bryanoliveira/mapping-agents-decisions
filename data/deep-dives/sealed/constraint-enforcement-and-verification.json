@@ -1,0 +1,73 @@
+{
+ "theme": "Constraint Enforcement and Verification",
+ "extractions": [
+  {
+   "id": "W7152711569",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "A Generative Intent Prediction Agent (GIPA) that uses a Generative Diffusion Model to predict implicit user intents from multidimensional context and embeds these predictions as global prompts to guide proactive SFC orchestration.",
+   "experimental_setup": "Evaluation in highly concurrent and highly dynamic edge network scenarios. Baselines are described as 'existing baseline methods' but not named. Specific metrics, dataset size, and base LLMs are not stated.",
+   "results": "The abstract states that GIPA outperforms existing baseline methods in highly concurrent and highly dynamic scenarios, but provides no specific numerical metrics.",
+   "takeaways": "Shifting from passive to proactive management by using generative models to predict implicit user intents and embedding them as prompts can improve SFC orchestration in dynamic edge environments.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7202355330",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A control-theoretic governance layer (Experience Orchestrator) for multi-agent systems that combines a Contextual Bandit for content selection, a PID controller for behavioral consistency, and a POMDP belief tracker for visitor intent.",
+   "experimental_setup": "60,000 simulations in a simulated financial services environment. Base models unstated. Compared against a 'naive LLM control'. Judged by high-intent advisor contact rate.",
+   "results": "EO achieves a +32 percentage point lift in high-intent advisor contact rate (78.1% vs. 46.1%) over a naive LLM control. CB variant selection accounts for 97% of between-factor outcome variance.",
+   "takeaways": "A governance layer with explicit control mechanisms can prevent conversational collapse in multi-agent systems with opposed objectives, but its effectiveness depends on the visitor's initial alignment with the goal.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7168273629",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A clinician-in-the-loop multi-agent LLM pipeline that routes records through a scribe extractor, 6 role-specialized agents, explicit conflict surfacing, and deterministic safety checks to draft source-attributed handoff briefs using the ICU-PAUSE template.",
+   "experimental_setup": "Single-center medical ICU cohort; 5 physicians completed 100 reviews of 84 agent-drafted briefs. Base model for drafting unstated (o4-mini used only as a judge). Compared against human adjudication of claims. N=84 briefs.",
+   "results": "98.8% of adjudicable claims verified, 1.2% incorrect. 88% of briefs had no pertinent omission. Mean PDSQI-9 quality 4.20/5. 118 conflict warnings and 421 safety flags surfaced. o4-mini judge showed limited case-level discrimination.",
+   "takeaways": "A multi-agent pipeline with explicit conflict surfacing and deterministic safety checks can produce high-accuracy, low-omission handoff drafts that make documentation inconsistencies visible, while maintaining human oversight for final editing.",
+   "has_evaluation": true,
+   "controls": [
+    "human-agreement"
+   ],
+   "base_models": [
+    "o4-mini"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7162330418",
+   "stratum": "frontier",
+   "context": "software-engineering",
+   "mechanism": "An 'AI-readable architecture' abstraction layer (SysMARA) that declares structural constraints as first-class, machine-traversable artifacts (AI System Graph) rather than relying on agents to infer them from code.",
+   "experimental_setup": "Two empirical studies on SysMARA v0.7.1: (1) a controlled experiment with Claude generating code across 5 tasks in two conditions (vanilla Express vs. SysMARA); (2) a multi-module case study. Baseline is vanilla Express. Judge is formal violation detection.",
+   "results": "In the controlled experiment, violation rates were 50% for vanilla Express and 0% for SysMARA. The case study demonstrated cross-module invariant enforcement and formal module boundary validation.",
+   "takeaways": "Declaring architectural constraints as explicit, machine-readable artifacts significantly reduces architectural violations in LLM-generated code compared to relying on implicit inference from conventional frameworks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Claude"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

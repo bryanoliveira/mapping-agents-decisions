@@ -1,0 +1,142 @@
+{
+ "theme": "Agent Control Flow and Orchestration",
+ "eligible_for_agreement": true,
+ "n_works": 2802,
+ "oa_pool": 1168,
+ "works": [
+  {
+   "id": "W4385963839",
+   "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+   "date": "2023-08-01",
+   "cites": 152,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4385963839.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4385963839/W4385963839.p01.L0001-0592.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385963839/W4385963839.p02.L0593-1184.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385963839/W4385963839.p03.L1185-1721.txt"
+   ]
+  },
+  {
+   "id": "W4402670791",
+   "title": "MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning",
+   "date": "2024-01-01",
+   "cites": 124,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4402670791.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4402670791/W4402670791.p01.L0001-0392.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402670791/W4402670791.p02.L0393-0747.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402670791/W4402670791.p03.L0748-1183.txt"
+   ]
+  },
+  {
+   "id": "W4401545735",
+   "title": "Designing Heterogeneous LLM Agents for Financial Sentiment Analysis",
+   "date": "2024-08-13",
+   "cites": 84,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4401545735.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4401545735/W4401545735.p01.L0001-0479.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4401545735/W4401545735.p02.L0480-0814.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4401545735/W4401545735.p03.L0815-1149.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4401545735/W4401545735.p04.L1150-1221.txt"
+   ]
+  },
+  {
+   "id": "W7202101559",
+   "title": "Multi-Agent Prescriptive Forecasting for Explainable EV Charging Load and Price Scheduling",
+   "date": "2026-08-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7202101559.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7202101559/W7202101559.p01.L0001-0311.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202101559/W7202101559.p02.L0312-0348.txt"
+   ]
+  },
+  {
+   "id": "W7171776266",
+   "title": "From Single Chatbots to Governed Agent Ecosystems: An Agentic AI Pattern Catalogue and Orchestration Framework for Mission-Critical Hospital Information Management Systems",
+   "date": "2026-07-30",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171776266.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p01.L0001-0332.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p02.L0333-0646.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p03.L0647-0978.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p04.L0979-1308.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p05.L1309-1608.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p06.L1609-1899.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171776266/W7171776266.p07.L1900-1978.txt"
+   ]
+  },
+  {
+   "id": "W7170656258",
+   "title": "Language Model Council: A Multi-Agent Framework using Explainable AI",
+   "date": "2026-07-24",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7170656258.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7170656258/W7170656258.p01.L0001-0342.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7170656258/W7170656258.p02.L0343-0506.txt"
+   ]
+  },
+  {
+   "id": "W4406031118",
+   "title": "MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation",
+   "date": "2024-12-31",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4406031118.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4406031118/W4406031118.p01.L0001-0354.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4406031118/W4406031118.p02.L0355-0775.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4406031118/W4406031118.p03.L0776-0981.txt"
+   ]
+  },
+  {
+   "id": "W4417098736",
+   "title": "MaRGen: Multi-Agent LLM Approach for Self-Directed Market Research and Analysis",
+   "date": "2025-08-02",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417098736.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417098736/W4417098736.p01.L0001-0324.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417098736/W4417098736.p02.L0325-0699.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417098736/W4417098736.p03.L0700-1214.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417098736/W4417098736.p04.L1215-1731.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417098736/W4417098736.p05.L1732-2110.txt"
+   ]
+  },
+  {
+   "id": "W4414692390",
+   "title": "Agentic Workflows for Economic Research: Design and Implementation",
+   "date": "2025-04-13",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4414692390.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4414692390/W4414692390.p01.L0001-0474.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414692390/W4414692390.p02.L0475-0890.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414692390/W4414692390.p03.L0891-1286.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414692390/W4414692390.p04.L1287-1755.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414692390/W4414692390.p05.L1756-2223.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414692390/W4414692390.p06.L2224-2259.txt"
+   ]
+  }
+ ]
+}

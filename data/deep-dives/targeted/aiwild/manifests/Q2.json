@@ -1,0 +1,206 @@
+{
+ "question": "Q2",
+ "title": "Where the map is *contested*, does anyone measure the alternatives against each other?",
+ "decisions": [
+  "D-0501",
+  "D-0504",
+  "D-0520",
+  "D-0598",
+  "D-0566"
+ ],
+ "mode": "all",
+ "n_works_carrying": 73,
+ "n_oa": 10,
+ "n_readable": 9,
+ "unreadable": [
+  {
+   "id": "W7136075696",
+   "title": "Real User Instruction: Black-Box Instruction Authentication Middleware Against Indirect Prompt Injection",
+   "why": "FAIL HTTPError"
+  }
+ ],
+ "works": [
+  {
+   "id": "W4417299625",
+   "title": "Think Twice Before You Act: Enhancing Agent Behavioral Safety with Thought Correction",
+   "date": "2025-05-16",
+   "cites": 0,
+   "type": "preprint",
+   "words": 15829,
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4417299625.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417299625/W4417299625.p01.L0001-0304.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417299625/W4417299625.p02.L0305-0618.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417299625/W4417299625.p03.L0619-0999.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417299625/W4417299625.p04.L1000-1575.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417299625/W4417299625.p05.L1576-2292.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4417299625/W4417299625.p06.L2293-2376.txt"
+   ]
+  },
+  {
+   "id": "W4415332657",
+   "title": "PSG-Agent: Personality-Aware Safety Guardrail for LLM-based Agents",
+   "date": "2025-09-28",
+   "cites": 0,
+   "type": "preprint",
+   "words": 13168,
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415332657.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p01.L0001-0442.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p02.L0443-1064.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p03.L1065-1835.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415332657/W4415332657.p04.L1836-2003.txt"
+   ]
+  },
+  {
+   "id": "W7166867193",
+   "title": "Safety Sidecar: Reflection-Driven Runtime Control for Safer Agents",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "words": 9060,
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ],
+    [
+     "D-0566",
+     "How should the system handle the trade-off between safety and utility/performance?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7166867193.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166867193/W7166867193.p01.L0001-0342.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166867193/W7166867193.p02.L0343-0671.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166867193/W7166867193.p03.L0672-1029.txt"
+   ]
+  },
+  {
+   "id": "W7167088649",
+   "title": "Intent-Based Security: Replacing Identity-Centric Trust in Autonomous AI Agentic Systems",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "article",
+   "words": 5672,
+   "decisions": [
+    [
+     "D-0520",
+     "How is the trust and safety of agent actions verified or governed?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7167088649.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7167088649/W7167088649.p01.L0001-0361.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7167088649/W7167088649.p02.L0362-0516.txt"
+   ]
+  },
+  {
+   "id": "W7164323515",
+   "title": "Prompt Injection Attacks and Mitigation Strategies in Advanced Large Language Model Applications",
+   "date": "2026-06-11",
+   "cites": 0,
+   "type": "article",
+   "words": 2930,
+   "decisions": [
+    [
+     "D-0598",
+     "Where in the agent pipeline should injection detection or blocking occur?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7164323515.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7164323515/W7164323515.p01.L0001-0410.txt"
+   ]
+  },
+  {
+   "id": "W7166348404",
+   "title": "Electronic Governance Controls for AI-Enabled Agentic Large Language Models in Digital Government (Compliance-by-Design and Evidence-Linked Evaluation)",
+   "date": "2026-06-20",
+   "cites": 0,
+   "type": "article",
+   "words": 9265,
+   "decisions": [
+    [
+     "D-0520",
+     "How is the trust and safety of agent actions verified or governed?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7166348404.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p01.L0001-0441.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p02.L0442-0923.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p03.L0924-1284.txt"
+   ]
+  },
+  {
+   "id": "W7165646966",
+   "title": "HALLPERM: Exposing the Safety Illusion in LLM Tool Use via Implicit Privilege Escalation and Semantic Risk",
+   "date": "2026-06-23",
+   "cites": 0,
+   "type": "conference-paper",
+   "words": 5388,
+   "decisions": [
+    [
+     "D-0504",
+     "Where should the policy enforcement logic for agent actions reside?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7165646966.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7165646966/W7165646966.p01.L0001-0361.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7165646966/W7165646966.p02.L0362-0512.txt"
+   ]
+  },
+  {
+   "id": "W7170093703",
+   "title": "TRACER-AI: A Multi-Layer Explainable Framework for Prompt Injection, Agent Goal Hijacking, and Tool Misuse Detection in Agentic AI Systems",
+   "date": "2026-07-22",
+   "cites": 0,
+   "type": "article",
+   "words": 6168,
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7170093703.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7170093703/W7170093703.p01.L0001-0433.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7170093703/W7170093703.p02.L0434-0640.txt"
+   ]
+  },
+  {
+   "id": "W7172005070",
+   "title": "Risk-Aware LLM Agents for Geospatial Data Retrieval: Design and Preliminary Adversarial Evaluation",
+   "date": "2026-07-31",
+   "cites": 0,
+   "type": "article",
+   "words": 5404,
+   "decisions": [
+    [
+     "D-0501",
+     "Where in the agent pipeline should security and safety checks be enforced?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7172005070.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172005070/W7172005070.p01.L0001-0362.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7172005070/W7172005070.p02.L0363-0503.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "theme": "Agent Autonomy and Control",
+ "extractions": [
+  {
+   "id": "W7172232045",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "An LLM-driven ReAct agent designed to unify disparate security tools (SIEM, OSINT, internal tools) and automate routine triage tasks like log retrieval, enrichment, and report generation.",
+   "experimental_setup": "Evaluated on real SOC tickets. Compared against manual analyst workflows. Base model unstated. N of tickets unstated. Judge unstated (likely human analysts or manual comparison).",
+   "results": "The agent effectively reproduces routine analyst behaviors, reduces manual effort, and improves response quality with iterative prompting and analyst instructions. No specific quantitative metrics provided.",
+   "takeaways": "LLM agents can bridge gaps between disjoint security tools to automate repetitive triage workflows, reducing analyst burden and enabling human-AI collaboration in operational SOCs.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417275640",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A unified safety-alignment framework using a tri-modal taxonomy (benign, malicious, sensitive) and a policy-driven decision model, trained via sandboxed reinforcement learning with fine-grained reward shaping in a custom environment simulating tool execution.",
+   "experimental_setup": "Evaluated on Agent SafetyBench, InjecAgent, and BFCL. Base models unstated, baselines unstated, N unstated, judge unstated.",
+   "results": "Safety-aligned agents significantly improve resistance to security threats while preserving strong utility on benign tasks. No specific numerical metrics provided in the abstract.",
+   "takeaways": "Safety and effectiveness can be jointly optimized in tool-using LLM agents through structured reasoning and sandboxed reinforcement learning, enabling robustness against both user-initiated and tool-initiated threats.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417002357",
+   "stratum": "seminal",
+   "context": "enterprise",
+   "mechanism": "A decision framework (STRIDE) that analyzes task decomposition, dynamism, and self-reflection requirements to calculate an 'Agentic Suitability Score' for selecting between direct LLM calls, guided assistants, and autonomous agents.",
+   "experimental_setup": "30 real-world tasks in SRE, compliance, and enterprise automation; compared against expert validation (domain specialists); baseline for 'unnecessary agent deployments' implied to be indiscriminate deployment; N=30 tasks.",
+   "results": "92% accuracy in modality selection; 45% reduction in unnecessary agent deployments; 37% reduction in resource costs.",
+   "takeaways": "Agentic AI should be treated as a necessity-driven design decision rather than a default, with autonomy reserved for tasks exhibiting inherent dynamism or evolving context to avoid unnecessary cost and complexity.",
+   "has_evaluation": true,
+   "controls": [
+    "human-agreement"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416071110",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A comparative study of three LLM agent architectures for relation classification: reflective self-evaluation, hierarchical task decomposition, and a novel multi-agent dynamic example generation mechanism using real-time cooperative and adversarial prompting.",
+   "experimental_setup": "Evaluated across multiple domains and model backends. Baselines include standard few-shot prompting and fine-tuned models. Specific dataset names, number of instances, and specific model names are unstated in the abstract.",
+   "results": "Multi-agent coordination consistently outperforms standard few-shot prompting and approaches the performance of fine-tuned models.",
+   "takeaways": "Modular, generalizable LLM-based systems utilizing multi-agent coordination can achieve performance close to fine-tuned models for structured relation extraction without requiring fine-tuning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417295438",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A multi-agent LLM framework integrating task decomposition, knowledge grounding, and simulation modules to automate the generation and validation of digital emergency response plans.",
+   "experimental_setup": "Controlled evaluation using real-world outbreak scenarios tested by public health professionals. Baseline is manual workflows. Specific metrics, number of scenarios, and base LLM models are not stated in the abstract.",
+   "results": "Significant improvement in plan completeness and guideline alignment, drastic reduction in development time compared to manual workflows, and high consistency between AI-generated and human-authored content.",
+   "takeaways": "Agentic AI systems combining decomposition, grounding, and simulation can effectively automate complex, domain-specific planning tasks like epidemic response, offering a scalable alternative to manual methods.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances",
+    "human-agreement"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

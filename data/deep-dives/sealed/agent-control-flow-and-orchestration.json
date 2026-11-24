@@ -1,0 +1,143 @@
+{
+ "theme": "Agent Control Flow and Orchestration",
+ "extractions": [
+  {
+   "id": "W4385963839",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "A meta-programming framework that encodes Standardized Operating Procedures (SOPs) into prompt sequences and uses an assembly line paradigm to assign diverse roles to agents for collaborative task execution.",
+   "experimental_setup": "Collaborative software engineering benchmarks; specific benchmark names, number of instances, base models, and baseline comparisons are unstated in the abstract.",
+   "results": "MetaGPT generates more coherent solutions than previous chat-based multi-agent systems on collaborative software engineering benchmarks.",
+   "takeaways": "Encoding human workflows as SOPs and structuring multi-agent collaboration via an assembly line paradigm can reduce logic inconsistencies and cascading hallucinations in complex tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4402670791",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "A multi-agent framework (MedAgents) where LLMs role-play as medical experts in a multi-round collaborative discussion to reach consensus, involving steps for expert gathering, individual analysis, summarization, iterative consultation, and final decision making.",
+   "experimental_setup": "Evaluated on nine datasets including MedQA, MedMCQA, PubMedQA, and six MMLU subtasks. Baselines and specific base models are not stated in the abstract.",
+   "results": "The framework excels at mining medical expertise and extending reasoning abilities in a zero-shot setting. Specific numerical metrics are not provided in the abstract.",
+   "takeaways": "A role-playing multi-agent collaboration framework can enhance LLM performance in medical reasoning without additional training.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4401545735",
+   "stratum": "seminal",
+   "context": "finance",
+   "mechanism": "A design framework for heterogeneous LLM agents rooted in Minsky's theory of mind, instantiating specialized agents based on linguistics and finance knowledge, and using a summative agent to reason over aggregated agent discussions.",
+   "experimental_setup": "Six FSA datasets; compared against many alternative multi-LLM agent settings; base models unstated; N unstated; judge unstated.",
+   "results": "The framework yields better accuracies compared to many alternative multi-LLM agent settings, especially when discussion contents are substantial.",
+   "takeaways": "Heterogeneous LLM agent designs leveraging specialized prior knowledge and a summative reasoning step can outperform other multi-agent configurations in financial sentiment analysis without fine-tuning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7202101559",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent prescriptive forecasting (MAPF) system that decouples numerical load forecasting (using LSTM, TimesFM, Chronos-2, or AR) from an LLM-based analysis layer. The analysis layer consists of three role-specialized agents (Grid Analyst, Behavioural Analyst, Market Economist) that interpret forecasts and generate bounded dynamic electricity price recommendations.",
+   "experimental_setup": "Compared forecasting models: LSTM, TimesFM, Chronos-2, and AR baseline. Metrics: MAE, RMSE, scale-normalised errors, load-stress identification accuracy, and missed-stress rate. Specific dataset size and base LLM models for the agents are not stated in the abstract.",
+   "results": "AR obtained the lowest MAE and RMSE. Chronos-2 provided the lowest scale-normalised errors and highest load-stress identification accuracy. TimesFM achieved the lowest missed-stress rate, which is 6.93% lower than the baseline. The lightweight LSTM remained competitive with fewer parameters.",
+   "takeaways": "Decoupling numerical forecasting from LLM-based interpretation allows different forecasters to be plugged into the same agent chain, producing explainable and bounded price recommendations.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7171776266",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A compliance-first Agentic AI pattern catalogue and orchestration framework for HIMS, featuring a taxonomy of agent roles (conversational, orchestration, reconciliation, auditing, decision-support), a formal risk-stratification model with human-in-the-loop checkpoints, and a unified orchestration runtime coordinating multi-agent workflows across EHR systems using vLLM, optimized paging memory, and",
+   "experimental_setup": "Synthetic hospital data generated using Synthea and a controlled pilot deployment. Baselines unstated, specific metrics unstated, N unstated.",
+   "results": "The framework is capable and efficient to reduce documentation time, integration effort, and AI pilot attrition while constraining governance and auditability. No specific numerical results provided.",
+   "takeaways": "A structured, compliance-first orchestration framework with risk-stratified agent roles can bridge the gap between fragmented AI pilots and production-ready, governed multi-agent ecosystems in hospital settings.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7170656258",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "A multi-agent framework (Language Model Council) where multiple specialized AI agents independently analyze a query, and a consensus-driven mechanism selects the final response. The system integrates Explainable AI (XAI) to provide confidence estimates and reasoning summaries for the final decision.",
+   "experimental_setup": "The abstract states 'Experimental evaluation' was performed comparing the proposed approach against 'traditional single-model systems'. Specific benchmarks, number of instances, base models, and judging criteria are not stated.",
+   "results": "The abstract claims the approach 'outperforms traditional single-model systems by improving response quality, reducing hallucinations, and increasing user trust'. No specific numerical metrics or statistical values are provided.",
+   "takeaways": "Combining multiple specialized LLM agents with a consensus mechanism and XAI integration can improve response quality, reduce hallucinations, and enhance user trust compared to single-model systems.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4406031118",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A training-free multi-agent RAG framework where multiple LLM agents collaboratively filter and score retrieved documents using an adaptive filtering mechanism that dynamically adjusts relevance thresholds based on score distributions and inter-agent consensus.",
+   "experimental_setup": "Evaluated on four QA benchmarks against traditional RAG approaches. Specific benchmark names, base models, and number of instances are unstated.",
+   "results": "Achieved a 2-11% improvement in answer accuracy and reduced the number of irrelevant retrieved documents compared to traditional RAG approaches.",
+   "takeaways": "Using multiple LLM agents for collaborative document filtering with adaptive thresholds can improve RAG accuracy and reduce noise without requiring model fine-tuning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417098736",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent LLM framework with specialized roles (Researcher, Reviewer, Writer, Retriever) that collaborates to generate market reports, incorporating an LLM-based evaluation system and an iterative improvement mechanism for automated review cycles.",
+   "experimental_setup": "Internal validation on market report generation tasks; base models unstated; baseline comparison unstated; judged by alignment with expert human evaluations.",
+   "results": "Report quality improved by automated review cycles and consultants' unstructured knowledge; generated 6-page reports in 7 minutes at a cost of approximately $1.",
+   "takeaways": "Multi-agent collaboration with specialized roles and iterative LLM-based review can automate complex business analysis tasks affordably and with quality aligned to expert evaluations.",
+   "has_evaluation": true,
+   "controls": [
+    "human-agreement"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4414692390",
+   "stratum": "typical",
+   "context": "education",
+   "mechanism": "A multi-agent workflow architecture using specialized agents with defined roles, structured communication protocols, error escalation pathways, and human-in-the-loop checkpoints for economic research tasks.",
+   "experimental_setup": "Demonstration using Microsoft AutoGen platform with experimental examples; specific benchmarks, number of instances, and baseline comparisons are not stated.",
+   "results": "null",
+   "takeaways": "Agentic workflows can be applied to the full economic research lifecycle using specialized agents and human oversight, though the abstract does not quantify performance improvements.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

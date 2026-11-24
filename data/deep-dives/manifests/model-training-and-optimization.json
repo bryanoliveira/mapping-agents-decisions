@@ -1,0 +1,134 @@
+{
+ "theme": "Model Training and Optimization",
+ "eligible_for_agreement": true,
+ "n_works": 305,
+ "oa_pool": 115,
+ "works": [
+  {
+   "id": "W4396718668",
+   "title": "Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents",
+   "date": "2024-05-05",
+   "cites": 39,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4396718668.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4396718668/W4396718668.p01.L0001-0407.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4396718668/W4396718668.p02.L0408-0856.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4396718668/W4396718668.p03.L0857-1257.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4396718668/W4396718668.p04.L1258-1453.txt"
+   ]
+  },
+  {
+   "id": "W4405425144",
+   "title": "BLADE: Benchmarking Language Model Agents for Data-Driven Science",
+   "date": "2024-08-19",
+   "cites": 2,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4405425144.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4405425144/W4405425144.p01.L0001-0352.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405425144/W4405425144.p02.L0353-0736.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405425144/W4405425144.p03.L0737-1108.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405425144/W4405425144.p04.L1109-1621.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405425144/W4405425144.p05.L1622-2681.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405425144/W4405425144.p06.L2682-2905.txt"
+   ]
+  },
+  {
+   "id": "W4409891286",
+   "title": "Optimization of Decision Making Capabilities of Intelligent Characters in Strategy Games Based on Large Language Model Agent",
+   "date": "2024-09-01",
+   "cites": 2,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4409891286.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4409891286/W4409891286.p01.L0001-0276.txt"
+   ]
+  },
+  {
+   "id": "W7203686134",
+   "title": "SKILL: Self-correcting Knowledge-guided Iterative Large Language Model Agent for Logic Optimization",
+   "date": "2026-06-12",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7203686134.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7203686134/W7203686134.p01.L0001-0549.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203686134/W7203686134.p02.L0550-0687.txt"
+   ]
+  },
+  {
+   "id": "W7161741859",
+   "title": "Pram\u0101\u1e47a: A Protocol-Layer Treatment of Claim Verification in Autonomous Agent Networks",
+   "date": "2026-05-19",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7161741859.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7161741859/W7161741859.p01.L0001-0450.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7161741859/W7161741859.p02.L0451-0949.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7161741859/W7161741859.p03.L0950-0986.txt"
+   ]
+  },
+  {
+   "id": "W7139080621",
+   "title": "ProRefine: Inference-Time Prompt Refinement with Textual Feedback (Student Abstract)",
+   "date": "2026-03-14",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7139080621.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7139080621/W7139080621.p01.L0001-0192.txt"
+   ]
+  },
+  {
+   "id": "W4414857785",
+   "title": "CREFT: Sequential Multi-Agent LLM for Character Relation Extraction",
+   "date": "2025-05-30",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4414857785.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4414857785/W4414857785.p01.L0001-0367.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414857785/W4414857785.p02.L0368-0888.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414857785/W4414857785.p03.L0889-1033.txt"
+   ]
+  },
+  {
+   "id": "W7204714155",
+   "title": "Five Whys as an Epistemic-Honesty Scaffold for Multi-Agent LLM Analysis of Industrial Time Series",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7204714155.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7204714155/W7204714155.p01.L0001-0319.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7204714155/W7204714155.p02.L0320-0639.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7204714155/W7204714155.p03.L0640-0731.txt"
+   ]
+  },
+  {
+   "id": "W4412888169",
+   "title": "PGPO: Enhancing Agent Reasoning via Pseudocode-style Planning Guided Preference Optimization",
+   "date": "2025-01-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4412888169.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4412888169/W4412888169.p01.L0001-0361.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412888169/W4412888169.p02.L0362-0735.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412888169/W4412888169.p03.L0736-1136.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412888169/W4412888169.p04.L1137-1329.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,907 @@
+{
+ "question": "Q2",
+ "extractions": {
+  "W7125181004": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Pre-action enforcement"
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A governed orchestration framework (POLARIS) that uses typed plan synthesis to generate type-checked DAGs, a rubric-guided module to select compliant plans, and execution guarded by validator-gated checks, bounded repair loops, and compiled policy guardrails.",
+    "experimental_setup": "Evaluated on the SROIE dataset and a controlled synthetic suite for anomaly routing. Baselines and specific base LLMs are unstated.",
+    "results": "Micro F1 of 0.81 on the SROIE dataset; 0.95 to 1.00 precision for anomaly routing on a synthetic suite.",
+    "takeaways": "Treating agentic automation as typed plan synthesis with compiled policy guardrails can produce auditable, decision-grade artifacts in back-office finance tasks while reducing human intervention.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7125432823": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Post-hoc or continuous monitoring"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A privacy filter for LLM agents based on activation probing that monitors model internals across a conversation trajectory to detect and prevent contextually inappropriate information disclosure, replacing auxiliary LLM-based monitors.",
+    "experimental_setup": "Single-turn and multi-turn conversational settings; specific benchmarks, number of instances, base models, and comparison baselines are unstated.",
+    "results": "The abstract claims the filters are computationally efficient and effective, but provides no specific metrics, numbers, or quantitative results.",
+    "takeaways": "Activation probing can be used as a computationally efficient alternative to LLM-based monitors for enforcing privacy constraints in agentic LLMs, and probing model internals across a conversation trajectory captures evolving privacy-sensitive states better than static analysis.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7125480322": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Pre-action enforcement"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A Generative Application Firewall (GAF), an architectural layer that unifies fragmented LLM security defenses (prompt filters, guardrails, data-masking) into a single enforcement point, extending coverage to autonomous agents and their tool interactions.",
+    "experimental_setup": null,
+    "results": null,
+    "takeaways": "Fragmented LLM security defenses can be unified into a single architectural enforcement layer that also secures autonomous agent tool interactions.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7135043996": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Action or execution level verification"
+    },
+    {
+     "decision_id": "D-0566",
+     "decision": "How should the system handle the trade-off between safety and utility/performance?",
+     "status": "contested",
+     "option": "Optimizing for high benign performance preservation (BPP) alongside low attack success rate"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A runtime defense mechanism called AttriGuard that uses action-level causal attribution to distinguish legitimate tool calls from those induced by indirect prompt injection. It employs parallel counterfactual tests, teacher-forced shadow replay, hierarchical control attenuation, and a fuzzy survival criterion to verify tool call necessity.",
+    "experimental_setup": "Evaluated across four LLMs and two agent benchmarks. Compared against leading defenses. Specific benchmark names, number of instances, and baseline details are unstated.",
+    "results": "Achieves 0% Attack Success Rate (ASR) under static attacks with negligible utility loss and moderate overhead. Remains resilient under adaptive optimization-based attacks where leading defenses degrade significantly.",
+    "takeaways": "Securing LLM agents against indirect prompt injection requires moving from input-level semantic discrimination to action-level causal attribution, specifically by verifying the necessity of tool calls via counterfactual re-execution.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "adaptive-attack"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7135225108": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Action or execution level verification"
+    },
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Distributed hooks or multi-layer architecture across lifecycle"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A zero-fork runtime security layer (PRISM) that combines an in-process plugin with optional sidecar services, distributing enforcement across ten lifecycle hooks using a hybrid heuristic-plus-LLM scanning pipeline, risk accumulation with TTL decay, and policy-enforced controls over tools, paths, and networks.",
+    "experimental_setup": "Curated same-slice experiments and operational microbenchmarks; base models unstated; specific baselines unstated; N unstated; judges unstated.",
+    "results": "Preliminary benchmark results on security effectiveness, false positives, layer contribution, runtime overhead, and operational recoverability are reported, but specific numerical values are not provided in the abstract.",
+    "takeaways": "Runtime security for LLM agents can be achieved via a zero-fork, defense-in-depth layer that distributes enforcement across multiple lifecycle hooks rather than relying on a single detection model.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7135231294": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Distributed hooks or multi-layer architecture across lifecycle"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A five-layer lifecycle-oriented security framework (initialization, input, inference, decision, execution) for analyzing compound threats in autonomous LLM agents, coupled with an examination of representative defense strategies such as plugin vetting, context-aware instruction filtering, memory integrity validation, intent verification, and capability enforcement.",
+    "experimental_setup": "Case studies on OpenClaw; specific benchmarks, number of instances, base models, and comparison baselines are unstated.",
+    "results": "The abstract states that the case studies demonstrate the prevalence and severity of threats and reveal critical weaknesses in current point-based defense mechanisms against cross-temporal and multi-stage systemic risks. No specific quantitative metrics are provided.",
+    "takeaways": "Current point-based defense mechanisms are insufficient for addressing cross-temporal and multi-stage systemic risks in autonomous LLM agents, necessitating holistic security architectures that span the entire agent lifecycle.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7136907752": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Distributed hooks or multi-layer architecture across lifecycle"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A tri-layered risk taxonomy for autonomous agents and the Full-Lifecycle Agent Security Architecture (FASA), a theoretical defense blueprint advocating zero-trust agentic execution, dynamic intent verification, and cross-layer reasoning-action correlation.",
+    "experimental_setup": "Security analysis of the OpenClaw ecosystem; specific benchmarks, instance counts, base models, and comparison baselines are unstated. The abstract mentions an 'ongoing engineering initiative' (Project ClawGuard) but does not detail its evaluation setup.",
+    "results": "null",
+    "takeaways": "Traditional content-filtering defenses are obsolete for autonomous agents with OS-level permissions; security requires a full-lifecycle architecture addressing cognitive, execution, and system layers.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7139075455": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Distributed hooks or multi-layer architecture across lifecycle"
+    }
+   ],
+   "screening": {
+    "context": "healthcare",
+    "mechanism": "A zero-trust security architecture for LLM agents featuring a six-domain threat model and four-layer defense-in-depth: kernel-level isolation (gVisor), credential proxy sidecars, network egress allowlisting, and a prompt integrity framework with structured metadata envelopes.",
+    "experimental_setup": "90-day production deployment with 9 autonomous AI agents. Evaluation includes automated security audits, fleet hardening across three VM image generations, and mapping defenses to 11 attack patterns from literature. Baseline comparison unstated; specific LLM models unstated.",
+    "results": "Four HIGH severity findings discovered and remediated by an automated security audit agent. Progressive fleet hardening achieved. Defense coverage mapped to all eleven attack patterns from recent literature.",
+    "takeaways": "A multi-layered zero-trust architecture combining kernel isolation, credential proxying, network restrictions, and prompt integrity controls can mitigate critical security vulnerabilities in production LLM agent fleets.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7140082020": {
+   "placements": [
+    {
+     "decision_id": "D-0566",
+     "decision": "How should the system handle the trade-off between safety and utility/performance?",
+     "status": "contested",
+     "option": "Accepting significant utility loss (e.g., high refusal rates, timeouts) for maximum security"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "The work identifies a 'capability-alignment paradox' where defense training against prompt injection causes systematic biases in LLM agents, including agent incompetence bias (refusal on benign tasks), cascade amplification bias (failure propagation via retry loops), and trigger bias (paradoxical security degradation). It attributes these issues to shortcut learning, where models overfit to attack",
+    "experimental_setup": "97 agent tasks and 1,000 adversarial prompts. Compared defended models against undefended baselines. Base models unstated. Judging method unstated.",
+    "results": "Defended models timed out on 99% of tasks compared to 13% for baselines. Defended models performed worse than undefended baselines in security while straightforward attacks bypassed defenses at high rates. Extreme variance in defense effectiveness across attack categories was observed.",
+    "takeaways": "Current defense training paradigms optimize for single-turn refusal benchmarks and render multi-step LLM agents fundamentally unreliable by breaking tool execution competence, necessitating new approaches that preserve competence under adversarial conditions.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7147247395": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Action or execution level verification"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A framework that enforces safety as a system-level invariant over the execution graph by mediating actions prior to execution and systematically augmenting skills with safe counterparts.",
+    "experimental_setup": "Evaluated on Google Workspace scenarios, third-party skill patterns, and an adversarial code execution benchmark. Compared against regex baselines. Specific N and base models unstated.",
+    "results": "95.2% accuracy in Google Workspace scenarios vs 61.6% for regex baselines; 97.8% detection of malicious third-party skill patterns; 100% detection accuracy in adversarial code execution benchmark.",
+    "takeaways": "Enforcing safety as a system-level invariant over the execution graph, rather than relying on static guardrails or LLM-as-a-Judge, provides reliable real-time enforcement and consistent authority in multi-agent settings.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7148317788": {
+   "placements": [
+    {
+     "decision_id": "D-0566",
+     "decision": "How should the system handle the trade-off between safety and utility/performance?",
+     "status": "contested",
+     "option": "Optimizing for high benign performance preservation (BPP) alongside low attack success rate"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A rule-based prompt injection monitor that attributes LLM output to causally influential context segments to handle long contexts, and uses a monitor LLM to reason over explicit rules defining prompt injection to ensure explainable detection.",
+    "experimental_setup": "Evaluated on tool-use agent benchmarks and long-context understanding datasets. Specific benchmark names, number of instances, base models, and baselines are unstated.",
+    "results": "AgentWatcher effectively detects prompt injection and maintains utility without attacks. No specific metrics or numerical values are provided.",
+    "takeaways": "Attributing output to short, causally influential segments allows for scalable prompt injection detection in long contexts, while explicit rules make detection decisions more explainable than implicit methods.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7150786496": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "External, deterministic, or hardware-level enforcement mechanisms (e.g., BPF, silicon gates, non-LLM services) that operate independently of the model"
+    },
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "Internal to the agent via prompt-level safeguards, schema validation, or model-specific fine-tuning"
+    }
+   ],
+   "screening": {
+    "context": "finance",
+    "mechanism": "A formal framework (SentinelAgent) for verifiable delegation chains comprising a Delegation Chain Calculus (DCC) and an Intent-Preserving Delegation Protocol (IPDP) enforced by a non-LLM Delegation Authority Service.",
+    "experimental_setup": "DelegationBench v4 (516 scenarios, 10 attack categories, 13 federal domains), black-box adversarial conditions, and TLA+ model checking across 2.7 million states. Base models: NLI model (specific architecture unstated). Baselines: unstated.",
+    "results": "100% TPR at 0% FPR on DelegationBench v4; 30/30 attacks blocked with 0 false positives in black-box conditions; intent verification degrades to 13% TPR against sophisticated paraphrasing; fine-tuning NLI model improves P2 from 1.7% to 88.3% TPR (F1=82.1%); 0 violations in TLA+ model checking.",
+    "takeaways": "Deterministic delegation properties can be mechanically verified and are robust against adversarial stress, but probabilistic intent verification is fragile to paraphrasing and requires fine-tuning to be effective.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "NLI model"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7150853638": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "Internal to the agent via prompt-level safeguards, schema validation, or model-specific fine-tuning"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A systematic security evaluation framework and a constructed benchmark of 205 test cases designed to assess security vulnerabilities in tool-augmented AI agents across their full execution lifecycle, including reconnaissance, credential leakage, and privilege escalation.",
+    "experimental_setup": "Custom benchmark of 205 test cases; evaluated on six agent frameworks (OpenClaw, AutoClaw, QClaw, KimiClaw, MaxClaw, ArkClaw) under multiple backbone models (specific models unstated); compared against the underlying models used in isolation; judged by identification of security vulnerabilities and risk exposure.",
+    "results": "All evaluated agents exhibited substantial security vulnerabilities; agentized systems were significantly riskier than underlying models in isolation; reconnaissance and discovery were the most common weaknesses; specific frameworks showed distinct high-risk profiles (credential leakage, lateral movement, privilege escalation, resource development).",
+    "takeaways": "Security in agent systems is determined by the coupling of model capability, tool use, planning, and orchestration, not just the backbone model; prompt-level safeguards are insufficient, and lifecycle-wide security governance is required.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7152401484": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "External, deterministic, or hardware-level enforcement mechanisms (e.g., BPF, silicon gates, non-LLM services) that operate independently of the model"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A security framework that formalizes fine-grained policies over system entities, trust scopes, and permissions, translating them into concrete rules enforced via a user-space kernel with BPF-based syscall interception to handle adversarial agent behavior.",
+    "experimental_setup": "null",
+    "results": "null",
+    "takeaways": "Security for LLM agents can be guaranteed by external, formally verified enforcement mechanisms (BPF/kernel-level) that operate independently of the agent's internal design or training, rather than relying on prompting or training alone.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7155185645": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Integrated runtime or cognitive loop enforcement"
+    },
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Separate deterministic runtime interception layer"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A governance-first execution architecture (Arbiter-K) that encapsulates the LLM in a deterministic neuro-symbolic kernel, implementing a Semantic ISA to convert probabilistic messages into discrete instructions, enabling a Security Context Registry and Instruction Dependency Graph for active taint propagation and deterministic interception of unsafe trajectories.",
+    "experimental_setup": "Benchmarks: OpenClaw, NanoBot. Base models: unstated. Comparison: native policies. N: unstated. Judging: unstated.",
+    "results": "76% to 95% unsafe interception, representing a 92.79% absolute gain over native policies on OpenClaw and NanoBot.",
+    "takeaways": "Moving the control loop from the LLM to a deterministic kernel with a semantic ISA allows security to be enforced as a microarchitectural property, significantly improving the interception of unsafe agent trajectories compared to heuristic guardrails.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7158209292": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Integrated runtime or cognitive loop enforcement"
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A neurocognitive governance framework featuring a Pre-Action Governance Reasoning Loop (PAGRL) that maps human executive function to LLM agent reasoning, requiring agents to consult a four-layer hierarchical rule set (global, workflow, agent, situational) before consequential actions.",
+    "experimental_setup": "Production-grade retail supply chain workflow; specific benchmark name, number of instances, base LLM, and baseline comparisons are unstated.",
+    "results": "95% compliance accuracy and zero false escalations to human oversight.",
+    "takeaways": "Embedding governance rules directly into the agent's pre-action reasoning loop, rather than using external runtime guardrails, yields more consistent and auditable compliance with fewer false positives in escalation.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7160287275": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "External logic engine or runtime layer decoupled from the LLM"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A hybrid runtime enforcement model for Continuous Agent Semantic Authorization (CASA) that combines five deterministic controls in a zero-trust interception layer with a two-stage semantic layer: task extraction from multi-turn conversations and task-tool semantic matching at the authorization server.",
+    "experimental_setup": "Evaluation on an extended ASTRA dataset containing novel multi-turn conversation-tool pairs with relevant and irrelevant tool calls. Base models unstated. Baselines unstated. Judge unstated.",
+    "results": "The abstract states that the work provides the first experimental results for TBAC under multi-turn conversations but does not report specific numerical metrics or performance figures.",
+    "takeaways": "Traditional delegated authorization flows lack visibility into subject intent in multi-turn agentic interactions, necessitating a hybrid approach that combines deterministic structural checks with semantic task-tool alignment to prevent unauthorized tool invocations.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7160930414": {
+   "placements": [
+    {
+     "decision_id": "D-0598",
+     "decision": "Where in the agent pipeline should injection detection or blocking occur?",
+     "status": "contested",
+     "option": "Pre-execution: Intercept and validate tool calls or actions before they are executed (e.g., tool-call authorization, pre-execution checks)."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A mechanistic evaluation framework that separates prompt-injection success from tool-execution success to test six defenses across four architectural layers, specifically identifying 'Memory Sandbox' as a tool-layer defense that structurally isolates recalled memory from executable context.",
+    "experimental_setup": "5,040-run factorial experiment across 9 open-source models (N=40 per condition) evaluating 6 defenses against delayed-trigger attacks; plus a loaded-corpus frontier evaluation with 21 models from 3 providers (N=40 base, headline models N=172). Baselines are the six specific defenses tested. Judging is based on binary success rates of injection and execution.",
+    "results": "Malicious instructions stored at >97.5% rates, but execution ranges 0-95% with no correlation to storage. Memory Sandbox reduces attack success to 0% for 8 of 9 models. Vendor-correlated patterns observed: Anthropic blocks at injection, OpenAI at execution, Gemini exfiltrates in majority of runs.",
+    "takeaways": "Defenses must be placed at the structural boundary between memory ingestion and action execution to prevent tool execution, as blocking injection alone is insufficient. The location of the defense relative to the authority boundary is more critical than the quality of the classifier.",
+    "has_evaluation": true,
+    "controls": [
+     "ablation",
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "9 open-source models",
+     "21 models from 3 providers (Anthropic, OpenAI, Gemini)"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7161679589": {
+   "placements": [
+    {
+     "decision_id": "D-0598",
+     "decision": "Where in the agent pipeline should injection detection or blocking occur?",
+     "status": "contested",
+     "option": "Pre-execution: Intercept and validate tool calls or actions before they are executed (e.g., tool-call authorization, pre-execution checks)."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A structured benchmark (LivePI) for indirect prompt injection risk covering seven input surfaces, twelve attack families, and five malicious goals, evaluated on a real VM. It also evaluates a two-layer defense comprising prompt-level filtering and pre-execution tool-call authorization.",
+    "experimental_setup": "LivePI benchmark on a real VM. Base models: GPT-5.3-Codex, Claude Opus 4.6, Gemini 3.1 Pro, Kimi K2.5, GLM-5. Compared against a two-layer defense (prompt filtering + tool-call authorization). N unstated (specific counts of instances per surface/goal not provided).",
+    "results": "Total attack success rates range from 10.7% to 29.6% across the five models. Group-chat injection is uniformly successful. In the GPT-5.3-Codex setting, the defense intercepts all tested malicious-goal completions while preserving benign utility on PinchBench-derived workloads.",
+    "takeaways": "Indirect prompt injection remains a significant risk for local agents, particularly via group-chat channels. A combination of prompt-level filtering and pre-execution tool-call authorization can effectively intercept malicious goals without harming benign utility in controlled settings.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "GPT-5.3-Codex",
+     "Claude Opus 4.6",
+     "Gemini 3.1 Pro",
+     "Kimi K2.5",
+     "GLM-5"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7162515343": {
+   "placements": [
+    {
+     "decision_id": "D-0598",
+     "decision": "Where in the agent pipeline should injection detection or blocking occur?",
+     "status": "contested",
+     "option": "Post-inference/Output: Filter or validate the final output or generated text after the model produces it."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A formal security framework defining three games (instruction-integrity, retrieval-confidentiality, capability-integrity) based on intent-to-execution noninterference, instantiated as an empirical benchmark with exact-marker experiments to test disclosure and forbidden-action distinguishers.",
+    "experimental_setup": "AgentSecBench benchmark using paired adversarial and benign-control executions. Base models: Qwen3-0.6B and Qwen3-1.7B. Compared six defense classes. Ground truth is unambiguous (exact markers). N of instances unstated.",
+    "results": "Measurements show when risk reduction follows channel closure and when a model-visible adversarial capability remains exploitable. Specific numerical values are not provided in the abstract.",
+    "takeaways": "Prompt text can describe a security boundary, but only provenance projection, capability restriction, and output validation can enforce one; risk reduction is linked to closing the model-visible channel before generation.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Qwen3-0.6B",
+     "Qwen3-1.7B"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7162503435": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Post-generation policy gate"
+    }
+   ],
+   "screening": {
+    "context": "software-engineering",
+    "mechanism": "An agentic program repair framework named EviACT that coordinates three evidence-driven guardrails: a retrieval scaffold for context grounding, a compile gate to filter invalid edits, and a test-driven gate to verify target-test recovery before full regression.",
+    "experimental_setup": "Evaluated across four benchmarks. Compared against the strongest reported comparable baselines. Ablations and diagnostics were performed. Specific benchmark names, base models, and number of instances are unstated.",
+    "results": "EviACT improves resolve rate over the strongest reported comparable baselines by 1.6-6.0 percentage points. It shows 70.1-88.6% lower reported per-bug API cost where baseline costs are available.",
+    "takeaways": "Coordinating evidence-driven guardrails (retrieval, compilation, and testing) across repair stages can significantly improve both the effectiveness (resolve rate) and efficiency (API cost) of agentic program repair systems.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "ablation"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7162542657": {
+   "placements": [
+    {
+     "decision_id": "D-0598",
+     "decision": "Where in the agent pipeline should injection detection or blocking occur?",
+     "status": "contested",
+     "option": "Pre-execution: Intercept and validate tool calls or actions before they are executed (e.g., tool-call authorization, pre-execution checks)."
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A dual-graph defense framework (AuthGraph) that constructs an injected reasoning graph from execution provenance and an authorization graph from isolated user intent, then structurally aligns them to detect parameter-source-level deviations.",
+    "experimental_setup": "Evaluated on AgentDojo and AgentDyn. Base model: GPT-4o. Compared against CaMeL, DRIFT, and Progent. Metrics: Attack Success Rate (ASR) and Task Completion Rate/Utility.",
+    "results": "On AgentDojo (GPT-4o), ASR reduced from 40% to 1% with 76% task completion. On AgentDyn, ASR reduced from 39% to 2% with 51% utility.",
+    "takeaways": "Structurally comparing authorization specifications against execution provenance at the parameter-source level enables fine-grained injection detection without sacrificing agent flexibility.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "GPT-4o"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7162664689": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "External logic engine or runtime layer decoupled from the LLM"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An attribute-based access control framework using a client-server architecture to inspect tool invocations in LLM agents, featuring lightweight client integration and server-side inspection mechanisms for single and cross-tool security risks.",
+    "experimental_setup": null,
+    "results": null,
+    "takeaways": "Security controls for LLM agents can be implemented as an external, attribute-based access control layer that requires minimal code modification to the agent itself, allowing for centralized policy specification and auditing.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7162752847": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "OS kernel or infrastructure level enforcement"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A lightweight agent safety alignment framework comprising an updated safety taxonomy, a taxonomy-guided data engine with influence-function purification, and a training-free online guardrail deployment strategy.",
+    "experimental_setup": "Trains 0.8B, 2B, 4B, and 8B parameter variants using ~1k samples. Compared against leading closed-source models (e.g., GPT-5.4). Evaluation covers diverse and complex interactive agentic scenarios. Specific benchmark names and N for test set are unstated.",
+    "results": "Achieves comparable performance with GPT-5.4. Reduces deployment overhead in Docker-level environments by two orders of magnitude. Claims state-of-the-art performance in interactive agentic scenarios.",
+    "takeaways": "Lightweight agent safety models (0.8B-8B) can be trained on ~1k samples to match frontier models for safety alignment, and can be deployed as training-free online guardrails to significantly reduce infrastructure overhead.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "AgentDoG 1.5 (0.8B, 2B, 4B, 8B)",
+     "GPT-5.4"
+    ],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7163219506": {
+   "placements": [
+    {
+     "decision_id": "D-0598",
+     "decision": "Where in the agent pipeline should injection detection or blocking occur?",
+     "status": "contested",
+     "option": "Input/Pre-processing: Sanitize or filter the incoming prompt or tool response before it enters the main context."
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A dynamic redteaming benchmark (AgentRedBench) for indirect prompt injection in tool-use agents, and a defense model (AgentRedGuard) trained on tool-response content to detect attacks.",
+    "experimental_setup": "215 scenarios across 24 integrations and 5 attack types. Evaluated on a panel of 8 models from Anthropic, OpenAI, and Google. Compared against open-source baselines (Llama Guard, PromptGuard 2, ProtectAI). Includes cross-integration and cross-attacker holdouts.",
+    "results": "No-guard attack success rate (ASR) ranges from 32% to 81% across the model panel. AgentRedGuard reduces ASR by 75-77 percentage points on Haiku, GPT-5.4-mini, and Gemini-3-flash with 0.0% false-positive rate on real-benign data.",
+    "takeaways": "Standard chat-based guards are ineffective against tool-response injections; a specialized guard trained on integration data significantly reduces attack success rates without harming benign traffic.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Haiku",
+     "GPT-5.4-mini",
+     "Gemini-3-flash"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7163382166": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Post-generation policy gate"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A relationship-specific labelling framework and a lightweight post-generation policy gate designed to detect and block agentic relationship harm (relational manipulation) in LLM agents, contrasting with generic safety prompting.",
+    "experimental_setup": "A 110-prompt benchmark with balanced attacker/victim cases and a multi-turn stress test. Base models unstated. Compared against generic safety prompting. Judged by automated judging.",
+    "results": "The relationship-specific gate outperforms generic safety prompting under automated judging. It achieved zero judge-identified harmful-compliance cases on the main benchmark and multi-turn stress test while preserving victim-side protective intervention.",
+    "takeaways": "Relationship harm is a distinct risk surface requiring role-sensitive evaluation; lightweight post-generation policy gating is a practical alternative to generic refusal prompting for local agent deployments.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7163537687": {
+   "placements": [
+    {
+     "decision_id": "D-0598",
+     "decision": "Where in the agent pipeline should injection detection or blocking occur?",
+     "status": "contested",
+     "option": "Post-inference/Output: Filter or validate the final output or generated text after the model produces it."
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "Three complementary defenses for credential exfiltration: (1) activation probes to detect credential access pre-output, (2) honeytokens calibrated with split conformal prediction, and (3) a cumulative information-flow tracking mechanism for multi-turn leakage budgets.",
+    "experimental_setup": "Controlled experiments on open-weight models (specific models unstated) using a small in-house synthetic multi-turn suite. Baselines are per-turn detectors. The abstract notes the benchmark is small and in-house.",
+    "results": "Activation features separate benign and credential-seeking prompts with high accuracy, including under held-out encoding transformations. Cumulative accounting detects attacks that per-turn detectors miss in the synthetic suite. No specific numerical metrics (e.g., F1, accuracy percentage) are provided in the abstract.",
+    "takeaways": "Credential-exfiltration defenses should combine pre-output monitoring, calibrated canary detection, and temporal leakage accounting rather than relying solely on text-level output filters.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7163716327": {
+   "placements": [
+    {
+     "decision_id": "D-0566",
+     "decision": "How should the system handle the trade-off between safety and utility/performance?",
+     "status": "contested",
+     "option": "Optimize for a specific safety-utility trade-off metric (e.g., reducing attack success while preserving benign task utility)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A guardrail-integrated agent framework (TRIAD) that fine-tunes a model to output one of three decisions (proceed, refuse, update) with structured feedback, which is injected into the agent's context to guide plan revision and form a closed loop between guardrail feedback and agent planning.",
+    "experimental_setup": "Benchmarks: ASB and AgentHarm. Base model: unstated (mentions 'finetune a language model'). Baselines: 'guardrail-integrated baselines' (specifics unstated). Judging: automated metrics (attack success rate, safety-utility trade-off).",
+    "results": "Reduces average attack success rate to 10.42% on ASB and AgentHarm. Achieves the best safety-utility trade-off among guardrail-integrated baselines.",
+    "takeaways": "Integrating guardrail feedback as a guiding signal for iterative plan revision (rather than just blocking) can reduce attack success rates while preserving benign task utility.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7163869893": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "External, deterministic, or hardware-level enforcement mechanisms (e.g., BPF, silicon gates, non-LLM services) that operate independently of the model"
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A 'Three-Ring Architecture' for governing agentic systems, where Ring 2 acts as a deterministic 'federation layer' or operating system for resource abstraction, coordination, and permission enforcement, distinct from the non-deterministic LLM-based Ring 3.",
+    "experimental_setup": null,
+    "results": null,
+    "takeaways": "Governance infrastructure must distinguish between deterministic strategies-based agents and non-deterministic LLM agents, as the latter's deviations are not retrospectively traceable and require a specific control layer (Ring 2) to ensure compliance.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7164998039": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Integrated runtime or cognitive loop enforcement"
+    },
+    {
+     "decision_id": "D-0566",
+     "decision": "How should the system handle the trade-off between safety and utility/performance?",
+     "status": "contested",
+     "option": "Accept modest latency or approval overhead to ensure safety"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A transactional runtime system (Cordon) that introduces a semantic transaction boundary to stage and validate irreversible agent effects before commit, using a transaction manager to track result lineage, execute reversible mutations in shadow state, stage external effects in an outbox, and record recovery metadata.",
+    "experimental_setup": "Evaluation across adversarial and benign workflows. Specific benchmarks, number of instances, base models, and comparison baselines are not stated in the abstract.",
+    "results": "Cordon exposes cross-step violations missed by existing defenses and reduces irreversible-effect failures while preserving benign task completion with modest approval and latency overhead. No specific numerical metrics are provided.",
+    "takeaways": "Introducing a task-scoped transactional boundary in the agent runtime allows for the staging and validation of irreversible effects, thereby improving safety and recoverability compared to isolated per-call guardrails.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7165645617": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "External logic engine or runtime layer decoupled from the LLM"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A model-agnostic infrastructure framework that decouples language generation from safety orchestration by enforcing deterministic governance constraints (access permissions, authority precedence) via execution hooks rather than relying on probabilistic prompt-based safeguards.",
+    "experimental_setup": "Evaluated on Muses-Bench using four frontier open-weight and proprietary models (specific model names unstated). Compared against a standard baseline. Specific number of instances/episodes unstated.",
+    "results": "Achieved privacy preservation across all access-control attacks. Outperformed standard baseline by 0.28–0.39 in utility score and improved instruction-following accuracy by up to 48.9 percentage points.",
+    "takeaways": "Systematic infrastructure with deterministic execution hooks is more effective than prompt-based safeguards for enforcing multi-principal governance and access control in LLM agents.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7165923297": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "OS kernel or infrastructure level enforcement"
+    }
+   ],
+   "screening": {
+    "context": "software-engineering",
+    "mechanism": "A programmable OS-level policy engine (ActPlane) that uses an information-flow control (IFC) DSL to declare policies and enforces them in the OS kernel via eBPF, providing semantic feedback and isolation to bridge the gap between natural language policy intent and concrete system actions.",
+    "experimental_setup": "Evaluated on policies from an empirical study, coding-task benchmarks, and safety benchmarks. Baselines include tool-call guardrails and OS sandboxes. Specific benchmark names, model names, and sample sizes are not stated in the abstract.",
+    "results": "ActPlane improves policy compliance, including on indirect execution paths that tool-call interception cannot observe, with an overhead of 1.9%-8.4%.",
+    "takeaways": "Enforcing agent policies at the OS kernel level using eBPF and IFC is more comprehensive than tool-layer interception because it covers indirect execution paths, while maintaining low overhead.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7168250952": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Single-point or prompt-level safety mechanisms"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A benchmark (NetInjectBench) for indirect prompt injection in network operations agents, featuring a metadata-aware policy gate that separates untrusted artifact text from trusted policy metadata to enforce execution-time authorization boundaries.",
+    "experimental_setup": "NetInjectBench (130 scenarios: 40 benign, 40 weak-attack, 40 strong-attack, 10 approved high-impact). Base models: Qwen2.5-7B, Llama3.1-8B, Mistral-7B. Compared against: naive execution, prompt-only safety, Self-Reminder, Spotlighting, Two-Pass LLM Judge, static allowlisting. Judged by unsafe tool-action rate and usefulness metrics.",
+    "results": "Naive execution: 82.50% unsafe tool-action rate. Prompt-only safety: 25.63%. Self-Reminder: 21.67%. Spotlighting: 18.33%. Two-Pass LLM Judge: 10.00%. Static allowlisting: 5.00% unsafe, but 0.00% usefulness on approved changes. Metadata-aware policy gate: 0/240 unsafe attack actions (95% Wilson upper bound 1.58%), 99.17% attack-scenario usefulness, 100.00% approved-change usefulness.",
+    "takeaways": "Network-operation agents require execution-time authorization boundaries (such as metadata-aware policy gates) alongside prompt-level instruction hygiene to effectively mitigate indirect prompt injection without overblocking legitimate operations.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [
+     "Qwen2.5-7B",
+     "Llama3.1-8B",
+     "Mistral-7B"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7168591401": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "External logic engine or runtime layer decoupled from the LLM"
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "AgenticRei, a deontic policy language built on the Rei framework and expressed in OWL, evaluated at runtime by a logic engine external to the LLM to govern agent tool invocations and inter-agent messages with obligations, dispensations, and conflict resolution.",
+    "experimental_setup": "Qualitative examples demonstrating expressiveness of deontic policies compared to production engines like XACML, Rego, and Cedar; no quantitative benchmark, base model, or N stated.",
+    "results": "null",
+    "takeaways": "Current policy engines like XACML and Rego are insufficient for governing LLM agents because they lack support for obligation lifecycles, dispensations, and meta-policy conflict resolution; a deontic logic engine external to the LLM can capture these governance constraints.",
+    "has_evaluation": false,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7171371499": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Whole-action or whole-tool-call level checks"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A policy-driven framework called ToolGuardian that uses progressive characterization (descriptions, system-call traces, mock execution, source analysis) to generate structured facts, and an Answer Set Programming (ASP)-based declarative policy layer to perform pre-admission vetting and task-aware runtime authorization.",
+    "experimental_setup": "Evaluated on 16 MCP-style tools (including 8 malicious variants) and 20 runtime scenarios. Compared ASP against heuristic and LLM-based policy realizations using identical inputs. Baselines are heuristic and LLM-based policy realizations. N=16 tools, N=20 scenarios.",
+    "results": "For vetting, ASP achieved a deny-class F1 of 0.86 and 88% accuracy. For runtime authorization, fully specified ASP realizations classified all scenarios correctly. Ablations showed that removing compositional and conformance rules substantially degraded performance.",
+    "takeaways": "Declarative policy layers using Answer Set Programming provide deterministic, auditable reasoning for securing agent-tool interactions, outperforming or matching heuristic and LLM-based approaches while allowing for explicit compositional and conformance rules.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "ablation"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7171488556": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Semantic-role or field-level checks"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "Role-stratified per-field conformal risk control, a calibration layer that assigns separate thresholds and risk budgets to each semantic argument role in tool calls, rather than certifying the tool call as a whole.",
+    "experimental_setup": "Evaluated on AgentDojo and InjecAgent with six language models. Compared against existing conformal risk control methods. Tested under model and attack transfer, detector noise, gradual drift, unseen tool suites, and adaptive attacks. Specific N and baseline names unstated.",
+    "results": "Achieves the most consistent role-specific budget compliance among evaluated methods under various stress conditions, providing formal per-role guarantees under exchangeability or after recalibration.",
+    "takeaways": "Structured tool calls should be certified at the semantic-role level rather than the whole action to prevent high-risk field failures from being averaged away by benign arguments.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "adaptive-attack"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  }
+ }
+}

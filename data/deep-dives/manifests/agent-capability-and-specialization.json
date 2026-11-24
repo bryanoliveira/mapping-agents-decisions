@@ -1,0 +1,120 @@
+{
+ "theme": "Agent Capability and Specialization",
+ "eligible_for_agreement": true,
+ "n_works": 26,
+ "oa_pool": 10,
+ "works": [
+  {
+   "id": "W4415189319",
+   "title": "MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning",
+   "date": "2025-02-25",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415189319.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415189319/W4415189319.p01.L0001-0330.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415189319/W4415189319.p02.L0331-0686.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415189319/W4415189319.p03.L0687-1116.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415189319/W4415189319.p04.L1117-1915.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415189319/W4415189319.p05.L1916-2109.txt"
+   ]
+  },
+  {
+   "id": "W4415248033",
+   "title": "The Steganographic Potentials of Language Models",
+   "date": "2025-05-06",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415248033.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415248033/W4415248033.p01.L0001-0489.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415248033/W4415248033.p02.L0490-1210.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415248033/W4415248033.p03.L1211-1408.txt"
+   ]
+  },
+  {
+   "id": "W4416451834",
+   "title": "Psychology-driven LLM Agents for Explainable Panic Prediction on Social Media during Sudden Disaster Events",
+   "date": "2025-05-22",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416451834.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416451834/W4416451834.p01.L0001-0347.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416451834/W4416451834.p02.L0348-0722.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416451834/W4416451834.p03.L0723-1103.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416451834/W4416451834.p04.L1104-1445.txt"
+   ]
+  },
+  {
+   "id": "W7161682426",
+   "title": "Agentic AI: Autonomous Monitoring and Compliance",
+   "date": "2026-05-18",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7161682426.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7161682426/W7161682426.p01.L0001-0065.txt"
+   ]
+  },
+  {
+   "id": "W4415269918",
+   "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning",
+   "date": "2025-10-14",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415269918.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p01.L0001-0431.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p02.L0432-0848.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p03.L0849-1393.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p04.L1394-1922.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p05.L1923-2440.txt"
+   ]
+  },
+  {
+   "id": "W4415254049",
+   "title": "Can Agents Judge Systematic Reviews Like Humans? Evaluating SLRs with LLM-based Multi-Agent System",
+   "date": "2025-09-21",
+   "cites": 0,
+   "type": "review",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415254049.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415254049/W4415254049.p01.L0001-0414.txt"
+   ]
+  },
+  {
+   "id": "W4416515930",
+   "title": "Do LLMs Dream of Discrete Algorithms?",
+   "date": "2025-06-29",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416515930.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416515930/W4416515930.p01.L0001-0633.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416515930/W4416515930.p02.L0634-1338.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416515930/W4416515930.p03.L1339-1529.txt"
+   ]
+  },
+  {
+   "id": "W4415183987",
+   "title": "PsyLite Technical Report",
+   "date": "2025-06-26",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415183987.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415183987/W4415183987.p01.L0001-0500.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415183987/W4415183987.p02.L0501-0851.txt"
+   ]
+  }
+ ]
+}

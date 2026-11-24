@@ -1,0 +1,22 @@
+{
+ "theme": "Model Adaptation and Deployment",
+ "eligible_for_agreement": false,
+ "n_works": 9,
+ "oa_pool": 1,
+ "works": [
+  {
+   "id": "W4416036821",
+   "title": "MultiAgentESC: A LLM-based Multi-Agent Collaboration Framework for Emotional Support Conversation",
+   "date": "2025-01-01",
+   "cites": 5,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416036821.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416036821/W4416036821.p01.L0001-0368.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416036821/W4416036821.p02.L0369-0746.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416036821/W4416036821.p03.L0747-0996.txt"
+   ]
+  }
+ ]
+}

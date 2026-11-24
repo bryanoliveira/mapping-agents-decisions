@@ -1,0 +1,6 @@
+distinct parent theme names before merge: 122
+  round 1: 122 names -> 61 themes
+  round 2: 61 names -> 35 themes
+  round 3: 35 names -> 35 themes
+distinct themes after merge: 35
+wrote $SURVEY_STORE/taxonomy5/theme-merge.json

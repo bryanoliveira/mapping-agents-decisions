@@ -1,0 +1,18 @@
+clustering options in 179 decisions (>= 8 options)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6690.72it/s]
+319 option batches to judge (0 already done)
+  options 50/319  eta 10 min
+  options 75/319  eta 18 min
+  options 100/319  eta 16 min
+  options 125/319  eta 16 min
+  options 150/319  eta 14 min
+  options 175/319  eta 12 min
+  options 200/319  eta 9 min
+  options 225/319  eta 8 min
+  options 250/319  eta 6 min
+  options 275/319  eta 4 min
+  options 300/319  eta 2 min
+options done in 1832s

@@ -1,0 +1,133 @@
+{
+ "theme": "Input Interpretation and Intent Handling",
+ "eligible_for_agreement": true,
+ "n_works": 23,
+ "oa_pool": 14,
+ "works": [
+  {
+   "id": "W4395443878",
+   "title": "Aligning LLM Agents by Learning Latent Preference from User Edits",
+   "date": "2024-04-23",
+   "cites": 4,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4395443878.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4395443878/W4395443878.p01.L0001-0079.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4395443878/W4395443878.p02.L0080-0103.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4395443878/W4395443878.p03.L0104-0136.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4395443878/W4395443878.p04.L0137-0312.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4395443878/W4395443878.p05.L0313-0800.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4395443878/W4395443878.p06.L0801-1265.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4395443878/W4395443878.p07.L1266-1348.txt"
+   ]
+  },
+  {
+   "id": "W4410822280",
+   "title": "MuDoC: An Interactive Multimodal Document-grounded Conversational AI System",
+   "date": "2025-05-28",
+   "cites": 3,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4410822280.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4410822280/W4410822280.p01.L0001-0314.txt"
+   ]
+  },
+  {
+   "id": "W4408985662",
+   "title": "Providing Domain Knowledge for Process Mining with ReWOO-Based Agents",
+   "date": "2025-01-01",
+   "cites": 2,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4408985662.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4408985662/W4408985662.p01.L0001-0549.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4408985662/W4408985662.p02.L0550-0591.txt"
+   ]
+  },
+  {
+   "id": "W4415271900",
+   "title": "EmoDebt: Bayesian-Optimized Emotional Intelligence for Strategic Agent-to-Agent Debt Recovery",
+   "date": "2026-05-24",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415271900.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415271900/W4415271900.p01.L0001-0284.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415271900/W4415271900.p02.L0285-0592.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415271900/W4415271900.p03.L0593-0636.txt"
+   ]
+  },
+  {
+   "id": "W4414971702",
+   "title": "Social Agent: Mastering Dyadic Nonverbal Behavior Generation via Conversational LLM Agents",
+   "date": "2025-12-08",
+   "cites": 2,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4414971702.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4414971702/W4414971702.p01.L0001-0285.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414971702/W4414971702.p02.L0286-0583.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414971702/W4414971702.p03.L0584-0853.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414971702/W4414971702.p04.L0854-1190.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414971702/W4414971702.p05.L1191-1399.txt"
+   ]
+  },
+  {
+   "id": "W4415125663",
+   "title": "Muli-Agent LLMs as Ethics Advocates for AI based Systems",
+   "date": "2025-09-01",
+   "cites": 2,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415125663.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415125663/W4415125663.p01.L0001-0295.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415125663/W4415125663.p02.L0296-0532.txt"
+   ]
+  },
+  {
+   "id": "W4408042174",
+   "title": "From Rigid Robo-Advisors to Human-Like Interactions: Revolutionizing Financial Assistance with LLM-Powered Solutions",
+   "date": "2025-02-28",
+   "cites": 1,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4408042174.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4408042174/W4408042174.p01.L0001-0479.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4408042174/W4408042174.p02.L0480-0548.txt"
+   ]
+  },
+  {
+   "id": "W4417163360",
+   "title": "Platonic Representations for Poverty Mapping: Unified Vision-Language Codes or Agent-Induced Novelty?",
+   "date": "2025-08-01",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417163360.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417163360/W4417163360.p01.L0001-0533.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417163360/W4417163360.p02.L0534-1122.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417163360/W4417163360.p03.L1123-1223.txt"
+   ]
+  },
+  {
+   "id": "W4417239975",
+   "title": "RAVEN: An Agentic Framework for Multimodal Entity Discovery from Large-Scale Video Collections",
+   "date": "2025-03-03",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417239975.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417239975/W4417239975.p01.L0001-0226.txt"
+   ]
+  }
+ ]
+}

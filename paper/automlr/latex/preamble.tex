@@ -1,0 +1,109 @@
+
+
+
+
+
+
+
+
+\documentclass{article}
+
+
+
+
+\PassOptionsToPackage{numbers,square,sort&compress}{natbib}
+\usepackage[main, final]{neurips_2026}   %
+
+
+\workshoptitle{Workshop for Autonomous ML Research}  %
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amssymb}  %
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,patterns}  %
+
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{float}  %
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{xspace}
+\usepackage{etoolbox}
+\usepackage{pgfkeys}
+\usepackage[capitalize,nameinlink,noabbrev]{cleveref}
+
+\hypersetup{colorlinks=true, linkcolor=blue!60!black, citecolor=blue!60!black,
+            urlcolor=blue!60!black, backref=page}
+
+
+
+
+
+\input{facts}
+\newcommand{\fact}[1]{%
+  \ifcsname fact@#1\endcsname\csname fact@#1\endcsname%
+  \else\PackageError{survey}{unknown fact #1}{}\fi\xspace}
+
+
+
+
+
+
+
+
+\input{decisions}
+\newcommand{\decision}[1]{%
+  \ifcsname dec@#1\endcsname\csname dec@#1\endcsname%
+  \else\PackageError{survey}{unknown decision #1}{}\fi\xspace}
+\newcommand{\dtheme}[1]{\csname dectheme@#1\endcsname\xspace}
+\newcommand{\dworks}[1]{\csname decworks@#1\endcsname\xspace}
+\newcommand{\doptions}[1]{\csname decopts@#1\endcsname\xspace}
+\newcommand{\dstatus}[1]{\csname decstatus@#1\endcsname\xspace}
+\newcommand{\dshare}[1]{\csname decshare@#1\endcsname\xspace}
+\newcommand{\dopt}[2]{%
+  \ifcsname decopt@#1@#2\endcsname\csname decopt@#1@#2\endcsname%
+  \else\PackageError{survey}{decision #1 has no option #2}{}\fi\xspace}
+\newcommand{\doptn}[2]{%
+  \ifcsname decoptn@#1@#2\endcsname\csname decoptn@#1@#2\endcsname%
+  \else\PackageError{survey}{decision #1 has no option #2}{}\fi\xspace}
+
+
+
+
+
+
+
+
+
+\newcommand{\citeat}[2]{\citep{#2}}
+\newcommand{\citeatt}[2]{\citet{#2}}
+\newcommand{\citeread}[1]{\citep{#1}}
+\newcommand{\citereadt}[1]{\citet{#1}}
+\newcommand{\citefound}[1]{\citep{#1}}
+\newcommand{\citefoundt}[1]{\citet{#1}}
+
+
+\newcommand{\settled}{\emph{dominant}\xspace}
+\newcommand{\Settled}{\emph{Dominant}\xspace}
+\newcommand{\contested}{\emph{contested}\xspace}
+\newcommand{\openstatus}{\emph{open}\xspace}
+\newcommand{\thin}{\emph{thin}\xspace}
+
+
+\crefname{section}{Section}{Sections}
+\crefname{table}{Table}{Tables}
+\crefname{figure}{Figure}{Figures}
+
+\bibliographystyle{plainnat}

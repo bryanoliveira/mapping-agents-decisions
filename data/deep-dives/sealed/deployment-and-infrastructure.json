@@ -1,0 +1,140 @@
+{
+ "theme": "Deployment and Infrastructure",
+ "extractions": [
+  {
+   "id": "W4394653911",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "An LLM acts as a central reasoning engine that autonomously coordinates and deploys specialized medical AI tools (text, radiology, histopathology, genomic processing, web search, and document retrieval) to handle multimodal clinical data.",
+   "experimental_setup": "A series of clinical oncology scenarios resembling typical patient care workflows. Specific number of instances, base LLM model, and comparison baselines are unstated.",
+   "results": "The system demonstrated 97% capability in employing appropriate tools, 93.6% in drawing correct conclusions, 94% in providing complete recommendations, 89.2% in helpfulness, and 82.5% in referencing relevant literature upon instruction.",
+   "takeaways": "Using an LLM as an autonomous agent to orchestrate specialized domain-specific tools can effectively manage complex multimodal clinical workflows, potentially simplifying regulatory compliance by allowing individual validation of component tools.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4403885061",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "An open platform for building AI agents that acts as a generalist agent by writing code, using a command line, and browsing the web, featuring sandboxed execution, multi-agent coordination, and benchmark integration.",
+   "experimental_setup": "Evaluation over 15 challenging tasks including SWE-BENCH and WEBARENA. Baselines unstated, specific models unstated, N unstated.",
+   "results": "null",
+   "takeaways": "OpenHands provides a flexible, open-source infrastructure for developing and evaluating generalist AI software agents, supporting sandboxed execution and multi-agent coordination.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4389422760",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Language Agent Tree Search (LATS), a framework integrating Monte Carlo Tree Search (MCTS) with LLMs to unify reasoning, acting, and planning. It uses LM-powered value functions, self-reflection, and an environment for external feedback to guide exploration and decision-making.",
+   "experimental_setup": "Evaluated on HumanEval, WebShop, and other domains. Base models include GPT-4 and GPT-3.5. Compared against existing techniques and gradient-based fine-tuning baselines. Judged by task-specific metrics (pass@1, average score).",
+   "results": "LATS achieves 92.7% pass@1 on HumanEval with GPT-4. LATS achieves an average score of 75.9 on WebShop with GPT-3.5, comparable to gradient-based fine-tuning.",
+   "takeaways": "Integrating MCTS with LLMs for planning and reasoning allows agents to leverage external feedback and self-reflection, achieving state-of-the-art performance on decision-making tasks without gradient-based fine-tuning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4",
+    "GPT-3.5"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7124227718",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "An independent reproducible testbed that evaluates long-term memory frameworks (mem0, Graphiti, cognee) against RAG and full-context baselines on accuracy, latency, CPU, RAM, disk I/O, and network usage in a distributed multi-agent setting.",
+   "experimental_setup": "LoCoMo benchmark; 3 LTM frameworks (mem0, Graphiti, cognee) compared against RAG and full-context baselines; unconstrained and constrained network scenarios; base models unstated; judge unstated.",
+   "results": "mem0, RAG, and full-context achieved 77-81% accuracy; Graphiti and cognee achieved 55-56% accuracy. RAG had 8.4x lower TCO than mem0. Vector-based LTM incurred 4-5% latency penalty under edge-cloud constraints. Full-context underperformed mem0 despite providing entire conversation context.",
+   "takeaways": "Retrieval completeness, not context volume, determines long-term memory accuracy in LLM agents; RAG offers the best cost-accuracy trade-off compared to specialized LTM frameworks in distributed settings.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4414581167",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "CoopReflect, a multi-agent learning framework that uses trial and error and multi-agent debriefing to train LLM agents for natural language message generation and high-level decision-making, followed by distillation into a unified policy.",
+   "experimental_setup": "Evaluated in TalkingVehiclesGym. Baselines include LLM agents relying solely on chain-of-thought reasoning. Specific base models, number of instances, and judge metrics are unstated.",
+   "results": "CoopReflect produces more meaningful and human-understandable messages than baselines, enables stronger cooperation, achieves cross-scenario generalization, and substantially reduces decision-making latency.",
+   "takeaways": "Multi-agent learning with debriefing improves the coordination capabilities of LLM-based driving agents compared to chain-of-thought reasoning alone, and distillation can reduce latency while maintaining generalization.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7162760855",
+   "stratum": "frontier",
+   "context": "enterprise",
+   "mechanism": "Integration of LLM-based autonomous agents within RPA tools (UiPath, Power Automate, Automation Anywhere) and Camunda BPMS to automate complex human-interaction tasks and optimize business processes.",
+   "experimental_setup": "Practical evaluation of three RPA tools integrated with Camunda BPMS across three automation scenarios. Specific metrics, baselines, and number of instances are unstated.",
+   "results": "All tools contributed to increasing autonomous capacity and improving operational processes, with strengths in different characteristics. No specific quantitative metrics are provided.",
+   "takeaways": "Integrating LLM agents into existing RPA and BPMS stacks can enhance autonomous capability and operational efficiency, though different tools offer distinct strengths.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7154694279",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A closed-loop RAG framework with a 'Consult-Research-Synthesize' loop that uses semantic search over a vector store for historical RCA reports and falls back to a ReAct-based LLM agent to parse logs and generate new structured RCA reports.",
+   "experimental_setup": "12-month deployment on multi-cloud Kubernetes clusters; baseline unstated; N unstated; judged by accuracy rate and manual time reduction metrics.",
+   "results": "92% accuracy in identifying recurring issues; 65% reduction in manual investigation time.",
+   "takeaways": "A RAG-based agentic loop can automate root cause analysis and knowledge synthesis in cloud environments, significantly reducing manual investigation time.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7154257579",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "A decision support framework that uses real-time question identification to route queries: matched FAQs are answered instantly, while unmatched queries are reformulated and sent to a RAG model. It includes an LLM-agentic pipeline for mining FAQs from historical transcripts.",
+   "experimental_setup": "Deployed in Minerva CQ's human-agent assist platform. Baseline unstated, N unstated, specific metrics for cost reduction unstated.",
+   "results": "Delivers sub-2-second responses for matched queries, significantly reduces unnecessary RAG calls, and lowers operational costs.",
+   "takeaways": "Combining real-time FAQ matching with RAG routing can improve latency and reduce costs in contact center decision support compared to pure RAG.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7154580928",
+   "stratum": "typical",
+   "context": "academia",
+   "mechanism": "A multi-agent LLM system combining knowledge graphs and RAG where specialized agents handle intent mapping, multi-hop reasoning, and explainable synthesis for querying operational data.",
+   "experimental_setup": "Deployed at Fucino Space Centre using 40,000 historical maintenance tickets; specific benchmarks, baselines, and evaluation metrics are not stated in the abstract.",
+   "results": null,
+   "takeaways": "Multi-agent architectures can enhance transparency and operational reliability in aerospace ground operations by integrating LLMs with domain-specific knowledge graphs for troubleshooting.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

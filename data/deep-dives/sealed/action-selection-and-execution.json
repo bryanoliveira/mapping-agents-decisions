@@ -1,0 +1,19 @@
+{
+ "theme": "Action Selection and Execution",
+ "extractions": [
+  {
+   "id": "W4407029652",
+   "stratum": "seminal",
+   "context": "robotics-embodied",
+   "mechanism": "A modular architecture for Physical AI Agents comprising perception, cognition, and actuation blocks, and a design pattern called Physical Retrieval Augmented Generation (PH-RAG) that connects physical intelligence to industry-specific LLMs.",
+   "experimental_setup": "Case studies in autonomous vehicles, warehouse robotics, healthcare, and manufacturing; specific benchmarks, baselines, and quantitative metrics unstated.",
+   "results": null,
+   "takeaways": "Physical AI Agents extend vertical AI by integrating LLM-based cognition with physical actuation via a modular architecture and a PH-RAG pattern to enable real-time decision-making in physical environments.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

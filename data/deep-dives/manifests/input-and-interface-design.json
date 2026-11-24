@@ -1,0 +1,128 @@
+{
+ "theme": "Input and Interface Design",
+ "eligible_for_agreement": true,
+ "n_works": 1045,
+ "oa_pool": 430,
+ "works": [
+  {
+   "id": "W4411005431",
+   "title": "Biomni: A General-Purpose Biomedical AI Agent",
+   "date": "2025-06-02",
+   "cites": 112,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4411005431.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p01.L0001-0438.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p02.L0439-0832.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p03.L0833-1237.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p04.L1238-1407.txt"
+   ]
+  },
+  {
+   "id": "W4364384540",
+   "title": "OpenAGI: When LLM Meets Domain Experts",
+   "date": "2023-04-10",
+   "cites": 76,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4364384540.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p01.L0001-0433.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p02.L0434-0914.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p03.L0915-1464.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p04.L1465-2044.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p05.L2045-2092.txt"
+   ]
+  },
+  {
+   "id": "W4402671013",
+   "title": "CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges",
+   "date": "2024-01-01",
+   "cites": 76,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4402671013.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671013/W4402671013.p01.L0001-0348.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671013/W4402671013.p02.L0349-0711.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671013/W4402671013.p03.L0712-1028.txt"
+   ]
+  },
+  {
+   "id": "W7169581588",
+   "title": "From Messy Data to Actionable Insights: Benchmarking Agentic AI Frameworks Across Real-World SHM Data Scenarios",
+   "date": "2026-07-17",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7169581588.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7169581588/W7169581588.p01.L0001-0440.txt"
+   ]
+  },
+  {
+   "id": "W7204464530",
+   "title": "MCP-Driven Accessibility Tree Standardization for AI-Powered Screen Reader Agents",
+   "date": "2026-07-13",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7204464530.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7204464530/W7204464530.p01.L0001-0305.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7204464530/W7204464530.p02.L0306-0413.txt"
+   ]
+  },
+  {
+   "id": "W7167502501",
+   "title": "Comparing Prompting Strategies and Backbone Choices for LLM Agents on Tabular Credit-Card Fraud Detection: An Empirical Study",
+   "date": "2026-07-04",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7167502501.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7167502501/W7167502501.p01.L0001-0474.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7167502501/W7167502501.p02.L0475-0560.txt"
+   ]
+  },
+  {
+   "id": "W7154499518",
+   "title": "A LLM - Based Agent Workflow for Financial Decision Support Using Financial Databases",
+   "date": "2026-04-11",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7154499518.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7154499518/W7154499518.p01.L0001-0467.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7154499518/W7154499518.p02.L0468-0568.txt"
+   ]
+  },
+  {
+   "id": "W4411120300",
+   "title": "Self Knowledge-Tracing for Tool Use (SKT-Tool): Helping LLM Agents Understand Their Capabilities in Tool Use",
+   "date": "2025-01-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4411120300.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4411120300/W4411120300.p01.L0001-0435.txt"
+   ]
+  },
+  {
+   "id": "W7155722978",
+   "title": "Design and Implementation of Agentic AI Pipelines for Enterprise Decision-Making Architecture Patterns for Production Systems",
+   "date": "2026-04-27",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7155722978.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7155722978/W7155722978.p01.L0001-0524.txt"
+   ]
+  }
+ ]
+}

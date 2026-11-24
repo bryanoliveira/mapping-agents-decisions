@@ -1,0 +1,149 @@
+{
+ "theme": "Interpretability and Auditability",
+ "extractions": [
+  {
+   "id": "W4415199060",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Pre-Act: a multi-step execution plan with detailed reasoning that incrementally incorporates previous steps and tool outputs, refining the plan after each step execution. Includes fine-tuning of smaller models (Llama 3.1) using this approach.",
+   "experimental_setup": "Benchmark: Almita dataset (out-of-domain). Base models: DeepSeek-R1, OpenAI o1/o3 (mentioned as context), Llama 3.1 8B & 70B (fine-tuned), GPT-4 (comparison). Evaluation framework: two-level (turn-level and end-to-end). Turn-level results averaged across five models. Baseline: ReAct. Judge: unstated (metric names given: Action Recall, action accuracy, goal completion rate).",
+   "results": "Pre-Act outperforms ReAct by 70% in Action Recall on Almita (turn-level, averaged across five models). Fine-tuned Llama 3.1 70B outperforms GPT-4 by 69.5% in action accuracy (turn-level) and 28% in goal completion rate (end-to-end) on Almita.",
+   "takeaways": "Generating a multi-step execution plan with reasoning before and during action execution significantly improves agent performance over standard ReAct. Fine-tuning smaller models with this planning approach can match or exceed larger general-purpose models like GPT-4 on specific agentic tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Llama 3.1 8B",
+    "Llama 3.1 70B",
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4416018789",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent framework (CyteType) that generates competing hypotheses grounded in full expression data and study context, validates them against external databases, and performs iterative self-evaluation with self-generated confidence scores.",
+   "experimental_setup": "Comprehensive benchmarking against reference-based and LLM-based methods. Specific benchmark names, dataset sizes, base LLMs, and human evaluation details are unstated in the abstract.",
+   "results": "CyteType substantially outperforms reference-based and LLM-based methods. Self-generated confidence scores reliably identify trustworthy annotations. No specific numerical metrics are provided in the abstract.",
+   "takeaways": "A multi-agent architecture that combines hypothesis generation, external validation, and iterative self-evaluation can improve the accuracy and reliability of LLM-based cell type annotation compared to single-agent or reference-based approaches.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416457564",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM-based agent that uses an intermediate representation (IR) to abstract configuration rule complexity into structured formats, enabling the generation of detection rules from natural language descriptions.",
+   "experimental_setup": "Evaluation on textual similarity and execution success. Baseline models are compared against, but specific model names, dataset size, and ground truth details are not stated in the abstract.",
+   "results": "Outperforms baseline models by up to 107.4% in textual similarity to ground truths and achieves better detection accuracy in real-world execution tests.",
+   "takeaways": "Using an intermediate representation to structure the output space allows LLM agents to generate high-fidelity security rules from natural language, significantly reducing the burden on security engineers.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7170656258",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "A multi-agent framework (Language Model Council) where multiple specialized AI agents independently analyze a query, and a consensus-driven mechanism selects the final response. The system integrates Explainable AI (XAI) to provide confidence estimates and reasoning summaries for the final decision.",
+   "experimental_setup": "The abstract states 'Experimental evaluation' was performed comparing the proposed approach against 'traditional single-model systems'. Specific benchmarks, number of instances, base models, and judging criteria are not stated.",
+   "results": "The abstract claims the approach 'outperforms traditional single-model systems by improving response quality, reducing hallucinations, and increasing user trust'. No specific numerical metrics or statistical values are provided.",
+   "takeaways": "Combining multiple specialized LLM agents with a consensus mechanism and XAI integration can improve response quality, reduce hallucinations, and enhance user trust compared to single-model systems.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416591440",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "A real-time privacy auditing tool comprising four components: cross-LLM voting for policy formalization, Presidio-based runtime annotation of sensitive data, ontology/automata-based compliance checking, and a visualization interface for execution traces.",
+   "experimental_setup": "Evaluated on AI agents built with mainstream frameworks. Base models include Claude, Gemini, and DeepSeek. Specific benchmark, number of instances, and baseline comparisons are unstated.",
+   "results": "Demonstrated effectiveness in detecting and visualizing privacy policy violations. Found that many privacy policies lack explicit safeguards for highly sensitive data (e.g., SSNs) and that agents powered by Claude, Gemini, and DeepSeek do not refuse to process such data via third-party tools. AudAgent proactively blocks these operations.",
+   "takeaways": "Automated auditing tools can bridge the gap between stated privacy policies and runtime behavior in AI agents, revealing that many agents and policies fail to adequately protect highly sensitive data like SSNs.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [
+    "Claude",
+    "Gemini",
+    "DeepSeek"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7165865670",
+   "stratum": "frontier",
+   "context": "unstated",
+   "mechanism": "A novel IFC schema extension (IfcSboExtension) that enriches incremental IFC updates with contextual metadata capturing the 'why' (decision rationale) and 'how' (methodological provenance) of design changes, enabling an LLM agent to enhance interpretability.",
+   "experimental_setup": "Case study on building energy efficiency optimization. Specific benchmarks, number of instances, base LLM models, and baselines are unstated.",
+   "results": "The abstract states that the feasibility and value of the extension are demonstrated, but provides no specific quantitative metrics or performance numbers.",
+   "takeaways": "Extending IFC schemas with explicit 'why' and 'how' metadata allows LLM agents to better interpret and trace design changes in simulation-based optimization workflows.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7167630435",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A non-invasive instrumentation layer (node_hook.py) that intercepts agent outputs in a LangGraph-based multi-agent pipeline, computes keccak256 digests, and commits them to an append-only smart contract on an EVM-compatible blockchain to create a tamper-evident audit trail.",
+   "experimental_setup": "Five real-world CSV datasets; 50 controlled tamper experiments; base models unstated; compared against no specific baseline for analysis quality but compared conceptually to AutoGen/CrewAI for audit capabilities; report quality judged by independent reviewers.",
+   "results": "Average report-quality rating of 4.12/5.0; blockchain audit-trail overhead of 6.2% of total runtime; 100% detection rate of injected modifications across 50 tamper experiments; ~67,200 gas per action.",
+   "takeaways": "A non-invasive hook can provide a publicly verifiable, tamper-evident audit trail for LLM agent actions with a low runtime overhead (6.2%) and high detection reliability (100%).",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4417071387",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "A blockchain-enabled layered architecture for regulatory multi-agent collaboration featuring an agent layer, blockchain data layer, and regulatory application layer, with modules for behavior tracing/arbitration, dynamic reputation evaluation, and malicious behavior forecasting.",
+   "experimental_setup": "null",
+   "results": "null",
+   "takeaways": "Blockchain can provide a systematic foundation for trustworthy, resilient, and scalable regulatory mechanisms in large-scale LLM agent ecosystems by enabling automated accountability, trust assessment, and adversarial detection.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4392874047",
+   "stratum": "typical",
+   "context": "robotics-embodied",
+   "mechanism": "An architecture combining a blockchain-backed immutable 'black box' for agent action logging (accountability) and an LLM component that generates natural language explanations from that logged data.",
+   "experimental_setup": "Three navigation scenarios on ROS-based mobile robots. Evaluation includes accountability and explainability metrics. Baselines unstated, specific models unstated, N unstated.",
+   "results": "The abstract claims the approach demonstrates effectiveness in obtaining coherent, accurate, and understandable explanations from accountable robot action data, but provides no specific numerical metrics.",
+   "takeaways": "Blockchain can be used to provide tamper-proof accountability logs for autonomous agents, which can then serve as a structured context for LLMs to generate user-facing explanations.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

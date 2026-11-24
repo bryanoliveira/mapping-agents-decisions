@@ -1,0 +1,50 @@
+{
+ "level": "theme",
+ "threshold": 0.45,
+ "model": "all-MiniLM-L6-v2",
+ "groups": [
+  [
+   "Agent Control Flow and Orchestration",
+   "Agent Autonomy and Control",
+   "Agent Capability and Specialization"
+  ],
+  [
+   "Input and Interface Design",
+   "Input Interpretation and Intent Handling"
+  ],
+  [
+   "Deployment and Infrastructure",
+   "Model Adaptation and Deployment"
+  ]
+ ],
+ "singletons": [
+  "Memory and Context Management",
+  "Planning and Reasoning",
+  "Knowledge Integration and Representation",
+  "Safety, Security, and Compliance",
+  "Evaluation and Measurement",
+  "System Architecture and Configuration",
+  "Failure Handling and Recovery",
+  "Observability and Debugging",
+  "Learning and Adaptation",
+  "Model Training and Optimization",
+  "Model Selection and Routing",
+  "Human Oversight and Interaction",
+  "Output Validation and Safety",
+  "Resource Allocation and Efficiency",
+  "Action Selection and Execution",
+  "Interpretability and Auditability",
+  "Reliability and Hallucination Mitigation",
+  "Prompt Engineering and Management",
+  "Feedback and Self-Correction",
+  "Uncertainty and Error Management",
+  "Constraint Enforcement and Verification",
+  "Persona and Behavioral Modeling",
+  "Goal Specification and Alignment",
+  "Output Formatting and Integration",
+  "Simulation and Modeling",
+  "Long-Horizon Stability and Alignment",
+  "Domain-Specific Application Design",
+  "Environment and Task Definition"
+ ]
+}

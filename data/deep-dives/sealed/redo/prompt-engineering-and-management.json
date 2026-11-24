@@ -1,0 +1,21 @@
+{
+ "theme": "Prompt Engineering and Management",
+ "extractions": [
+  {
+   "id": "W4416968708",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "INSPO, a framework for instruction-policy co-evolution that integrates instruction optimization into the RL loop by maintaining a dynamic population of instruction candidates, attributing rewards to instructions, pruning low performers, and generating new instructions via on-policy reflection from a replay buffer.",
+   "experimental_setup": "Multi-turn retrieval and reasoning tasks; base models unstated; compared against strong baselines with static instructions; N unstated; judge unstated.",
+   "results": "INSPO substantially outperforms strong baselines relying on static instructions and achieves substantial performance gains with marginal computational overhead.",
+   "takeaways": "Treating instructions as a dynamic, evolving component of the RL loop rather than static inputs can improve agent performance by aligning instructions with the evolving policy.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

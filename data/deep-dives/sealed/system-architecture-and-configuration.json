@@ -1,0 +1,140 @@
+{
+ "theme": "System Architecture and Configuration",
+ "extractions": [
+  {
+   "id": "W4404641323",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent framework (LLM-RDF) with six specialized agents (Literature Scouter, Experiment Designer, Hardware Executor, Spectrum Analyzer, Separation Instructor, Result Interpreter) coordinated via a web application to automate end-to-end chemical synthesis tasks.",
+   "experimental_setup": "Evaluated on end-to-end synthesis development for copper/TEMPO catalyzed aerobic alcohol oxidation and validated on three distinct reactions (SNAr, photoredox C-C cross-coupling, heterogeneous photoelectrochemical). Baselines unstated, specific metrics unstated.",
+   "results": "Demonstrated capabilities in guiding end-to-end synthesis development including literature search, substrate screening, kinetics study, optimization, scale-up, and purification. Validated broader applicability on three distinct reaction types. Specific quantitative metrics not stated in abstract.",
+   "takeaways": "A multi-agent LLM framework can automate the full workflow of chemical synthesis development, from literature review to experimental execution and result interpretation, reducing the need for coding skills among chemists.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4364384540",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "An open-source platform (OpenAGI) that uses an LLM to select and execute external models, tools, or APIs for multi-step tasks, and includes a Reinforcement Learning from Task Feedback (RLTF) mechanism to improve the LLM based on task outcomes.",
+   "experimental_setup": "The abstract mentions a dual strategy using standard benchmark tasks and open-ended tasks, but specific benchmarks, base models, number of instances, and baselines are unstated.",
+   "results": null,
+   "takeaways": "Integrating LLMs with domain-specific expert models and using task feedback for reinforcement learning offers a promising approach for building self-improving AI agents towards AGI.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4384812233",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "A multi-agent framework (ChatDev) where specialized LLM agents collaborate via a 'chat chain' to guide communication content and 'communicative dehallucination' to guide communication style, unifying the development process through natural language dialogue.",
+   "experimental_setup": "Evaluation on software development tasks (design, coding, testing) is implied by the results, but specific benchmarks, number of instances, base models, and baselines are not stated in the abstract.",
+   "results": "Qualitative findings that natural language utilization is advantageous for system design and communicating in programming language is helpful for debugging.",
+   "takeaways": "Using a unified language-based communication protocol (chat chain) between specialized LLM agents can bridge fragmented software development phases, with specific linguistic modes (natural vs. programming language) being more effective for different stages like design vs. debugging.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7171468711",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent agentic framework using an LLM orchestrator with a formal ontology, ReAct decomposition, and LangChain to coordinate specialized agents for data ingestion, thermal simulation (ANSYS), and structural capacity calculation (CFire), augmented with RAG for domain knowledge.",
+   "experimental_setup": "Demonstrated on different reinforced concrete columns. Baselines unstated, specific number of test cases unstated, base LLM model unstated, metric for 'productivity improvement' unstated.",
+   "results": "The abstract states the system automates repetitive tasks and improves productivity, but provides no quantitative performance metrics, accuracy scores, or time-savings data.",
+   "takeaways": "LLM agents can orchestrate complex, multi-stage engineering workflows involving external simulation tools (ANSYS) and domain-specific calculation agents (CFire) by using ontologies and RAG to bridge natural language requests with formal engineering codes.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7170144439",
+   "stratum": "frontier",
+   "context": "robotics-embodied",
+   "mechanism": "An end-to-end pipeline integrating unsupervised point cloud segmentation (SemanticPatch), zero-shot labeling (SAMv2, CLIP), scene graph encoding, and an LLM-based agent that performs spatial reasoning, computes geometric transformations, and self-checks constraints.",
+   "experimental_setup": "Evaluated on three point clouds: a classroom (1.3M points), a construction site (4.4M points), and the Paris-Lille-3D benchmark. Base models include SAMv2 and CLIP for labeling; the specific LLM for the agent is not named. Compared against a human annotator for reconfiguration tasks.",
+   "results": "Segmentation scores 97\u201399% fitness and 92\u201399% F1. The LLM agent solves reconfiguration tasks in 1\u201310 minutes with a 100% constraint-satisfaction rate, outperforming a human annotator.",
+   "takeaways": "Integrating LLM-based agents with structured scene graphs allows for natural language-driven manipulation of 3D point clouds with high constraint satisfaction and efficiency compared to human annotators.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "SAMv2",
+    "CLIP"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7168203863",
+   "stratum": "frontier",
+   "context": "industry",
+   "mechanism": "A multi-agent LLM framework with three coordinated layers: (1) multimodal LLM agents for diagram parsing into a directed graph intermediate representation, (2) sequential specialized agents for simulation model synthesis (thermodynamics, objects, conditions), and (3) multi-level validation including an execution-and-correction loop.",
+   "experimental_setup": "Evaluated on four case studies of increasing complexity, including industrial-scale flowsheets with recycle loops. Base models unstated. Baselines unstated. Judging metric: structural fidelity (connection and stream consistency).",
+   "results": "Achieved near-complete recovery of process topology with connection consistency >= 0.93 and stream consistency >= 0.96. Performance degradation observed with increased diagram complexity and dense interconnections.",
+   "takeaways": "Decomposing the diagram-to-simulation workflow into specialized multi-agent tasks (parsing, synthesis, validation) with a formal intermediate representation improves scalability and robustness compared to monolithic LLM approaches, enabling automated generation of simulator-compatible models.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7131066418",
+   "stratum": "typical",
+   "context": "enterprise",
+   "mechanism": "An LLM agent using the Model Context Protocol (MCP) to automate multi-step diagnostics by generating database queries, aggregating telemetry, and generating root cause analysis reports, supported by Knowledge Bases (KBs) documenting schemas and operational patterns.",
+   "experimental_setup": "Production environment evaluation; specific benchmarks, N, base models, and baselines are unstated.",
+   "results": "Reduced incident investigation time, improved MTTR, and shift from manual to human-AI work; specific quantitative metrics are unstated.",
+   "takeaways": "Encasing expert knowledge in KBs and using MCP for context engineering enables LLM agents to automate complex distributed systems diagnostics, reducing cognitive overhead and knowledge concentration risks.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4413703364",
+   "stratum": "typical",
+   "context": "finance",
+   "mechanism": "A multi-agent system orchestrated via Model Context Protocol (MCP) that combines a logistic regression sentiment agent, an NER-based fact-checking agent, an LLM prompt-engineering consistency agent, and a relational triplet extraction agent, using a weighted aggregation method derived from misclassification rates.",
+   "experimental_setup": "Task: identifying verifiable market claims. Base models: Logistic Regression, LLM (specific model unstated), NER (specific model unstated). Baselines: Individual agents and traditional approaches. N: Unstated. Judge: Unstated.",
+   "results": "95.3% accuracy and 0.964 F1 score for the multi-agent ensemble. The weighted aggregation method outperformed algorithmic threshold optimization.",
+   "takeaways": "Orchestrating heterogeneous agents (ML, NLP, LLM) via MCP with a mathematically derived weighted aggregation can achieve high accuracy in financial claim verification, outperforming individual components and traditional methods.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416170128",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "A modular, agent-native automation framework built on n8n that integrates lightweight AI agents, a multi-agent coordination layer for task allocation and consensus, and a Retrieval-Augmented Generation (RAG) pipeline using a vector database and LLMs for context-aware decision-making.",
+   "experimental_setup": "Evaluation on an unspecified benchmark or task set; base LLMs unstated; number of instances/episodes unstated; comparison baselines unstated; judging method unstated.",
+   "results": "Retrieval accuracy of 86.5%, decision correctness up to 67%, and latency under 0.36 seconds. Throughput, adaptability, and reliability improved with increased agent count and task rates.",
+   "takeaways": "Integrating RAG and multi-agent coordination within a workflow automation tool like n8n can enable scalable, low-latency intelligent automation with robust fault recovery.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

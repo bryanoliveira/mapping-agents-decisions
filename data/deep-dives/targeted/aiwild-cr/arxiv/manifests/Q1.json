@@ -1,0 +1,502 @@
+{
+ "question": "Q1",
+ "title": "Is what the map calls *settled* measured or asserted?",
+ "decisions": [
+  "D-0434",
+  "D-0522",
+  "D-0540",
+  "D-0536",
+  "D-0533",
+  "D-0502",
+  "D-0575"
+ ],
+ "mode": "all",
+ "source": "arXiv preprints of carrying works the frozen census could not read",
+ "n_remaining": 50,
+ "n_arxiv": 22,
+ "n_readable": 22,
+ "unreadable": [],
+ "works": [
+  {
+   "id": "W4415540040",
+   "title": "Manipulating Multimodal Agents via Cross-Modal Prompt Injection",
+   "date": "2025-10-25",
+   "cites": 6,
+   "type": "conference-paper",
+   "words": 9359,
+   "arxiv_id": "2504.14348v4",
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W4415540040.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4415540040/W4415540040.p01.L0001-0352.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4415540040/W4415540040.p02.L0353-0691.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4415540040/W4415540040.p03.L0692-0958.txt"
+   ]
+  },
+  {
+   "id": "W7138189915",
+   "title": "MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers",
+   "date": "2026-03-14",
+   "cites": 6,
+   "type": "conference-paper",
+   "words": 6297,
+   "arxiv_id": "2508.14925v2",
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7138189915.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7138189915/W7138189915.p01.L0001-0321.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7138189915/W7138189915.p02.L0322-0529.txt"
+   ]
+  },
+  {
+   "id": "W7140312607",
+   "title": "Attacking LLMs and AI Agents: Advertisement Embedding Attacks Against Large Language Models",
+   "date": "2025-11-02",
+   "cites": 1,
+   "type": "conference-paper",
+   "words": 5197,
+   "arxiv_id": "2508.17674v2",
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7140312607.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140312607/W7140312607.p01.L0001-0311.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140312607/W7140312607.p02.L0312-0394.txt"
+   ]
+  },
+  {
+   "id": "W7130575428",
+   "title": "Evaluating Multi-Agent Defences Against Jailbreaking Attacks on Large Language Models",
+   "date": "2025-11-25",
+   "cites": 0,
+   "type": "conference-paper",
+   "words": 13210,
+   "arxiv_id": "2506.23576v1",
+   "decisions": [
+    [
+     "D-0522",
+     "What is the primary unit of analysis for safety enforcement in agentic systems?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7130575428.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7130575428/W7130575428.p01.L0001-0392.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7130575428/W7130575428.p02.L0393-0837.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7130575428/W7130575428.p03.L0838-1175.txt"
+   ]
+  },
+  {
+   "id": "W7130727638",
+   "title": "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+   "date": "2026-02-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 12045,
+   "arxiv_id": "2602.16943v1",
+   "decisions": [
+    [
+     "D-0522",
+     "What is the primary unit of analysis for safety enforcement in agentic systems?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7130727638.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7130727638/W7130727638.p01.L0001-0476.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7130727638/W7130727638.p02.L0477-1008.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7130727638/W7130727638.p03.L1009-1391.txt"
+   ]
+  },
+  {
+   "id": "W7131876815",
+   "title": "Training Agents to Self-Report Misbehavior",
+   "date": "2026-02-25",
+   "cites": 0,
+   "type": "preprint",
+   "words": 44509,
+   "arxiv_id": "2602.22303v1",
+   "decisions": [
+    [
+     "D-0522",
+     "What is the primary unit of analysis for safety enforcement in agentic systems?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7131876815.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p01.L0001-0418.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p02.L0419-0823.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p03.L0824-1264.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p04.L1265-1743.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p05.L1744-2237.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p06.L2238-2637.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p07.L2638-3181.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p08.L3182-3644.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p09.L3645-4333.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p10.L4334-5011.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p11.L5012-5534.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131876815/W7131876815.p12.L5535-5610.txt"
+   ]
+  },
+  {
+   "id": "W7133293391",
+   "title": "Jailbreaking Embodied LLMs via Action-level Manipulation",
+   "date": "2026-03-02",
+   "cites": 0,
+   "type": "preprint",
+   "words": 13131,
+   "arxiv_id": "2603.01414v1",
+   "decisions": [
+    [
+     "D-0522",
+     "What is the primary unit of analysis for safety enforcement in agentic systems?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7133293391.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133293391/W7133293391.p01.L0001-0285.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133293391/W7133293391.p02.L0286-0599.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133293391/W7133293391.p03.L0600-0911.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133293391/W7133293391.p04.L0912-1149.txt"
+   ]
+  },
+  {
+   "id": "W7139078043",
+   "title": "Towards Reliable Local Security Agents: Verifiable Post-Training for Linux Privilege Escalation",
+   "date": "2026-03-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 12683,
+   "arxiv_id": "2603.17673v3",
+   "decisions": [
+    [
+     "D-0434",
+     "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7139078043.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139078043/W7139078043.p01.L0001-0306.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139078043/W7139078043.p02.L0307-0597.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139078043/W7139078043.p03.L0598-0890.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139078043/W7139078043.p04.L0891-1046.txt"
+   ]
+  },
+  {
+   "id": "W7140970343",
+   "title": "Supervising Ralph Wiggum: Exploring a Metacognitive Co-Regulation Agentic AI Loop for Engineering Design",
+   "date": "2026-03-25",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9360,
+   "arxiv_id": "2603.24768v2",
+   "decisions": [
+    [
+     "D-0575",
+     "How should safety and risk be managed for tool-using or autonomous agents?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7140970343.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140970343/W7140970343.p01.L0001-0618.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140970343/W7140970343.p02.L0619-1119.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7140970343/W7140970343.p03.L1120-1245.txt"
+   ]
+  },
+  {
+   "id": "W7141461550",
+   "title": "SEVerA: Verified Synthesis of Self-Evolving Agents",
+   "date": "2026-03-26",
+   "cites": 0,
+   "type": "preprint",
+   "words": 31203,
+   "arxiv_id": "2603.25111v3",
+   "decisions": [
+    [
+     "D-0575",
+     "How should safety and risk be managed for tool-using or autonomous agents?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7141461550.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7141461550/W7141461550.p01.L0001-0404.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7141461550/W7141461550.p02.L0405-0826.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7141461550/W7141461550.p03.L0827-1252.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7141461550/W7141461550.p04.L1253-1698.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7141461550/W7141461550.p05.L1699-2285.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7141461550/W7141461550.p06.L2286-2863.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7141461550/W7141461550.p07.L2864-3025.txt"
+   ]
+  },
+  {
+   "id": "W7160900317",
+   "title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
+   "date": "2026-05-11",
+   "cites": 0,
+   "type": "preprint",
+   "words": 16372,
+   "arxiv_id": "2605.10779v2",
+   "decisions": [
+    [
+     "D-0522",
+     "What is the primary unit of analysis for safety enforcement in agentic systems?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7160900317.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160900317/W7160900317.p01.L0001-0385.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160900317/W7160900317.p02.L0386-0702.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160900317/W7160900317.p03.L0703-1177.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160900317/W7160900317.p04.L1178-1604.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160900317/W7160900317.p05.L1605-1962.txt"
+   ]
+  },
+  {
+   "id": "W7161682596",
+   "title": "Prompts Don't Protect: Architectural Enforcement via MCP Proxy for LLM Tool Access Control",
+   "date": "2026-05-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 3984,
+   "arxiv_id": "2605.18414v3",
+   "decisions": [
+    [
+     "D-0502",
+     "Where is the security policy enforced to prevent unauthorized tool execution?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7161682596.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161682596/W7161682596.p01.L0001-0352.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161682596/W7161682596.p02.L0353-0438.txt"
+   ]
+  },
+  {
+   "id": "W7170148714",
+   "title": "NEXUS: Structured Runtime Safety for Tool-Using LLM Agents",
+   "date": "2026-05-25",
+   "cites": 0,
+   "type": "preprint",
+   "words": 14678,
+   "arxiv_id": "2607.19356v1",
+   "decisions": [
+    [
+     "D-0575",
+     "How should safety and risk be managed for tool-using or autonomous agents?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7170148714.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7170148714/W7170148714.p01.L0001-0394.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7170148714/W7170148714.p02.L0395-0838.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7170148714/W7170148714.p03.L0839-1198.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7170148714/W7170148714.p04.L1199-1687.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7170148714/W7170148714.p05.L1688-1775.txt"
+   ]
+  },
+  {
+   "id": "W7163219506",
+   "title": "AgentRedBench: Dynamic Redteaming and Integration-Aware Defense for LLM Agents over SaaS Integrations",
+   "date": "2026-06-01",
+   "cites": 0,
+   "type": "preprint",
+   "words": 12649,
+   "arxiv_id": "2606.02240v3",
+   "decisions": [
+    [
+     "D-0533",
+     "How should defense layers be combined?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7163219506.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p01.L0001-0336.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p02.L0337-0707.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p03.L0708-1097.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163219506/W7163219506.p04.L1098-1299.txt"
+   ]
+  },
+  {
+   "id": "W7163148069",
+   "title": "SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning",
+   "date": "2026-06-01",
+   "cites": 0,
+   "type": "preprint",
+   "words": 14157,
+   "arxiv_id": "2606.01991v1",
+   "decisions": [
+    [
+     "D-0502",
+     "Where is the security policy enforced to prevent unauthorized tool execution?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7163148069.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163148069/W7163148069.p01.L0001-0353.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163148069/W7163148069.p02.L0354-0654.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163148069/W7163148069.p03.L0655-1052.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163148069/W7163148069.p04.L1053-1546.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7163148069/W7163148069.p05.L1547-1565.txt"
+   ]
+  },
+  {
+   "id": "W7164877522",
+   "title": "Defending against Adaptive Prompt Injection Attacks via Reasoning-enabled Task Alignment",
+   "date": "2026-06-13",
+   "cites": 0,
+   "type": "preprint",
+   "words": 18108,
+   "arxiv_id": "2606.15441v1",
+   "decisions": [
+    [
+     "D-0536",
+     "How should the system enforce security boundaries to prevent unauthorized actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7164877522.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164877522/W7164877522.p01.L0001-0283.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164877522/W7164877522.p02.L0284-0630.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164877522/W7164877522.p03.L0631-0898.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164877522/W7164877522.p04.L0899-1162.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164877522/W7164877522.p05.L1163-1544.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164877522/W7164877522.p06.L1545-1865.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164877522/W7164877522.p07.L1866-1880.txt"
+   ]
+  },
+  {
+   "id": "W7171522810",
+   "title": "Decentralized Granular Access Control for Agentic AI Systems in Critical Infrastructure",
+   "date": "2026-06-14",
+   "cites": 0,
+   "type": "preprint",
+   "words": 3751,
+   "arxiv_id": "2607.22611v1",
+   "decisions": [
+    [
+     "D-0434",
+     "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7171522810.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171522810/W7171522810.p01.L0001-0308.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171522810/W7171522810.p02.L0309-0459.txt"
+   ]
+  },
+  {
+   "id": "W7164991756",
+   "title": "PARSE: Provenance-Aware Retrieval Sanitization for Professional Domain LLM Agents",
+   "date": "2026-06-16",
+   "cites": 0,
+   "type": "preprint",
+   "words": 5595,
+   "arxiv_id": "2606.17467v3",
+   "decisions": [
+    [
+     "D-0536",
+     "How should the system enforce security boundaries to prevent unauthorized actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7164991756.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164991756/W7164991756.p01.L0001-0370.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164991756/W7164991756.p02.L0371-0587.txt"
+   ]
+  },
+  {
+   "id": "W7165363951",
+   "title": "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
+   "date": "2026-06-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 10061,
+   "arxiv_id": "2606.20023v2",
+   "decisions": [
+    [
+     "D-0434",
+     "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7165363951.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165363951/W7165363951.p01.L0001-0371.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165363951/W7165363951.p02.L0372-0753.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165363951/W7165363951.p03.L0754-1238.txt"
+   ]
+  },
+  {
+   "id": "W7165673943",
+   "title": "AgenticOS: An Intent-Oriented Secure Operating System Architecture for Autonomous AI Agents",
+   "date": "2026-06-19",
+   "cites": 0,
+   "type": "preprint",
+   "words": 6745,
+   "arxiv_id": "2606.21129v1",
+   "decisions": [
+    [
+     "D-0536",
+     "How should the system enforce security boundaries to prevent unauthorized actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7165673943.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165673943/W7165673943.p01.L0001-0328.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165673943/W7165673943.p02.L0329-0625.txt"
+   ]
+  },
+  {
+   "id": "W7166194161",
+   "title": "Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents",
+   "date": "2026-06-25",
+   "cites": 0,
+   "type": "preprint",
+   "words": 7616,
+   "arxiv_id": "2606.26479v1",
+   "decisions": [
+    [
+     "D-0536",
+     "How should the system enforce security boundaries to prevent unauthorized actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7166194161.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166194161/W7166194161.p01.L0001-0350.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166194161/W7166194161.p02.L0351-0725.txt"
+   ]
+  },
+  {
+   "id": "W7166737382",
+   "title": "Why Trust Your Agent? Empirical Security Gains from TRiSM-Guided Agentic Workflows in Healthcare",
+   "date": "2026-06-27",
+   "cites": 0,
+   "type": "preprint",
+   "words": 11565,
+   "arxiv_id": "2606.28666v2",
+   "decisions": [
+    [
+     "D-0434",
+     "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7166737382.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166737382/W7166737382.p01.L0001-0434.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166737382/W7166737382.p02.L0435-0876.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166737382/W7166737382.p03.L0877-1082.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "theme": "Uncertainty and Error Management",
+ "extractions": [
+  {
+   "id": "W4399198544",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Integration of Graph Neural Networks (GNNs) with LLMs to handle task planning as a graph navigation problem, leveraging GNNs to overcome the theoretical biases of LLM attention and auto-regressive loss in graph decision-making.",
+   "experimental_setup": "Experiments on task planning benchmarks involving task graphs of varying sizes. Baselines are 'existing solutions' (unstated). Base LLMs are not named. N is unstated. Judging method is unstated.",
+   "results": "GNN-based methods surpass existing solutions without training. Minimal training further enhances performance. Performance gain increases with larger task graph size.",
+   "takeaways": "Integrating GNNs with LLMs can improve task planning performance, particularly on larger task graphs, by addressing inherent LLM biases in graph navigation.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4399399983",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM-assisted AI-agent framework that integrates a Conditional Value at Risk (CVaR)-based deep reinforcement learning (DRL) model with conditional hybrid decision-making and self-reflection mechanisms to mitigate LLM hallucinations and improve strategy reliability in uncertain scenarios.",
+   "experimental_setup": "BESS bidding in the FCAS market; compared against baseline methods; specific benchmarks, number of instances, and base LLM/DRL models are unstated.",
+   "results": "The proposed framework demonstrates higher bidding profitability compared to baseline methods by mitigating profit loss caused by uncertainties.",
+   "takeaways": "Integrating LLMs with DRL via hybrid decision-making and self-reflection can enhance the robustness and interpretability of bidding strategies in complex, uncertain market environments.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4404784209",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "The ATHENA framework uses verbal contrastive learning, providing past safe and unsafe trajectories as in-context examples, combined with an interaction-level critiquing mechanism to guide the agent to prevent risky actions at each step.",
+   "experimental_setup": "A curated benchmark of 180 scenarios across 80 toolkits in 8 categories. Evaluated with both closed- and open-source LLMs. Baselines and specific model names are unstated.",
+   "results": "The abstract states that verbal contrastive learning and interaction-level critiquing improve the safety rate significantly, but provides no specific numerical metrics.",
+   "takeaways": "Incorporating verbal contrastive learning with past trajectories and step-by-step critiquing mechanisms significantly improves the safety performance of LLM-based agents.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7166815286",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A dual-level uncertainty-driven framework featuring a Task Uncertainty-Driven Adaptive Planning Mechanism for mode selection and an Action Uncertainty-Driven MCTS Reasoning Mechanism using a Confidence-induced Action Uncertainty (ConActU) strategy to quantify aleatoric and epistemic uncertainty.",
+   "experimental_setup": "Evaluated on WebArena and WebVoyager benchmarks. Compared against state-of-the-art baselines. Specific base models, number of instances, and judging metrics are not stated in the abstract.",
+   "results": "The abstract states that WebUncertainty achieves superior performance compared to state-of-the-art baselines but provides no specific numerical metrics.",
+   "takeaways": "Incorporating explicit quantification of both aleatoric and epistemic uncertainty into both the planning (mode selection) and reasoning (MCTS search) stages improves the robustness and performance of autonomous web agents on complex, long-horizon tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416056110",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A probabilistic intent modeling framework that maintains a belief distribution over a partner's latent intentions, initialized from contextual priors and updated via likelihood estimation after each utterance to ground the dialogue policy.",
+   "experimental_setup": "SOTOPIA-All and SOTOPIA-Hard environments. Base model: Qwen2.5-7B. Compared against a Qwen2.5-7B baseline and an oracle agent with direct intention observation. N unstated, judge unstated.",
+   "results": "Increases Overall score by 9.0% on SOTOPIA-All and 4.1% on SOTOPIA-Hard compared with the Qwen2.5-7B baseline. Slightly surpasses an oracle agent that directly observes partner intentions.",
+   "takeaways": "Probabilistic intent modeling can improve the performance of socially intelligent LLM agents in multi-turn dialogue by providing adaptive contextual grounding under uncertainty.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Qwen2.5-7B"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4416050519",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A formal framework (OU-AGs) representing human preferences as a dynamically updated distribution over discrete natural-language goals, operationalized by GOOD, an online method that extracts and ranks candidate goals during interaction using LLM-simulated users for probabilistic inference.",
+   "experimental_setup": "Evaluated in grocery shopping, AI2-THOR, and coding domains. Baselines without explicit goal tracking were compared. Specific N, base models, and metric definitions are unstated.",
+   "results": "GOOD produces semantically coherent goal representations and improves alignment with user intent across the three domains compared to baselines without explicit goal tracking. No specific numerical metrics are provided in the abstract.",
+   "takeaways": "Representing user preferences as a dynamic distribution over natural-language goals allows for interpretable, uncertainty-aware alignment in open-ended dialogue without requiring large offline datasets.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4394867659",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "An evaluation framework that decomposes probabilistic behavioral simulation into two aspects: sequence simulation with known probability distributions and sequence simulation with unknown probability distributions, to test the capacity of LLM agents to comprehend and sample from these distributions.",
+   "experimental_setup": "The abstract describes an analysis of LLM agents on sequence simulation tasks with known and unknown probability distributions. It mentions integrating coding tools as a comparison condition. Specific base models, number of instances, and baseline systems are not stated.",
+   "results": "The analysis indicates that LLM agents can understand probabilities but struggle with probability sampling. Integrating coding tools improves sampling precision to some extent, but the precision remains insufficient to effectively simulate human behavior as agents.",
+   "takeaways": "LLM agents possess an understanding of probability concepts but lack the precision to perform reliable probabilistic sampling, a limitation that persists even with coding tool assistance and hinders their use for accurate behavioral simulation.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4403966788",
+   "stratum": "typical",
+   "context": "robotics-embodied",
+   "mechanism": "A unified computational model (UNMuTe) comprising a GPT-2-based multimodal dialogue model (generating questions from current images and answers from future images) and a VLN navigator that predicts actions or triggers the dialogue model to seek help from an oracle.",
+   "experimental_setup": "Benchmarks: Cooperative Vision and Dialogue Navigation (CVDN) and Navigation from Dialogue History (NDH). Base model: GPT-2. Baselines: unstated. N: unstated. Judging: unstated.",
+   "results": "Achieves state-of-the-art performance on CVDN and NDH tasks.",
+   "takeaways": "Unifying navigation and dialogue generation allows an agent to actively query an oracle for directions when uncertain, improving navigation performance in dialogue-based VLN benchmarks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-2"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416032590",
+   "stratum": "typical",
+   "context": "robotics-embodied",
+   "mechanism": "A decentralized multi-agent LLM actor-critic framework where parallel LLM actors generate control signals and a two-tier verification process (global and individual critics) with entropy-based score fusion handles verification and re-querying.",
+   "experimental_setup": "Evaluation on multi-robot social navigation scenarios; specific benchmarks, number of instances, base LLMs, and comparison baselines are unstated in the abstract.",
+   "results": "The abstract states that the framework yields socially compliant behaviors and strong adaptability across diverse multi-robot scenarios, but no specific quantitative metrics are provided.",
+   "takeaways": "Decentralizing LLM actors with a hierarchical critic structure and entropy-based fusion can improve robustness and coordination in multi-robot navigation tasks.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

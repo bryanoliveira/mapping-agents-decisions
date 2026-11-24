@@ -1,0 +1,22 @@
+{
+ "generated_by": "python3 search/facts.py --write",
+ "purpose": "the counts behind process facts F-707..F-712 and F-730..F-733: the authors' operating record (standing rules and review seat reports) is not distributed, so a copy of this repository recomputes those facts from this file",
+ "standing_rules": {
+  "interventions": 31,
+  "rules": 28
+ },
+ "reviews": {
+  "full_manuscript": {
+   "rounds": 3,
+   "seats": 24,
+   "models": 5,
+   "blockers": 27
+  },
+  "this_paper": {
+   "rounds": 3,
+   "seats": 24,
+   "models": 5,
+   "blockers": 30
+  }
+ }
+}

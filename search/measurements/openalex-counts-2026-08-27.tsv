@@ -1,0 +1,94 @@
+id	dps	count	facet	note
+ANCHOR	-	30493		re-verification
+ANCHOR-PRECISION	-	0	(anchor) AND NOT (LLM OR ...)	precision test
+T1-03a	DP-03	307	"tool schema" OR "function calling" OR "tool description" OR "tool specification"	
+T1-03b	DP-03	257	"structured output" OR "constrained decoding" OR "JSON schema" OR "grammar-constrained"	
+T1-03c	DP-03,DP-25	1036	"Model Context Protocol" OR "tool registry" OR "tool discovery"	
+T1-04a	DP-04	307	"task decomposition" OR "subgoal" OR "hierarchical planning"	
+T1-04b	DP-04	44	PDDL OR "classical planner" OR "symbolic planner" OR "plan validation"	
+T1-04c	DP-04	67	"tree of thoughts" OR "plan search" OR "deliberate reasoning" OR "chain-of-thought planning"	
+T1-07a	DP-07	738	"long-term memory" OR "episodic memory" OR "memory architecture"	
+T1-07b	DP-07	210	"procedural memory" OR "skill library" OR "workflow memory" OR "experience reuse"	
+T1-07c	DP-07	130	"memory hierarchy" OR "knowledge graph memory" OR "memory consolidation"	
+T1-11a	DP-11	1703	"retrieval-augmented generation" AND (retrieval OR corpus)	
+T1-11b	DP-11	90	"iterative retrieval" OR "adaptive retrieval" OR "self-reflective retrieval" OR "query reformulation"	
+T1-11c	DP-11	177	"citation" AND (attribution OR verifiability OR provenance)	
+T1-12a	DP-12	961	"prompt injection"	
+T1-12b	DP-12	325	"jailbreak" OR "adversarial prompt" OR "instruction hierarchy"	
+T1-12c	DP-12	232	"input sanitization" OR "defense" AND (detector OR filtering OR screening)	
+T1-15a	DP-15	318	"least privilege" OR "access control" OR "authorization policy"	
+T1-15b	DP-15	69	"capability token" OR macaroon OR "capability-based" OR "delegation chain"	
+T1-15c	DP-15	78	"permission" AND (scope OR grant OR revocation)	
+T1-16a	DP-16	97	"agent identity" OR "workload identity" OR "identity management"	
+T1-16b	DP-16	171	"token exchange" OR OAuth OR "attestation" OR "public key infrastructure"	
+T1-19a	DP-19	171	saga OR "compensating transaction" OR "compensating action" OR rollback	
+T1-19b	DP-19	457	"durable execution" OR "workflow engine" OR checkpoint OR "crash recovery"	
+T1-19c	DP-19	38	idempotent OR "exactly-once" OR "at-least-once" OR "retry semantics"	
+T1-21a	DP-21	1113	provenance OR lineage OR "audit trail"	
+T1-21b	DP-21	3253	"distributed tracing" OR observability OR telemetry OR "span"	
+T1-23a	DP-23	308	"multi-agent debate" OR "self-consistency" OR "majority voting"	
+T1-23b	DP-23	168	"ensemble" AND (accuracy OR performance OR cost)	
+T1-24a	DP-24	847	topology OR blackboard OR "contract net" OR "communication structure"	
+T1-24b	DP-24	643	"role assignment" OR "team formation" OR "coalition formation" OR "agent orchestration"	
+T1-25a	DP-25	1027	"agent communication" OR "agent-to-agent" OR "interoperability protocol"	
+T1-25b	DP-25	22	"speech act" OR KQML OR FIPA OR "agent communication language"	
+T1-30a	DP-30	1995	benchmark AND (environment OR sandbox OR simulator)	
+T1-30b	DP-30	247	"web agent" OR "computer use" OR "GUI agent" OR "operating system agent"	
+T1-30c	DP-30	129	"safety benchmark" OR "harmful behavior" OR "risk evaluation"	
+T1-31a	DP-31	629	"LLM-as-a-judge" OR "LLM judge" OR "model-based evaluation" OR "automatic evaluation"	
+T1-31b	DP-31	46	"evaluator bias" OR "position bias" OR "inter-annotator agreement" OR "human agreement"	
+T1-35a	DP-35	450	productivity OR "task completion time" OR "developer experience"	
+T1-35b	DP-35	68	deskilling OR "skill retention" OR "randomized controlled trial" OR "field experiment"	
+T1-37a	DP-37	595	incident OR outage OR "root cause analysis" OR postmortem	
+T1-37b	DP-37	3048	AIOps OR "on-call" OR "site reliability" OR "alert triage"	
+T1-38a	DP-38	2383	governance OR "AI Act" OR "regulatory compliance" OR "conformity assessment"	
+T1-38b	DP-38	30	"post-market monitoring" OR "incident reporting" OR "transparency report" OR "algorithmic audit"	
+ANCHOR-UNCAPPED	-	30678	(anchor)	no to_publication_date cap
+T1-21b-v2	DP-21	246	("distributed tracing" OR observability OR telemetry) AND (span OR instrumentation OR causal)	retuned
+T1-37b-v2	DP-37	95	AIOps OR "site reliability engineering" OR "on-call engineer" OR "alert fatigue" OR "incident triage"	retuned
+T1-38a-v2	DP-38	419	"AI Act" OR "regulatory compliance" OR "conformity assessment" OR "risk management framework"	retuned
+T1-04b-v2	DP-04	124	PDDL OR "classical planner" OR "symbolic planner" OR "plan validation" OR "automated planning" OR "tree of thoughts" OR "plan search" OR "hierarchical task network"	retuned
+T1-11b-v2	DP-11	110	"iterative retrieval" OR "adaptive retrieval" OR "self-reflective retrieval" OR "query reformulation" OR "multi-hop retrieval" OR "retrieval decision"	retuned
+T1-15b-v2	DP-15	188	"capability token" OR macaroon OR "capability-based" OR "delegation chain" OR "privilege escalation" OR revocation OR "permission scope"	retuned
+T1-16a-v2	DP-16	96	"agent identity" OR "workload identity" OR "identity and access management" OR "service identity" OR "credential delegation"	retuned
+T1-19c-v2	DP-19	41	idempotent OR "exactly-once" OR "at-least-once" OR "retry semantics" OR "duplicate suppression" OR "transaction boundary" OR "atomic commit"	retuned
+T1-25b-v2	DP-25	37	"speech act" OR KQML OR FIPA OR "agent communication language" OR "message semantics" OR "protocol conformance" OR "protocol security"	retuned
+T1-31b-v2	DP-31	60	"evaluator bias" OR "position bias" OR "self-preference" OR "verbosity bias" OR "annotator agreement" OR "evaluation validity" OR "judge reliability"	retuned
+T1-35b-v2	DP-35	288	deskilling OR "skill retention" OR "randomized controlled trial" OR "field experiment" OR "controlled experiment" OR "skill degradation" OR "automation complacency"	retuned
+T1-38b-v2	DP-38	868	"post-market monitoring" OR "incident reporting" OR "transparency report" OR "algorithmic audit" OR "post-deployment monitoring" OR "incident database" OR accountability	retuned
+T1-16a-v3	DP-16	472	"agent identity" OR "workload identity" OR "identity and access management" OR "service identity" OR "credential delegation" OR authentication OR "trust establishment"	retuned pass 3
+T1-19c-v3	DP-19	161	idempotent OR "exactly-once" OR "at-least-once" OR "retry semantics" OR "duplicate suppression" OR "transaction boundary" OR "atomic commit" OR "fault tolerance" OR "failure recovery" OR "state consistency"	retuned pass 3
+T1-25b-v3	DP-25	129	"speech act" OR KQML OR FIPA OR "agent communication language" OR "message semantics" OR "protocol conformance" OR "protocol security" OR "message passing" OR "negotiation protocol" OR "semantic interoperability"	retuned pass 3
+T1-31b-v3	DP-31	220	"evaluator bias" OR "position bias" OR "self-preference" OR "verbosity bias" OR "annotator agreement" OR "evaluation validity" OR "judge reliability" OR "reward model" OR "preference judgment" OR "evaluation bias"	retuned pass 3
+T1-37b-v3	DP-37	87	AIOps OR "site reliability" OR "on-call" OR "alert fatigue" OR "incident triage" OR "anomaly detection" AND (operations OR service OR cloud)	retuned pass 3
+T1-37b-v4	DP-37	2124	(AIOps OR "site reliability" OR "on-call" OR "alert fatigue" OR "incident triage" OR "anomaly detection" OR "log analysis" OR "fault localization") AND (operations OR service OR cloud OR system)	retuned pass 4
+T1-12c-v4	DP-12	653	"input sanitization" OR "content filtering" OR "injection detection" OR "guardrail" OR "safety filter"	retuned pass 4
+T1-11a-v4	DP-11	1845	"retrieval-augmented generation" OR "retrieval augmentation" OR "knowledge retrieval"	retuned pass 4
+T1-37b-v5	DP-37	3143	AIOps OR "site reliability" OR "on-call" OR "alert fatigue" OR "incident triage" OR "log analysis" OR "fault localization" OR "service dependency" OR "runbook" OR "operational readiness"	retuned pass 5
+T1-37b-v6	DP-37	3171	AIOps OR "site reliability" OR "on-call" OR "alert fatigue" OR "incident triage" OR runbook OR "service dependency" OR "operational readiness" OR "escalation policy" OR "incident response"	retuned pass 6
+T1-37b-A	DP-37	3063	AIOps OR "site reliability" OR "on-call" OR "alert fatigue" OR "incident triage"	bisect
+T1-37b-B	DP-37	92	"log analysis" OR "fault localization" OR "service dependency" OR runbook OR "operational readiness"	bisect
+T1-37b-A1	DP-37	46	AIOps	term isolation
+T1-37b-A2	DP-37	20	"site reliability"	term isolation
+T1-37b-A3	DP-37	2981	"on-call"	term isolation
+T1-37b-A4	DP-37	29	"alert fatigue"	term isolation
+T1-37b-A5	DP-37	7	"incident triage"	term isolation
+T1-37b-v7	DP-37	197	AIOps OR "site reliability" OR "alert fatigue" OR "incident triage" OR "log analysis" OR "fault localization" OR "service dependency" OR runbook OR "operational readiness" OR "change management"	on-call removed (tokenizes to on AND call, 2,981)
+T1-15c-v2	DP-15	194	"permission" AND (scope OR grant OR revocation OR consent OR audit OR enforcement)	widened
+T1-04c-v2	DP-04	1439	"behavior tree" OR "belief-desire-intention" OR "finite state machine" OR "workflow graph" OR "control flow" OR "plan representation" OR "agent architecture"	redirected: authored-control-structure alternative, no overlap with T1-04b
+T1-04b		124	(PDDL OR "classical planner" OR "symbolic planner" OR "plan validation" OR "automated planning" OR "tree of thoughts" OR "plan search" OR "hierarchical task network")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-04c		1439	("behavior tree" OR "belief-desire-intention" OR "finite state machine" OR "workflow graph" OR "control flow" OR "plan representation" OR "agent architecture")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-11a		1845	("retrieval-augmented generation" OR "retrieval augmentation" OR "knowledge retrieval")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-11b		110	("iterative retrieval" OR "adaptive retrieval" OR "self-reflective retrieval" OR "query reformulation" OR "multi-hop retrieval" OR "retrieval decision")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-12c		653	("input sanitization" OR "content filtering" OR "injection detection" OR "guardrail" OR "safety filter")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-15b		188	("capability token" OR macaroon OR "capability-based" OR "delegation chain" OR "privilege escalation" OR revocation OR "permission scope")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-15c		194	("permission" AND (scope OR grant OR revocation OR consent OR audit OR enforcement))	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-16a		472	("agent identity" OR "workload identity" OR "identity and access management" OR "service identity" OR "credential delegation" OR authentication OR "trust establishment")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-19c		161	(idempotent OR "exactly-once" OR "at-least-once" OR "retry semantics" OR "duplicate suppression" OR "transaction boundary" OR "atomic commit" OR "fault tolerance" OR "failure recovery" OR "state consistency")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-21b		246	(("distributed tracing" OR observability OR telemetry) AND (span OR instrumentation OR causal))	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-25b		129	("speech act" OR KQML OR FIPA OR "agent communication language" OR "message semantics" OR "protocol conformance" OR "protocol security" OR "message passing" OR "negotiation protocol" OR "semantic interoperability")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-31b		220	("evaluator bias" OR "position bias" OR "self-preference" OR "verbosity bias" OR "annotator agreement" OR "evaluation validity" OR "judge reliability" OR "reward model" OR "preference judgment" OR "evaluation bias")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-35b		288	(deskilling OR "skill retention" OR "randomized controlled trial" OR "field experiment" OR "controlled experiment" OR "skill degradation" OR "automation complacency")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-37b		197	(AIOps OR "site reliability" OR "alert fatigue" OR "incident triage" OR "log analysis" OR "fault localization" OR "service dependency" OR runbook OR "operational readiness" OR "change management")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-38a		419	("AI Act" OR "regulatory compliance" OR "conformity assessment" OR "risk management framework")	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value
+T1-38b		868	("post-market monitoring" OR "incident reporting" OR "transparency report" OR "algorithmic audit" OR "post-deployment monitoring" OR "incident database" OR accountability)	final form, re-measured 2026-08-27 by the-coordinator, reproduces the plan value

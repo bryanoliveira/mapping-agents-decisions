@@ -1,0 +1,118 @@
+  dedup: 12055 distinct works from $SURVEY_STORE/dedup5/survivors.json
+  screening5: 10829 kept primary rows
+  dedup: 53 rows dropped as duplicates of a survivor
+pooled kept primary rows: 10829
+434 batches, 434 to do
+  map 5/434  eta 431 min
+  map 10/434  eta 237 min
+  map 15/434  eta 185 min
+  map 20/434  eta 149 min
+  map 25/434  eta 149 min
+  map 30/434  eta 147 min
+  map 35/434  eta 130 min
+  map 40/434  eta 117 min
+  map 45/434  eta 114 min
+  map 50/434  eta 119 min
+  dedup: 12055 distinct works from $SURVEY_STORE/dedup5/survivors.json
+  screening5: 10829 kept primary rows
+  dedup: 53 rows dropped as duplicates of a survivor
+pooled kept primary rows: 10829
+434 batches, 383 to do
+  map 5/383  eta 534 min
+  map 10/383  eta 287 min
+  map 15/383  eta 204 min
+  map 20/383  eta 169 min
+  map 25/383  eta 139 min
+  map 30/383  eta 122 min
+  map 35/383  eta 108 min
+  map 40/383  eta 109 min
+  map 45/383  eta 109 min
+  map 50/383  eta 105 min
+  map 55/383  eta 98 min
+  map 60/383  eta 92 min
+  map 65/383  eta 87 min
+  map 70/383  eta 87 min
+  map 75/383  eta 84 min
+  map 80/383  eta 86 min
+  map 85/383  eta 84 min
+  map 90/383  eta 81 min
+  map 95/383  eta 77 min
+  map 100/383  eta 75 min
+  map 105/383  eta 74 min
+  map 110/383  eta 76 min
+  map 115/383  eta 74 min
+  map 120/383  eta 71 min
+  map 125/383  eta 69 min
+  map 130/383  eta 67 min
+  map 135/383  eta 66 min
+  map 140/383  eta 65 min
+  map 145/383  eta 64 min
+  map 150/383  eta 62 min
+  map 155/383  eta 60 min
+  map 160/383  eta 58 min
+  map 165/383  eta 58 min
+  map 170/383  eta 55 min
+  map 175/383  eta 54 min
+  map 180/383  eta 53 min
+  map 185/383  eta 52 min
+  map 190/383  eta 50 min
+  map 195/383  eta 49 min
+  map 200/383  eta 47 min
+  map 205/383  eta 46 min
+  map 210/383  eta 45 min
+  map 215/383  eta 44 min
+  map 220/383  eta 43 min
+  map 225/383  eta 41 min
+  map 230/383  eta 41 min
+  map 235/383  eta 39 min
+  map 240/383  eta 38 min
+  map 245/383  eta 37 min
+  map 250/383  eta 36 min
+  map 255/383  eta 34 min
+  map 260/383  eta 33 min
+  map 265/383  eta 32 min
+  map 270/383  eta 30 min
+  map 275/383  eta 29 min
+  map 280/383  eta 28 min
+  map 285/383  eta 27 min
+  map 290/383  eta 26 min
+  map 295/383  eta 24 min
+  map 300/383  eta 23 min
+  map 305/383  eta 22 min
+  map 310/383  eta 20 min
+  map 315/383  eta 19 min
+  map 320/383  eta 18 min
+  map 325/383  eta 16 min
+  map 330/383  eta 15 min
+  map 335/383  eta 13 min
+  map 340/383  eta 12 min
+  map 345/383  eta 11 min
+  map 350/383  eta 9 min
+  map 355/383  eta 8 min
+  map 360/383  eta 6 min
+  map 365/383  eta 5 min
+  batch 239 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 255 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 265 failed: ValueError: truncated at max_tokens=12000; raise it
+  map 370/383  eta 4 min
+  batch 285 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 291 failed: ValueError: truncated at max_tokens=12000; raise it
+  map 375/383  eta 3 min
+  batch 293 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 294 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 303 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 319 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 327 failed: ValueError: truncated at max_tokens=12000; raise it
+  map 380/383  eta 1 min
+  batch 376 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 380 failed: ValueError: truncated at max_tokens=12000; raise it
+  batch 234 failed: ValueError: truncated at max_tokens=12000; raise it
+  map 383/383  eta 0 min
+  dedup: 12055 distinct works from $SURVEY_STORE/dedup5/survivors.json
+  screening5: 10829 kept primary rows
+  dedup: 53 rows dropped as duplicates of a survivor
+pooled kept primary rows: 10829
+434 batches, 13 to do
+  map 5/13  eta 6 min
+  map 10/13  eta 1 min
+  map 13/13  eta 0 min

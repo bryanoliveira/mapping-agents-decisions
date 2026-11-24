@@ -1,0 +1,17 @@
+evidence: 12055 kept rows within 12055 distinct works
+1141 nodes, 354 sub-batches to do (1465 already done)
+  sub-batch 75/354  eta 46 min
+  sub-batch 100/354  eta 49 min
+evidence: 12055 kept rows within 12055 distinct works
+1141 nodes, 293 sub-batches to do (1526 already done)
+  sub-batch 75/293  eta 38 min
+  sub-batch 100/293  eta 37 min
+  sub-batch 125/293  eta 36 min
+  sub-batch 150/293  eta 32 min
+  sub-batch 175/293  eta 28 min
+  sub-batch 200/293  eta 24 min
+  sub-batch 225/293  eta 17 min
+  sub-batch 250/293  eta 11 min
+  sub-batch 275/293  eta 5 min
+sub-batch done in 5323s
+phase two: 1140 nodes to merge

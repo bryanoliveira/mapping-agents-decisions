@@ -1,0 +1,19 @@
+{
+ "theme": "Model Adaptation and Deployment",
+ "extractions": [
+  {
+   "id": "W4416036821",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A training-free multi-agent collaboration framework that emulates human emotional support through three stages: dialogue analysis, strategy deliberation, and response generation, using iterative multi-agent interactions to enhance reasoning and a response-centered approach to select optimal responses from diverse strategy-generated candidates.",
+   "experimental_setup": "ESConv dataset. Baselines unstated, N unstated, base models unstated, judge unstated.",
+   "results": "The framework excels at providing emotional support and diversifying support strategy selection on the ESConv dataset. No specific metrics or numbers are provided in the abstract.",
+   "takeaways": "A multi-agent framework with distinct stages for analysis, deliberation, and generation can improve emotional support conversation by leveraging diverse agent interactions and a response-centered selection mechanism.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

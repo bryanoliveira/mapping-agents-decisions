@@ -1,0 +1,135 @@
+{
+ "theme": "Output Validation and Safety",
+ "eligible_for_agreement": true,
+ "n_works": 155,
+ "oa_pool": 39,
+ "works": [
+  {
+   "id": "W4361866080",
+   "title": "Language Models can Solve Computer Tasks",
+   "date": "2023-03-30",
+   "cites": 69,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4361866080.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p01.L0001-0469.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p02.L0470-0937.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p03.L0938-1535.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p04.L1536-1650.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p05.L1651-1756.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p06.L1757-1913.txt"
+   ]
+  },
+  {
+   "id": "W4402671543",
+   "title": "ReConcile: Round-Table Conference Improves Reasoning via Consensus among Diverse LLMs",
+   "date": "2024-01-01",
+   "cites": 49,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4402671543.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671543/W4402671543.p01.L0001-0347.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671543/W4402671543.p02.L0348-0692.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671543/W4402671543.p03.L0693-1093.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4402671543/W4402671543.p04.L1094-1414.txt"
+   ]
+  },
+  {
+   "id": "W4404781701",
+   "title": "Towards Explainable Computerized Adaptive Testing with Large Language Model",
+   "date": "2024-01-01",
+   "cites": 2,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4404781701.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4404781701/W4404781701.p01.L0001-0371.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404781701/W4404781701.p02.L0372-0758.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404781701/W4404781701.p03.L0759-1048.txt"
+   ]
+  },
+  {
+   "id": "W7164316657",
+   "title": "IAVRO: A FRAMEWORK FOR DEVELOPING AND INCORPORATING AI AGENTS IN DIGITAL EDUCATIONAL PROCESSES",
+   "date": "2026-06-10",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7164316657.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7164316657/W7164316657.p01.L0001-0550.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7164316657/W7164316657.p02.L0551-0782.txt"
+   ]
+  },
+  {
+   "id": "W7150079490",
+   "title": "Design and Empirical Evaluation of a Four-Layer AI Agent Architecture for Automated Web Application Security Testing",
+   "date": "2026-04-04",
+   "cites": 1,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7150079490.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7150079490/W7150079490.p01.L0001-0340.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7150079490/W7150079490.p02.L0341-0414.txt"
+   ]
+  },
+  {
+   "id": "W7131319040",
+   "title": "Gecko: A Simulation Environment with Stateful Feedback for Refining Agent Tool Calls",
+   "date": "2026-02-22",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7131319040.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7131319040/W7131319040.p01.L0001-0386.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7131319040/W7131319040.p02.L0387-0746.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7131319040/W7131319040.p03.L0747-1312.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7131319040/W7131319040.p04.L1313-1387.txt"
+   ]
+  },
+  {
+   "id": "W4403344755",
+   "title": "PREDICT: Preference Reasoning by Evaluating Decomposed preferences Inferred from Candidate Trajectories",
+   "date": "2024-10-08",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4403344755.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4403344755/W4403344755.p01.L0001-0434.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403344755/W4403344755.p02.L0435-0953.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403344755/W4403344755.p03.L0954-1527.txt"
+   ]
+  },
+  {
+   "id": "W4405767476",
+   "title": "LLM Agent for Fire Dynamics Simulations",
+   "date": "2024-12-22",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4405767476.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4405767476/W4405767476.p01.L0001-0487.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4405767476/W4405767476.p02.L0488-0632.txt"
+   ]
+  },
+  {
+   "id": "W4415903159",
+   "title": "TRACE-CS: A Hybrid Logic\u2013LLM System for Explainable Course Scheduling",
+   "date": "2025-11-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415903159.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415903159/W4415903159.p01.L0001-0347.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415903159/W4415903159.p02.L0348-0390.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1656 @@
+{
+ "generated": "2026-09-03",
+ "method": "Provenance record written 2026-09-03 by the coordinator. Each reading record's what_it_does text (first 60 characters) was located verbatim in the run log of exactly one Stage 8 reader run; reader_model is the model that run was configured with, and reader_run is an opaque alias for the run. 220 records attributed, 0 unmatched, 0 ambiguous. Model names are the reader models' own identifiers.",
+ "records": [
+  {
+   "id": "W4407029652",
+   "theme": "Action Selection and Execution",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-001"
+  },
+  {
+   "id": "W7172232045",
+   "theme": "Agent Autonomy and Control",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W4417275640",
+   "theme": "Agent Autonomy and Control",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W4417002357",
+   "theme": "Agent Autonomy and Control",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W4416071110",
+   "theme": "Agent Autonomy and Control",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W4417295438",
+   "theme": "Agent Autonomy and Control",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W4415189319",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4415248033",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4416451834",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W7161682426",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4415269918",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4415254049",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4416515930",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4415183987",
+   "theme": "Agent Capability and Specialization",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4385963839",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "seminal",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W4402670791",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "seminal",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W4401545735",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "seminal",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W7202101559",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "frontier",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W7170656258",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "frontier",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W4417098736",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "typical",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W4414692390",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "typical",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W4406031118",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-005"
+  },
+  {
+   "id": "W7171776266",
+   "theme": "Agent Control Flow and Orchestration",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-005"
+  },
+  {
+   "id": "W7152711569",
+   "theme": "Constraint Enforcement and Verification",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W7202355330",
+   "theme": "Constraint Enforcement and Verification",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W7168273629",
+   "theme": "Constraint Enforcement and Verification",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W7162330418",
+   "theme": "Constraint Enforcement and Verification",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W7124227718",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "frontier",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W7162760855",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "frontier",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W7154694279",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "typical",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W7154257579",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "typical",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W7154580928",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "typical",
+   "reader_model": "gemini-3.7-flash",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W4394653911",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-008"
+  },
+  {
+   "id": "W4403885061",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-008"
+  },
+  {
+   "id": "W4389422760",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-009"
+  },
+  {
+   "id": "W4414581167",
+   "theme": "Deployment and Infrastructure",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-009"
+  },
+  {
+   "id": "W7166854776",
+   "theme": "Environment and Task Definition",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-010"
+  },
+  {
+   "id": "W4393867901",
+   "theme": "Evaluation and Measurement",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W4361866080",
+   "theme": "Evaluation and Measurement",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W4385682136",
+   "theme": "Evaluation and Measurement",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W7203608546",
+   "theme": "Evaluation and Measurement",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W7202363981",
+   "theme": "Evaluation and Measurement",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W7204224193",
+   "theme": "Evaluation and Measurement",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W4416549901",
+   "theme": "Evaluation and Measurement",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W4416034487",
+   "theme": "Evaluation and Measurement",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W7138233761",
+   "theme": "Evaluation and Measurement",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W4402952666",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W4404641323",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W4402671013",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W7203699722",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W7171328348",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W7172408172",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W7166553275",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W7163565354",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W4416023392",
+   "theme": "Failure Handling and Recovery",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-012"
+  },
+  {
+   "id": "W4412692453",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W4403334501",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W4413340985",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W7202396178",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W7133301652",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W7140110429",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W4412889644",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W4416131248",
+   "theme": "Feedback and Self-Correction",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-013"
+  },
+  {
+   "id": "W4398156927",
+   "theme": "Goal Specification and Alignment",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-014"
+  },
+  {
+   "id": "W4399115805",
+   "theme": "Goal Specification and Alignment",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-014"
+  },
+  {
+   "id": "W4399510221",
+   "theme": "Goal Specification and Alignment",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-014"
+  },
+  {
+   "id": "W4399836710",
+   "theme": "Goal Specification and Alignment",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-014"
+  },
+  {
+   "id": "W4404782367",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W4391800306",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W4393300635",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W7171601327",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W4409048589",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W7167424148",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W4415359071",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W4394661742",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W4416023759",
+   "theme": "Human Oversight and Interaction",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-015"
+  },
+  {
+   "id": "W4411005431",
+   "theme": "Input and Interface Design",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W4364384540",
+   "theme": "Input and Interface Design",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W4402671013",
+   "theme": "Input and Interface Design",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W7169581588",
+   "theme": "Input and Interface Design",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W7204464530",
+   "theme": "Input and Interface Design",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W7167502501",
+   "theme": "Input and Interface Design",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W7154499518",
+   "theme": "Input and Interface Design",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W4411120300",
+   "theme": "Input and Interface Design",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W7155722978",
+   "theme": "Input and Interface Design",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-016"
+  },
+  {
+   "id": "W4395443878",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4410822280",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4408985662",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4415271900",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4414971702",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4415125663",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4408042174",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4417163360",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4417239975",
+   "theme": "Input Interpretation and Intent Handling",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-017"
+  },
+  {
+   "id": "W4415199060",
+   "theme": "Interpretability and Auditability",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W4416018789",
+   "theme": "Interpretability and Auditability",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W4416457564",
+   "theme": "Interpretability and Auditability",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W7170656258",
+   "theme": "Interpretability and Auditability",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W4416591440",
+   "theme": "Interpretability and Auditability",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W7165865670",
+   "theme": "Interpretability and Auditability",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W7167630435",
+   "theme": "Interpretability and Auditability",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W4417071387",
+   "theme": "Interpretability and Auditability",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W4392874047",
+   "theme": "Interpretability and Auditability",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-018"
+  },
+  {
+   "id": "W4361866031",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W4411100445",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W4399177289",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W7202167518",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W7171468711",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W7169732189",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W4415307282",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W4416368078",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W4417106887",
+   "theme": "Knowledge Integration and Representation",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-019"
+  },
+  {
+   "id": "W4364384540",
+   "theme": "Learning and Adaptation",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W4399205331",
+   "theme": "Learning and Adaptation",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W4393160097",
+   "theme": "Learning and Adaptation",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W7165673607",
+   "theme": "Learning and Adaptation",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W7165950301",
+   "theme": "Learning and Adaptation",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W7165192912",
+   "theme": "Learning and Adaptation",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W7166010731",
+   "theme": "Learning and Adaptation",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W4415084824",
+   "theme": "Learning and Adaptation",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W4416744807",
+   "theme": "Learning and Adaptation",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-020"
+  },
+  {
+   "id": "W4393160747",
+   "theme": "Memory and Context Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W4393160097",
+   "theme": "Memory and Context Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W4409346832",
+   "theme": "Memory and Context Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W7172172188",
+   "theme": "Memory and Context Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W7171797689",
+   "theme": "Memory and Context Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W7202167518",
+   "theme": "Memory and Context Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W4403662537",
+   "theme": "Memory and Context Management",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W7114782805",
+   "theme": "Memory and Context Management",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W4415269918",
+   "theme": "Memory and Context Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W4415269918",
+   "theme": "Memory and Context Management",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-021"
+  },
+  {
+   "id": "W4416036821",
+   "theme": "Model Adaptation and Deployment",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-022"
+  },
+  {
+   "id": "W4411005431",
+   "theme": "Model Selection and Routing",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-023"
+  },
+  {
+   "id": "W4389761608",
+   "theme": "Model Selection and Routing",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-023"
+  },
+  {
+   "id": "W7202167518",
+   "theme": "Model Selection and Routing",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-023"
+  },
+  {
+   "id": "W7171468711",
+   "theme": "Model Selection and Routing",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-023"
+  },
+  {
+   "id": "W7169732189",
+   "theme": "Model Selection and Routing",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-023"
+  },
+  {
+   "id": "W4416245478",
+   "theme": "Model Selection and Routing",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-023"
+  },
+  {
+   "id": "W4361866080",
+   "theme": "Model Selection and Routing",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-024"
+  },
+  {
+   "id": "W4403364962",
+   "theme": "Model Selection and Routing",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-024"
+  },
+  {
+   "id": "W4416269571",
+   "theme": "Model Selection and Routing",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-024"
+  },
+  {
+   "id": "W4396718668",
+   "theme": "Model Training and Optimization",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W4405425144",
+   "theme": "Model Training and Optimization",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W4409891286",
+   "theme": "Model Training and Optimization",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W7203686134",
+   "theme": "Model Training and Optimization",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W7161741859",
+   "theme": "Model Training and Optimization",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W7139080621",
+   "theme": "Model Training and Optimization",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W4414857785",
+   "theme": "Model Training and Optimization",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W7204714155",
+   "theme": "Model Training and Optimization",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W4412888169",
+   "theme": "Model Training and Optimization",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-025"
+  },
+  {
+   "id": "W4415067857",
+   "theme": "Observability and Debugging",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-026"
+  },
+  {
+   "id": "W4417281810",
+   "theme": "Output Formatting and Integration",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-027"
+  },
+  {
+   "id": "W4361866080",
+   "theme": "Output Validation and Safety",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W4402671543",
+   "theme": "Output Validation and Safety",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W4404781701",
+   "theme": "Output Validation and Safety",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W7164316657",
+   "theme": "Output Validation and Safety",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W7150079490",
+   "theme": "Output Validation and Safety",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W7131319040",
+   "theme": "Output Validation and Safety",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W4403344755",
+   "theme": "Output Validation and Safety",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W4405767476",
+   "theme": "Output Validation and Safety",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W4415903159",
+   "theme": "Output Validation and Safety",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-028"
+  },
+  {
+   "id": "W4417346886",
+   "theme": "Persona and Behavioral Modeling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-029"
+  },
+  {
+   "id": "W4417095564",
+   "theme": "Persona and Behavioral Modeling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-029"
+  },
+  {
+   "id": "W4417537735",
+   "theme": "Persona and Behavioral Modeling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-029"
+  },
+  {
+   "id": "W7138121464",
+   "theme": "Persona and Behavioral Modeling",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-029"
+  },
+  {
+   "id": "W4411005431",
+   "theme": "Planning and Reasoning",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W4411113092",
+   "theme": "Planning and Reasoning",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W4378715768",
+   "theme": "Planning and Reasoning",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W7171468711",
+   "theme": "Planning and Reasoning",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W7168428995",
+   "theme": "Planning and Reasoning",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W7168273629",
+   "theme": "Planning and Reasoning",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W4400103790",
+   "theme": "Planning and Reasoning",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W4415159404",
+   "theme": "Planning and Reasoning",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W7163413045",
+   "theme": "Planning and Reasoning",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-030"
+  },
+  {
+   "id": "W4399912456",
+   "theme": "Prompt Engineering and Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-031"
+  },
+  {
+   "id": "W4416872478",
+   "theme": "Prompt Engineering and Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-031"
+  },
+  {
+   "id": "W7134893399",
+   "theme": "Prompt Engineering and Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-031"
+  },
+  {
+   "id": "W7127070812",
+   "theme": "Prompt Engineering and Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-031"
+  },
+  {
+   "id": "W4416960184",
+   "theme": "Prompt Engineering and Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-031"
+  },
+  {
+   "id": "W4416968708",
+   "theme": "Prompt Engineering and Management",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-032"
+  },
+  {
+   "id": "W4387635262",
+   "theme": "Reliability and Hallucination Mitigation",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-033"
+  },
+  {
+   "id": "W4417474898",
+   "theme": "Reliability and Hallucination Mitigation",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-033"
+  },
+  {
+   "id": "W4393247776",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W4405023514",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W4415769872",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W7172173203",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W7203662383",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W7170155906",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W4415913012",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W4407759866",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W4416781458",
+   "theme": "Resource Allocation and Efficiency",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-034"
+  },
+  {
+   "id": "W4404780931",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W4412889952",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W4404783595",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W7172005070",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W7204245324",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W7172000903",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W4416341374",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W4414959193",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W4416549951",
+   "theme": "Safety, Security, and Compliance",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-035"
+  },
+  {
+   "id": "W4415952350",
+   "theme": "Simulation and Modeling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-036"
+  },
+  {
+   "id": "W4415910175",
+   "theme": "Simulation and Modeling",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-036"
+  },
+  {
+   "id": "W4404641323",
+   "theme": "System Architecture and Configuration",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W4364384540",
+   "theme": "System Architecture and Configuration",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W4384812233",
+   "theme": "System Architecture and Configuration",
+   "stratum": "seminal",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W7171468711",
+   "theme": "System Architecture and Configuration",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W7170144439",
+   "theme": "System Architecture and Configuration",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W7168203863",
+   "theme": "System Architecture and Configuration",
+   "stratum": "frontier",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W7131066418",
+   "theme": "System Architecture and Configuration",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W4413703364",
+   "theme": "System Architecture and Configuration",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W4416170128",
+   "theme": "System Architecture and Configuration",
+   "stratum": "typical",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-037"
+  },
+  {
+   "id": "W4399198544",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W4399399983",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W4404784209",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "seminal",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W7166815286",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W4416056110",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W4416050519",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "frontier",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W4394867659",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W4403966788",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  },
+  {
+   "id": "W4416032590",
+   "theme": "Uncertainty and Error Management",
+   "stratum": "typical",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-038"
+  }
+ ],
+ "by_model": {
+  "gpt-5.6-sol": 119,
+  "claude-opus-5": 89,
+  "gemini-3.7-flash": 12
+ },
+ "by_theme": {
+  "Action Selection and Execution": {
+   "gpt-5.6-sol": 1
+  },
+  "Agent Autonomy and Control": {
+   "claude-opus-5": 5
+  },
+  "Agent Capability and Specialization": {
+   "gpt-5.6-sol": 8
+  },
+  "Agent Control Flow and Orchestration": {
+   "gemini-3.7-flash": 7,
+   "gpt-5.6-sol": 2
+  },
+  "Constraint Enforcement and Verification": {
+   "gpt-5.6-sol": 4
+  },
+  "Deployment and Infrastructure": {
+   "gemini-3.7-flash": 5,
+   "gpt-5.6-sol": 4
+  },
+  "Environment and Task Definition": {
+   "gpt-5.6-sol": 1
+  },
+  "Evaluation and Measurement": {
+   "gpt-5.6-sol": 9
+  },
+  "Failure Handling and Recovery": {
+   "gpt-5.6-sol": 9
+  },
+  "Feedback and Self-Correction": {
+   "gpt-5.6-sol": 8
+  },
+  "Goal Specification and Alignment": {
+   "claude-opus-5": 4
+  },
+  "Human Oversight and Interaction": {
+   "gpt-5.6-sol": 9
+  },
+  "Input and Interface Design": {
+   "claude-opus-5": 9
+  },
+  "Input Interpretation and Intent Handling": {
+   "gpt-5.6-sol": 9
+  },
+  "Interpretability and Auditability": {
+   "claude-opus-5": 9
+  },
+  "Knowledge Integration and Representation": {
+   "claude-opus-5": 9
+  },
+  "Learning and Adaptation": {
+   "gpt-5.6-sol": 9
+  },
+  "Memory and Context Management": {
+   "claude-opus-5": 10
+  },
+  "Model Adaptation and Deployment": {
+   "claude-opus-5": 1
+  },
+  "Model Selection and Routing": {
+   "claude-opus-5": 9
+  },
+  "Model Training and Optimization": {
+   "gpt-5.6-sol": 9
+  },
+  "Observability and Debugging": {
+   "gpt-5.6-sol": 1
+  },
+  "Output Formatting and Integration": {
+   "claude-opus-5": 1
+  },
+  "Output Validation and Safety": {
+   "gpt-5.6-sol": 9
+  },
+  "Persona and Behavioral Modeling": {
+   "gpt-5.6-sol": 4
+  },
+  "Planning and Reasoning": {
+   "gpt-5.6-sol": 9
+  },
+  "Prompt Engineering and Management": {
+   "claude-opus-5": 5,
+   "gpt-5.6-sol": 1
+  },
+  "Reliability and Hallucination Mitigation": {
+   "gpt-5.6-sol": 2
+  },
+  "Resource Allocation and Efficiency": {
+   "claude-opus-5": 9
+  },
+  "Safety, Security, and Compliance": {
+   "claude-opus-5": 9
+  },
+  "Simulation and Modeling": {
+   "gpt-5.6-sol": 2
+  },
+  "System Architecture and Configuration": {
+   "gpt-5.6-sol": 9
+  },
+  "Uncertainty and Error Management": {
+   "claude-opus-5": 9
+  }
+ },
+ "note": "reads/*.jsonl holds 220 records for 219 sampled readings: memory-and-context-management carries one correction_of line whose original stays in the file; stage8_report.py handles it."
+}

@@ -1,0 +1,37 @@
+{
+ "theme": "Simulation and Modeling",
+ "extractions": [
+  {
+   "id": "W4415952350",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A hybrid simulation framework that partitions the user population into a core subset simulated by LLM-based agents (for semantic reasoning) and the remainder simulated by diffusion-model-based agents (for efficiency), coordinating them through a shared simulation process that incorporates personalization, social influence, and content awareness.",
+   "experimental_setup": "Three real-world datasets. Baselines are 'existing methods' (unstated). Base models unstated. Judge unstated.",
+   "results": "The framework outperforms existing methods in prediction accuracy. Specific metrics and numerical values are not stated in the abstract.",
+   "takeaways": "Integrating LLM agents for a small core group with diffusion models for the broader population can reduce computational costs while maintaining or improving prediction accuracy in social simulations.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4415910175",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An agent-based modeling and simulation framework composed of networks of interacting LLM agents to study hashtag generation and belief formation.",
+   "experimental_setup": "Two studies: Study 1 compares LLM simulations to human group behaviors from a prior network experiment; Study 2 compares to naturally occurring Twitter hashtags. Four state-of-the-art LLMs were used. Baselines are the human experimental data and Twitter data. Metrics include network coherence (entropy).",
+   "results": "Quantitative metrics of network coherence reveal that LLMs can approximate human-like coherence in sanitized domains, but effective integration of background knowledge and social context in complex or politically sensitive narratives requires careful and structured prompting.",
+   "takeaways": "LLM-based agent simulations can replicate human-like coherence in simple domains but struggle with complex or sensitive narratives without structured prompting.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

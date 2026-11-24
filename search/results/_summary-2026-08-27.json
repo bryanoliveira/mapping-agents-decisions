@@ -1,0 +1,296 @@
+[
+ {
+  "row": "T1-03a",
+  "hits": 238,
+  "fetched": 238,
+  "complete": true,
+  "expected": 294
+ },
+ {
+  "row": "T1-03b",
+  "hits": 149,
+  "fetched": 149,
+  "complete": true,
+  "expected": 243
+ },
+ {
+  "row": "T1-03c",
+  "hits": 737,
+  "fetched": 737,
+  "complete": true,
+  "expected": 985
+ },
+ {
+  "row": "T1-04a",
+  "hits": 240,
+  "fetched": 240,
+  "complete": true,
+  "expected": 295
+ },
+ {
+  "row": "T1-04b",
+  "hits": 90,
+  "fetched": 90,
+  "complete": true,
+  "expected": 121
+ },
+ {
+  "row": "T1-04c",
+  "hits": 1121,
+  "fetched": 1121,
+  "complete": true,
+  "expected": 1388
+ },
+ {
+  "row": "T1-07a",
+  "hits": 564,
+  "fetched": 564,
+  "complete": true,
+  "expected": 688
+ },
+ {
+  "row": "T1-07b",
+  "hits": 184,
+  "fetched": 184,
+  "complete": true,
+  "expected": 191
+ },
+ {
+  "row": "T1-07c",
+  "hits": 114,
+  "fetched": 114,
+  "complete": true,
+  "expected": 125
+ },
+ {
+  "row": "T1-11a",
+  "hits": 1346,
+  "fetched": 1346,
+  "complete": true,
+  "expected": 1778
+ },
+ {
+  "row": "T1-11b",
+  "hits": 90,
+  "fetched": 90,
+  "complete": true,
+  "expected": 105
+ },
+ {
+  "row": "T1-11c",
+  "hits": 100,
+  "fetched": 100,
+  "complete": true,
+  "expected": 161
+ },
+ {
+  "row": "T1-12a",
+  "hits": 735,
+  "fetched": 735,
+  "complete": true,
+  "expected": 866
+ },
+ {
+  "row": "T1-12b",
+  "hits": 274,
+  "fetched": 274,
+  "complete": true,
+  "expected": 316
+ },
+ {
+  "row": "T1-12c",
+  "hits": 462,
+  "fetched": 462,
+  "complete": true,
+  "expected": 612
+ },
+ {
+  "row": "T1-15a",
+  "hits": 244,
+  "fetched": 244,
+  "complete": true,
+  "expected": 295
+ },
+ {
+  "row": "T1-15b",
+  "hits": 134,
+  "fetched": 134,
+  "complete": true,
+  "expected": 169
+ },
+ {
+  "row": "T1-15c",
+  "hits": 138,
+  "fetched": 138,
+  "complete": true,
+  "expected": 181
+ },
+ {
+  "row": "T1-16a",
+  "hits": 228,
+  "fetched": 228,
+  "complete": true,
+  "expected": 433
+ },
+ {
+  "row": "T1-16b",
+  "hits": 128,
+  "fetched": 128,
+  "complete": true,
+  "expected": 156
+ },
+ {
+  "row": "T1-19a",
+  "hits": 125,
+  "fetched": 125,
+  "complete": true,
+  "expected": 154
+ },
+ {
+  "row": "T1-19b",
+  "hits": 232,
+  "fetched": 232,
+  "complete": true,
+  "expected": 428
+ },
+ {
+  "row": "T1-19c",
+  "hits": 121,
+  "fetched": 121,
+  "complete": true,
+  "expected": 152
+ },
+ {
+  "row": "T1-21a",
+  "hits": 724,
+  "fetched": 724,
+  "complete": true,
+  "expected": 974
+ },
+ {
+  "row": "T1-21b",
+  "hits": 176,
+  "fetched": 176,
+  "complete": true,
+  "expected": 224
+ },
+ {
+  "row": "T1-23a",
+  "hits": 230,
+  "fetched": 230,
+  "complete": true,
+  "expected": 285
+ },
+ {
+  "row": "T1-23b",
+  "hits": 141,
+  "fetched": 141,
+  "complete": true,
+  "expected": 157
+ },
+ {
+  "row": "T1-24a",
+  "hits": 697,
+  "fetched": 697,
+  "complete": true,
+  "expected": 791
+ },
+ {
+  "row": "T1-24b",
+  "hits": 463,
+  "fetched": 463,
+  "complete": true,
+  "expected": 602
+ },
+ {
+  "row": "T1-25a",
+  "hits": 743,
+  "fetched": 743,
+  "complete": true,
+  "expected": 949
+ },
+ {
+  "row": "T1-25b",
+  "hits": 95,
+  "fetched": 95,
+  "complete": true,
+  "expected": 121
+ },
+ {
+  "row": "T1-30a",
+  "hits": 1612,
+  "fetched": 1612,
+  "complete": true,
+  "expected": 1891
+ },
+ {
+  "row": "T1-30b",
+  "hits": 189,
+  "fetched": 189,
+  "complete": true,
+  "expected": 237
+ },
+ {
+  "row": "T1-30c",
+  "hits": 108,
+  "fetched": 108,
+  "complete": true,
+  "expected": 122
+ },
+ {
+  "row": "T1-31a",
+  "hits": 483,
+  "fetched": 483,
+  "complete": true,
+  "expected": 561
+ },
+ {
+  "row": "T1-31b",
+  "hits": 179,
+  "fetched": 179,
+  "complete": true,
+  "expected": 208
+ },
+ {
+  "row": "T1-35a",
+  "hits": 316,
+  "fetched": 316,
+  "complete": true,
+  "expected": 425
+ },
+ {
+  "row": "T1-35b",
+  "hits": 223,
+  "fetched": 223,
+  "complete": true,
+  "expected": 270
+ },
+ {
+  "row": "T1-37a",
+  "hits": 402,
+  "fetched": 402,
+  "complete": true,
+  "expected": 539
+ },
+ {
+  "row": "T1-37b",
+  "hits": 159,
+  "fetched": 159,
+  "complete": true,
+  "expected": 187
+ },
+ {
+  "row": "T1-38a",
+  "hits": 284,
+  "fetched": 284,
+  "complete": true,
+  "expected": 405
+ },
+ {
+  "row": "T1-38b",
+  "hits": 687,
+  "fetched": 687,
+  "complete": true,
+  "expected": 829
+ }
+]

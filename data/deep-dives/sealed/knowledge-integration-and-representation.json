@@ -1,0 +1,145 @@
+{
+ "theme": "Knowledge Integration and Representation",
+ "extractions": [
+  {
+   "id": "W4361866031",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An LLM-powered agent that uses an LLM (ChatGPT) as a controller to plan tasks, select specialized AI models from Hugging Face based on descriptions, execute subtasks, and summarize results.",
+   "experimental_setup": "Evaluation on a wide range of sophisticated AI tasks spanning different modalities and domains; specific benchmarks, number of instances, and baselines are not stated in the abstract.",
+   "results": "Achieves impressive results in language, vision, speech, and other challenging tasks; specific metrics or numbers are not provided in the abstract.",
+   "takeaways": "LLMs can serve as a generic controller to orchestrate existing specialized AI models to solve complex, multi-modal AI tasks.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [
+    "ChatGPT"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4411100445",
+   "stratum": "seminal",
+   "context": "healthcare",
+   "mechanism": "An autonomous AI agent leveraging GPT-4 integrated with multimodal precision oncology tools (vision transformers for histopathology, MedSAM for radiology, and web search tools like OncoKB and PubMed) to support personalized clinical decision-making.",
+   "experimental_setup": "Evaluated on 20 realistic multimodal patient cases. Compared against GPT-4 alone. Base model: GPT-4. N=20.",
+   "results": "The agent used appropriate tools with 87.5% accuracy, reached correct clinical conclusions in 91.0% of cases, and cited guidelines 75.5% of the time. Decision-making accuracy improved from 30.3% (GPT-4 alone) to 87.2% (integrated agent).",
+   "takeaways": "Integrating language models with specialized precision oncology and search tools substantially enhances clinical accuracy compared to using the language model alone.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4399177289",
+   "stratum": "seminal",
+   "context": "robotics-embodied",
+   "mechanism": "A grounding mechanism that incrementally builds a 3D scene graph to provide context to an LLM, which generates high-level navigation plans executed by a pre-trained low-level planner, with dynamic step-by-step refinement.",
+   "experimental_setup": "Multi-object navigation (MultiON) task on a new benchmark dataset using the ProcTHOR framework. Compared against an oracle-based baseline. Specific base LLM model and number of episodes unstated.",
+   "results": "Achieves state-of-the-art results and outperforms an oracle-based baseline by more than 8% in success rate.",
+   "takeaways": "Grounding LLMs with an incremental 3D scene graph enables dynamic, context-aware planning that can outperform oracle baselines in complex navigation tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7202167518",
+   "stratum": "frontier",
+   "context": "simulation",
+   "mechanism": "An offline LLM-based generative AI agent using Mistral-7B-Instruct on local hardware (Ollama), integrating a Retrieval-Augmented Generation (RAG) pipeline with a curated local corpus and a caching mechanism for latency reduction.",
+   "experimental_setup": "Evaluated on representative queries comparing the RAG-augmented system against an LLM-only baseline. Specific number of queries, judge identity, and exact baseline configuration unstated.",
+   "results": "100% factual accuracy on representative queries (vs 60% hallucination rate in LLM-only baseline); 35% reduction in average query latency.",
+   "takeaways": "Combining offline local LLM deployment with a grounded RAG pipeline and caching can eliminate hallucinations and significantly improve latency for domain-specific, privacy-sensitive applications.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Mistral-7B-Instruct"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7171468711",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A multi-agent agentic framework using an LLM orchestrator with a formal ontology, ReAct decomposition, and LangChain to coordinate specialized agents for data ingestion, thermal simulation (ANSYS), and structural capacity calculation (CFire), augmented with RAG for domain knowledge.",
+   "experimental_setup": "Demonstrated on different reinforced concrete columns. Baselines unstated, specific number of test cases unstated, base LLM model unstated, metric for 'productivity improvement' unstated.",
+   "results": "The abstract states the system automates repetitive tasks and improves productivity, but provides no quantitative performance metrics, accuracy scores, or time-savings data.",
+   "takeaways": "LLM agents can orchestrate complex, multi-stage engineering workflows involving external simulation tools (ANSYS) and domain-specific calculation agents (CFire) by using ontologies and RAG to bridge natural language requests with formal engineering codes.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7169732189",
+   "stratum": "frontier",
+   "context": "healthcare",
+   "mechanism": "A knowledge-enhanced, domain-aware LLM agent framework (PULSE) that integrates multimodal inputs, curated clinical knowledge bases, optimized prompt engineering, and retrieval-augmented generation (RAG) within an agent-based architecture.",
+   "experimental_setup": "Evaluated against four leading base LLMs (specific names unstated) using response quality and readability metrics. Validated via blinded expert assessment of 75 real-world AF-related patient queries. Baselines are the four base LLMs without the PULSE framework.",
+   "results": "PULSE improved clinical accuracy, content integrity, utility, and safety (P < 0.05) across all tested models. It substantially enhanced empathy and clarity while maintaining comparable conciseness.",
+   "takeaways": "Integrating curated clinical knowledge bases and RAG into an agent architecture significantly improves the clinical accuracy and patient-facing readability of LLM outputs for chronic disease management compared to base models.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4415307282",
+   "stratum": "typical",
+   "context": "unstated",
+   "mechanism": "An LLM-based agent that constructs a retrieval tree for stance-based data fact retrieval, with an interface allowing collaborative control of tree expansion between the user and the agent.",
+   "experimental_setup": "Case studies and in-depth expert interviews. Specific metrics, number of instances, base models, and baselines are unstated.",
+   "results": "Qualitative demonstration that the system effectively retrieves multifaceted data facts from different stances, helping users verify statements and enhance story credibility.",
+   "takeaways": "A retrieval tree structure with human-in-the-loop control over expansion allows for interactive, stance-aware data fact retrieval to augment user statements.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4416368078",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A training-free agentic framework that performs medical knowledge augmentation using LLM agents, combining coarse-to-fine question decomposition for intrinsic reasoning and biomedical knowledge graph retrieval for extrinsic grounding.",
+   "experimental_setup": "Eight Med-VQA benchmarks in zero-shot and few-shot settings; base models unstated; baselines unstated; N unstated; judge unstated.",
+   "results": "Substantial improvements in both zero-shot and few-shot Med-VQA settings across eight benchmarks.",
+   "takeaways": "A training-free agentic approach combining question decomposition and knowledge graph retrieval can enhance medical VQA performance in low-resource settings.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4417106887",
+   "stratum": "typical",
+   "context": "software-engineering",
+   "mechanism": "A multi-agent system using a novel Retrieval Augmented Generation (RAG) approach called Meta-RAG, which uses summaries to condense codebases into a compact, structured, natural language representation to assist an LLM agent in localizing bugs.",
+   "experimental_setup": "SWE-bench Lite dataset. Baselines unstated (claims state-of-the-art). N unstated. Judge unstated (uses standard localization metrics).",
+   "results": "84.67% file-level correct localization rate and 53.0% function-level correct localization rate on SWE-bench Lite.",
+   "takeaways": "Condensing codebases into structured natural language summaries via Meta-RAG can significantly improve LLM agent performance in bug localization tasks, achieving state-of-the-art results on SWE-bench Lite.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  }
+ ]
+}

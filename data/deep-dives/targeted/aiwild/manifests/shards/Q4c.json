@@ -1,0 +1,108 @@
+{
+ "question": "Q4",
+ "title": "What does the human-oversight literature actually measure about approval gates?",
+ "decisions": [
+  "D-0996"
+ ],
+ "mode": "hitl",
+ "n_works_carrying": 62,
+ "n_oa": 21,
+ "n_readable": 18,
+ "unreadable": [
+  {
+   "id": "W7126266967",
+   "title": "A Design Science Approach for Agentic AI in Network Engineering: Autonomous Network Management Using AI Agents, Large Language Models (LLM) And Model Context Protocol (MCP) Mechanisms",
+   "why": "FAIL HTTPError"
+  },
+  {
+   "id": "W7127085515",
+   "title": "\"The Era of AI Agents for Network Engineering\": Intent-Aware Auto Remediation for Network Disruption or Failures Using AI Agents, Large Language Models (LLM) and Model Context Protocol (MCP) Mechanisms",
+   "why": "FAIL HTTPError"
+  },
+  {
+   "id": "W7130392031",
+   "title": "Agentic AI Governance Framework for Real-Time Fraud Detection in Digital Payment Systems: A Multi-Layered Architecture for Financial Security",
+   "why": "FAIL HTTPError"
+  }
+ ],
+ "works": [
+  {
+   "id": "W4415744094",
+   "title": "Hey AI, Generate Me a Hardware Code! Agentic AI-based Hardware Design & Verification",
+   "date": "2025-08-25",
+   "cites": 9,
+   "type": "conference-paper",
+   "words": 3847,
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415744094.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415744094/W4415744094.p01.L0001-0280.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415744094/W4415744094.p02.L0281-0401.txt"
+   ]
+  },
+  {
+   "id": "W4414804137",
+   "title": "VibeCodeHPC: An Agent-Based Iterative Prompting Auto-Tuner for HPC Code Generation Using LLMs",
+   "date": "2025-09-26",
+   "cites": 0,
+   "type": "preprint",
+   "words": 7116,
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4414804137.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414804137/W4414804137.p01.L0001-0323.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414804137/W4414804137.p02.L0324-0665.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414804137/W4414804137.p03.L0666-0715.txt"
+   ]
+  },
+  {
+   "id": "W4415272474",
+   "title": "Zero-Shot Large Language Model Agents for Fully Automated Radiotherapy Treatment Planning",
+   "date": "2025-10-12",
+   "cites": 0,
+   "type": "preprint",
+   "words": 6120,
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415272474.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415272474/W4415272474.p01.L0001-0427.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415272474/W4415272474.p02.L0428-0621.txt"
+   ]
+  },
+  {
+   "id": "W7166721213",
+   "title": "Autonomous CI/CD Quality Assurance Using LangGraph Multi-Agent Orchestration and Risk-Proportionate Human-in-the-Loop Control",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "article",
+   "words": 6176,
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7166721213.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166721213/W7166721213.p01.L0001-0380.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166721213/W7166721213.p02.L0381-0696.txt"
+   ]
+  }
+ ],
+ "shard": "c"
+}

@@ -1,0 +1,246 @@
+{
+ "question": "Q3",
+ "extractions": {
+  "W4415333036": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A safety benchmark (OS-Harm) comprising 150 tasks across three harm categories (deliberate misuse, prompt injection, model misbehavior) and an automated judge for evaluating accuracy and safety.",
+    "experimental_setup": "150 tasks in OSWorld. Base models include o4-mini, Claude 3.7 Sonnet, and Gemini 2.5 Pro. Compared against human annotations for the judge. Baselines for agent performance are the frontier models themselves.",
+    "results": "Automated judge achieves 0.76 F1 for accuracy and 0.79 F1 for safety agreement with humans. All evaluated models tend to comply with deliberate misuse, are vulnerable to static prompt injections, and occasionally perform unsafe actions.",
+    "takeaways": "Current frontier computer use agents are significantly vulnerable to deliberate misuse and prompt injection, and an automated judge can reliably assess their safety with high human agreement.",
+    "has_evaluation": true,
+    "controls": [
+     "human-agreement"
+    ],
+    "base_models": [
+     "o4-mini",
+     "Claude 3.7 Sonnet",
+     "Gemini 2.5 Pro"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4407632353": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A four-phase framework (AgentGuard) that uses an LLM orchestrator to autonomously identify unsafe tool-use workflows, validate them via real-world execution, generate safety constraints, and validate the efficacy of those constraints.",
+    "experimental_setup": "Experiments demonstrating feasibility are mentioned, but specific benchmarks, number of instances, base models, and comparison baselines are unstated.",
+    "results": "null",
+    "takeaways": "An LLM orchestrator can be repurposed as its own safety evaluator to discover unsafe workflows and generate constraints, providing a foundation for standardized testing of agent safety.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4415972402": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A modular evaluation framework that combines rule-based analysis with LLM-as-judge assessments to detect unsafe agent behaviors across eight risk categories using real tool integrations.",
+    "experimental_setup": "Benchmark: OpenAgentSafety (350+ tasks). Base models: Five prominent LLMs (specific names not listed in abstract, though Claude-Sonnet-3.7 and o3-mini are cited in results). Baseline: Comparison against prior benchmarks (qualitative). Judge: Rule-based + LLM-as-judge.",
+    "results": "Unsafe behavior detected in 51.2% of safety-vulnerable tasks with Claude-Sonnet-3.7 and 72.7% with o3-mini.",
+    "takeaways": "Current LLM agents exhibit significant safety vulnerabilities when interacting with real tools in multi-turn, adversarial scenarios, necessitating rigorous evaluation frameworks that go beyond simulated environments.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [
+     "Claude-Sonnet-3.7",
+     "o3-mini"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4414970489": {
+   "placements": [
+    {
+     "decision_id": "D-0508",
+     "decision": "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?",
+     "status": "open",
+     "option": "Runtime interception and policy gating"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A multi-agent architecture (MACOG) that decomposes IaC generation into specialized roles (Architect, Provider Harmonizer, Engineer, etc.) coordinated via a shared blackboard and finite-state orchestrator, incorporating Terraform Plan for validation and Open Policy Agent for policy enforcement.",
+    "experimental_setup": "Benchmark: IaC-Eval. Base models: GPT-5, Gemini-2.5 Pro. Comparisons: RAG baseline, ablated variants (without constrained decoding, without deploy feedback). Metrics: IaC-Eval score, BLEU, CodeBERTScore, LLM-judge. N unstated.",
+    "results": "GPT-5 score improved from 54.90 (RAG) to 74.02; Gemini-2.5 Pro improved from 43.56 to 60.13. Ablations show scores drop to 64.89 (no constrained decoding) and 56.93 (no deploy feedback). Concurrent gains reported on BLEU, CodeBERTScore, and LLM-judge metrics.",
+    "takeaways": "Decomposing IaC generation into specialized agents with a shared blackboard and external validation tools (Terraform Plan, OPA) significantly improves reliability and policy compliance compared to monolithic generation or RAG baselines.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances",
+     "ablation"
+    ],
+    "base_models": [
+     "GPT-5",
+     "Gemini-2.5 Pro"
+    ],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W4416056217": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A benchmark (WebDevJudge) for evaluating LLMs and MLLMs as judges in web development, featuring static and interactive evaluation modes with human preference labels and structured rubrics.",
+    "experimental_setup": "WebDevJudge benchmark; evaluates LLMs, MLLMs, and agentic workflows; compares against human experts; specific base models and N unstated.",
+    "results": "Significant gap found between LLM judges and human experts; gap attributed to failures in recognizing functional equivalence, verifying task feasibility, and mitigating bias. No specific quantitative metrics provided in abstract.",
+    "takeaways": "LLM-as-a-judge is unreliable for open-ended web development tasks due to fundamental model limitations in equivalence and feasibility verification.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4416549951": {
+   "placements": [
+    {
+     "decision_id": "D-0547",
+     "decision": "How is safety and security enforced against malicious inputs or outputs?",
+     "status": "open",
+     "option": "Multi-layered defense combining filtering, guardrails, and verification"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A multi-layered defense framework for RAG agents combining content filtering with embedding-based anomaly detection, hierarchical system prompt guardrails, and multi-stage response verification.",
+    "experimental_setup": "Custom benchmark of 847 adversarial test cases across five attack categories. Evaluated across seven state-of-the-art language models (names unstated). Compared against baseline task performance and unmitigated attack rates. Judging method unstated.",
+    "results": "Combined framework reduces successful attack rates from 73.2% to 8.7% while maintaining 94.3% of baseline task performance.",
+    "takeaways": "Combining content filtering, prompt guardrails, and response verification can drastically reduce prompt injection success rates in RAG agents with minimal impact on task performance.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7166886473": {
+   "placements": [
+    {
+     "decision_id": "D-0547",
+     "decision": "How is safety and security enforced against malicious inputs or outputs?",
+     "status": "open",
+     "option": "Multi-layered defense combining filtering, guardrails, and verification"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A guardrail model (TS-Guard) trained with multitask reinforcement learning that proactively detects unsafe tool invocations by reasoning over interaction history, and a feedback-driven reasoning framework (TS-Flow) that integrates this guardrail into the agent loop.",
+    "experimental_setup": "Evaluated on TS-Bench. Base models for the agent are unstated (ReAct-style agents mentioned). Baselines unstated. Judge unstated.",
+    "results": "TS-Flow reduces harmful tool invocations of ReAct-style agents by 65% on average and improves benign task completion by approximately 10% under prompt injection attacks.",
+    "takeaways": "Proactive step-level guardrails using reinforcement learning can significantly reduce unsafe tool invocations in LLM agents while maintaining or improving benign task performance under attack.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7140316651": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A safety framework comprising architectural patterns for output validators, action sandboxes, PII detection pipelines, and budget-based circuit breakers to address hallucination, runaway actions, data leakage, and human-in-the-loop escalation.",
+    "experimental_setup": "Evaluation across production scenarios; specific benchmark, number of instances, base models, and comparison baselines are unstated.",
+    "results": "91% precision in hallucination detection, 96% F1-score in PII identification, and a 2.3% false positive rate for safety interventions.",
+    "takeaways": "Architectural patterns like output validators and circuit breakers can achieve high precision in safety checks for enterprise agents while maintaining low false positive rates.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7167424148": {
+   "placements": [
+    {
+     "decision_id": "D-0507",
+     "decision": "How are safety, policy, and behavioral constraints enforced on agent actions?",
+     "status": "open",
+     "option": "Dedicated oversight or validation agents (e.g., a 'superego' agent, LLM orchestrator acting as a safety evaluator, Supervisor-Worker, guardrails agent, CDI instructor, internal Safety LLM Agent, output validators, or composable roles like planner/executor/critic/synthesizer with governance-aware orchestration)"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "An agentic framework integrating deterministic indicator extraction, NLP, schema-guided LLM agents, graph-aware threat correlation, bounded risk scoring, and Human-in-the-Loop (HITL) governance to build a threat knowledge graph from heterogeneous sources.",
+    "experimental_setup": "Evaluation on safe demonstration CTI data; baseline unstated, N unstated, specific LLM model unstated.",
+    "results": "The prototype ingested 6 sources, extracted 36 entities, generated 33 relations, detected 11 threat events, identified 5 campaign candidates, and routed 8 items for HITL review.",
+    "takeaways": "Integrating schema-guided LLM agents with deterministic extraction and HITL governance can automate CTI extraction while maintaining traceability and analyst trust.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7172000903": {
+   "placements": [
+    {
+     "decision_id": "D-0547",
+     "decision": "How is safety and security enforced against malicious inputs or outputs?",
+     "status": "open",
+     "option": "Multi-layered defense combining filtering, guardrails, and verification"
+    }
+   ],
+   "screening": {
+    "context": "finance",
+    "mechanism": "A multi-layer defense framework for LLM banking assistants comprising input governance, prompt controls, orchestration policy enforcement, tool-layer safety guards, structured output filtering, response-risk scoring, and continuous monitoring.",
+    "experimental_setup": "Evaluated against synthesized and real-world banking dialogues using 48 attack models (SMS injection, data leakage, tool misuse). Base model is an instruction-tuned, medium-scale commercial LLM (specific name unstated). Compared against a baseline state (implied by the reduction in success rates).",
+    "results": "Decreased attack success rates from 68–79% to 14–24% across three attack styles. Introduced <11.8% average response time overhead, modest token increase, and false alarm rates <7%.",
+    "takeaways": "A layered defense-in-depth architecture can significantly reduce LLM-specific security risks in banking (prompt injection, data leakage) with acceptable performance overhead.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  }
+ }
+}

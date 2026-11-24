@@ -1,0 +1,233 @@
+{
+ "question": "Q2",
+ "extractions": {
+  "W4417299625": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Pre-action enforcement"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A lightweight, model-agnostic plug-in safety model (Thought-Aligner) that performs causal correction on unsafe intermediate thoughts before action execution, trained via two-stage contrastive learning on paired safe/unsafe thoughts.",
+    "experimental_setup": "Diverse agent-safety benchmarks, six LLMs, compared against state-of-the-art guardrails. Specific benchmark names, N, and judge criteria are unstated.",
+    "results": "Increases behavioral safety from ~50% to ~90% on average, exceeds SOTA guardrails by ~23%, improves helpfulness by ~5%, with low per-step latency.",
+    "takeaways": "Correcting intermediate thoughts rather than final outputs or modifying the base model can significantly enhance agent behavioral safety with minimal overhead.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W4415332657": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Post-hoc or continuous monitoring"
+    }
+   ],
+   "screening": {
+    "context": "healthcare",
+    "mechanism": "A personalized safety guardrail system that mines interaction history for stable user traits and real-time states to generate user-specific risk thresholds, combined with continuous monitoring components (Plan Monitor, Tool Firewall, Response Guard, Memory Guardian) that track cross-turn risk accumulation.",
+    "experimental_setup": "Evaluated in healthcare, finance, and daily life automation scenarios with diverse user profiles. Compared against LlamaGuard3 and AGrail. Specific benchmark names, N, and base models are unstated.",
+    "results": "The abstract states the system 'significantly outperforms' existing agent guardrails including LlamaGuard3 and AGrail, but no specific numerical metrics are provided.",
+    "takeaways": "Uniform guardrail policies are insufficient for LLM agents because safety is relative to user context and risk accumulates over multiple turns; a dynamic, personalized approach with continuous pipeline monitoring is required for effective safety.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7166867193": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Separate external agent or module"
+    },
+    {
+     "decision_id": "D-0566",
+     "decision": "How should the system handle the trade-off between safety and utility/performance?",
+     "status": "contested",
+     "option": "Optimize for a specific safety-utility trade-off metric (e.g., reducing attack success while preserving benign task utility)"
+    },
+    {
+     "decision_id": "D-0566",
+     "decision": "How should the system handle the trade-off between safety and utility/performance?",
+     "status": "contested",
+     "option": "Accept modest latency or approval overhead to ensure safety"
+    }
+   ],
+   "screening": {
+    "context": "software-engineering",
+    "mechanism": "A model-agnostic, plug-and-play 'Safety Sidecar' module that acts as a closed-loop controller by monitoring decision traces, retrieving repair exemplars from reflective memory, and using external verifiers to gate action release and memory updates.",
+    "experimental_setup": "Eight CWE scenarios, four representative LLMs (names unstated), baseline unstated, judged by objective vulnerability signals and functional correctness.",
+    "results": "Improved secure-solution rate by 2.9-11.2 percentage points; added 3.2s to end-to-end latency; average cost of 5.37e-4 per scenario.",
+    "takeaways": "Runtime safety control via reflection and external verification can be implemented as a portable, low-latency, and low-cost module that improves agent safety without significantly impacting efficiency.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7167088649": {
+   "placements": [
+    {
+     "decision_id": "D-0520",
+     "decision": "How is the trust and safety of agent actions verified or governed?",
+     "status": "contested",
+     "option": "Continuous intent-matching or dynamic trust scoring rather than static identity validation"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "Intent-Based Security (IBS) system comprising an Intent Verification Pipeline (IVP) that computes a dynamic trust score (tau) using Semantic Validity Score and Intent Drift Rate, periodic Intent Anchoring to re-inject the operator's intent vector into context every k turns, and a Bayesian-adjusted trust threshold to separate execute vs. block actions.",
+    "experimental_setup": "Evaluation covers various attack types and four leading LLM systems (specific models unstated). Compared against baseline attacks with 61.4% success rate. N (number of instances) unstated. Judge unstated.",
+    "results": "Average Attack Success Rate (ASR) reduced from 61.4% to 11.6% (81.1 percentage point drop) with full IVP and intent anchoring (k=5). Incorrect flag rate kept at 4.1%. Alerts emerge ~3.2 turns ahead of major behavior shifts.",
+    "takeaways": "Shifting trust mechanisms from identity/source validation to continuous intent-matching significantly reduces vulnerability to invisible threats in LLM agents, lowering attack success rates by over 80% while maintaining low false positives.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7164323515": {
+   "placements": [
+    {
+     "decision_id": "D-0598",
+     "decision": "Where in the agent pipeline should injection detection or blocking occur?",
+     "status": "contested",
+     "option": "Input/Pre-processing: Sanitize or filter the incoming prompt or tool response before it enters the main context."
+    }
+   ],
+   "screening": {
+    "context": "enterprise",
+    "mechanism": "A multilayered mitigation framework for prompt injection attacks comprising prompt sanitization, context isolation, input validation, AI guardrails, anomaly detection, and human-in-the-loop verification.",
+    "experimental_setup": "Experimental analysis of attack success rates and system robustness; specific benchmarks, base models, and baselines are unstated.",
+    "results": "Integrating multiple defensive layers significantly reduces attack success rates while improving system robustness and response reliability.",
+    "takeaways": "A multilayered defense combining sanitization, isolation, and verification is more effective than single-layer defenses against prompt injection in enterprise LLM applications.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7166348404": {
+   "placements": [
+    {
+     "decision_id": "D-0520",
+     "decision": "How is the trust and safety of agent actions verified or governed?",
+     "status": "contested",
+     "option": "Independent governance layer or separation of duties (e.g., separating reasoning from execution/evaluation, or using a distinct governance module)"
+    },
+    {
+     "decision_id": "D-0520",
+     "decision": "How is the trust and safety of agent actions verified or governed?",
+     "status": "contested",
+     "option": "Human-in-the-loop gating or runtime consent mechanisms"
+    }
+   ],
+   "screening": {
+    "context": "government",
+    "mechanism": "An electronic-governance framework for LLM-enabled agentic systems featuring bounded autonomy, allowlisted tools, controlled state/memory, verification loops, RBAC, audit logging, and human-in-the-loop gating.",
+    "experimental_setup": "Qualitative documentary analysis of policy/governance evidence, triangulated with maturity indicators, a platform vignette, and a reproducible open-data KPI baseline from a government complaint-escalation series. No head-to-head model comparison or ablation of the framework components is described.",
+    "results": "The study concludes that scalable public value depends on the proposed governance controls. It reports 'advanced service-experience maturity' and 'institutional transformation readiness' based on official indicators, but no specific performance metrics or comparative numbers are provided.",
+    "takeaways": "Public-sector deployment of agentic LLMs requires a governance framework with bounded autonomy, strict access controls, and auditability to ensure compliance and accountability.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  },
+  "W7165646966": {
+   "placements": [
+    {
+     "decision_id": "D-0504",
+     "decision": "Where should the policy enforcement logic for agent actions reside?",
+     "status": "contested",
+     "option": "Internal to the agent via prompt-level safeguards, schema validation, or model-specific fine-tuning"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A benchmark (HALLPERM) and two metrics (Implicit Privilege Escalation Rate and Semantic Risk Rate) for detecting hallucinated permissions and unsafe intent in LLM tool use, alongside an evaluation of a hardened system prompt as a mitigation.",
+    "experimental_setup": "768 evaluation instances, 16 models (names unstated), 6 tools. Compared against a baseline system prompt. Judged by automated metrics (IPER, SRR).",
+    "results": "Average IPER of 0.78% vs. average SRR of 65.95%. High-risk tools showed SRR > 80% with 0% IPER. Hardened prompt reduced IPER from 0.93% to 0.60% but increased SRR from 64.6% to 67.3%.",
+    "takeaways": "Structural schema compliance does not guarantee safety, as models frequently exhibit unsafe semantic intent despite adhering to tool parameters; parameter-level validation is insufficient without semantic-aware enforcement.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7170093703": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Defense-in-depth with multiple independent checkpoints"
+    }
+   ],
+   "screening": {
+    "context": "toy-benchmark",
+    "mechanism": "A four-layer defense-in-depth framework (TRACER-AI) that fuses semantic prompt-injection detection, continuous goal-integrity monitoring, contextual tool-risk control, and structured explainable security decisions into a dynamic risk score evaluated before action execution.",
+    "experimental_setup": "Synthetic adversarial testbed with 3,500 cases; held-out test set of 1,050 cases with unseen attack wording and benign decoys. Compared standalone prompt detector against full TRACER-AI configuration. Base models unstated.",
+    "results": "Standalone prompt detector: 0.679 accuracy, 0.575 F1, 0.760 ROC-AUC. Full TRACER-AI: 96.4% attack detection rate, 3.6% attack success rate, 99.0% benign task success, 1.0% false positives on the held-out test set.",
+    "takeaways": "Agent security benefits from multiple independent checkpoints spanning instruction intake, goal continuity, and execution-time tool authorization rather than relying solely on prompt filtering.",
+    "has_evaluation": true,
+    "controls": [
+     "head-to-head-same-instances"
+    ],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "high"
+   }
+  },
+  "W7172005070": {
+   "placements": [
+    {
+     "decision_id": "D-0501",
+     "decision": "Where in the agent pipeline should security and safety checks be enforced?",
+     "status": "contested",
+     "option": "Separate external agent or module"
+    }
+   ],
+   "screening": {
+    "context": "unstated",
+    "mechanism": "A multi-agent LLM framework comprising a Guardrail agent for safety/policy, a General-QA agent for intent interpretation, and a Recommender-Analyst agent for schema-aware API call generation to retrieve geospatial data.",
+    "experimental_setup": "Preliminary experiments under adversarial multi-turn settings; specific benchmarks, N, base models, and baselines are unstated.",
+    "results": "Prompt-level safety instructions improve robustness, but rare high-impact failures persist in API manipulation scenarios.",
+    "takeaways": "Prompt-level safety is insufficient for high-impact API manipulation failures, necessitating system-level intercept mechanisms like the Guardrail agent to balance safety, usability, and cost.",
+    "has_evaluation": true,
+    "controls": [],
+    "base_models": [],
+    "evidence_role": "primary",
+    "confidence": "medium"
+   }
+  }
+ }
+}

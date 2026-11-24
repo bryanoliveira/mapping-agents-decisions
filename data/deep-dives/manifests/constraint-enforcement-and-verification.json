@@ -1,0 +1,63 @@
+{
+ "theme": "Constraint Enforcement and Verification",
+ "eligible_for_agreement": false,
+ "n_works": 12,
+ "oa_pool": 6,
+ "works": [
+  {
+   "id": "W7152711569",
+   "title": "Generative Intent Prediction Agentic AI empowered Edge Service Function Chain Orchestration",
+   "date": "2026-01-01",
+   "cites": 1,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W7152711569.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7152711569/W7152711569.p01.L0001-0335.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7152711569/W7152711569.p02.L0336-0691.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7152711569/W7152711569.p03.L0692-1035.txt"
+   ]
+  },
+  {
+   "id": "W7202355330",
+   "title": "Dynamic Governance of Multi-LLM Agent Systems for Collaborative Conversational Outcomes",
+   "date": "2026-04-25",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W7202355330.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7202355330/W7202355330.p01.L0001-0316.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202355330/W7202355330.p02.L0317-0649.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202355330/W7202355330.p03.L0650-0849.txt"
+   ]
+  },
+  {
+   "id": "W7168273629",
+   "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs",
+   "date": "2026-07-14",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7168273629.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7168273629/W7168273629.p01.L0001-0459.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7168273629/W7168273629.p02.L0460-0892.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7168273629/W7168273629.p03.L0893-1085.txt"
+   ]
+  },
+  {
+   "id": "W7162330418",
+   "title": "AI-Readable Architecture: A New Abstraction Layer for AI-Augmented Software Development",
+   "date": "2026-05-19",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7162330418.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7162330418/W7162330418.p01.L0001-0461.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7162330418/W7162330418.p02.L0462-0673.txt"
+   ]
+  }
+ ]
+}

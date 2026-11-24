@@ -1,0 +1,145 @@
+{
+ "theme": "Memory and Context Management",
+ "extractions": [
+  {
+   "id": "W4393160747",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "An agent that autonomously gathers experiences from training tasks, extracts knowledge in natural language, and recalls these insights and past experiences to inform decisions at inference time without parametric updates.",
+   "experimental_setup": "Training tasks and inference tasks are mentioned but specific benchmarks, N, base models, and baselines are unstated. Judging method is unstated.",
+   "results": "Consistent enhancement in performance as the agent accumulates experiences. Specific metrics and numbers are not provided in the abstract.",
+   "takeaways": "LLM agents can learn from their own experiences and extract reusable natural-language insights to improve performance on new tasks without fine-tuning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4393160097",
+   "stratum": "seminal",
+   "context": "robotics-embodied",
+   "mechanism": "An embodied LLM agent that uses a verbalized trajectory and visual observations (landmarks extracted from instructions and checked for visibility via CLIP) as contextual prompts for incremental action selection.",
+   "experimental_setup": "Two VLN datasets (names unstated), evaluated against previous state-of-the-art. Base LLM model unstated. Uses in-context learning (2 examples) and fine-tuning on a few thousand examples.",
+   "results": "Achieves around 25% relative improvement in task completion over previous state-of-the-art on two datasets after fine-tuning.",
+   "takeaways": "Verbalizing visual observations and trajectory history as text prompts allows an LLM agent to effectively perform incremental navigation in visual environments, significantly improving task completion rates when fine-tuned.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4409346832",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A training-free LLM agent that generates Python code for analog circuits using a feedback-enhanced flow with domain-specific prompts and a tool library that archives successful designs as reusable modular sub-circuits.",
+   "experimental_setup": "A custom benchmark for analog circuit tasks; compared against other LLM-based methods and standard GPT-4o; specific N, base models for baselines, and judging criteria unstated.",
+   "results": "Successfully designed 20 circuits, which is 5 more than standard GPT-4o.",
+   "takeaways": "A training-free agent with feedback loops and a reusable component library can outperform standard LLMs in analog circuit design tasks.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4o"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7172172188",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A framework called MemHarness that uses a unified policy model to critique and reconstruct retrieved past experiences conditioned on the current state, rather than replaying them verbatim, trained end-to-end with GRPO.",
+   "experimental_setup": "Benchmarks: ALFWorld, WebShop. Baselines: pure RL, static memory-augmented agents. Base models: unstated. N: unstated. Judge: unstated.",
+   "results": "MemHarness substantially outperforms pure RL and static memory-augmented baselines on ALFWorld and WebShop, showing strong robustness in OOD scenarios. Analysis shows it prevents negative transfer and improves intrinsic reasoning capabilities.",
+   "takeaways": "Reconstructing retrieved memories to fit the current context is more effective than verbatim replay for LLM agents, and this reconstruction objective can serve as latent guidance during training to improve reasoning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W7171797689",
+   "stratum": "frontier",
+   "context": "robotics-embodied",
+   "mechanism": "A vision-language-model agentic system (EAA) with a flexible task-manager architecture, tool-augmented actions via MCP, and optional long-term memory to automate microscopy workflows.",
+   "experimental_setup": "Demonstrated at an imaging beamline at the Advanced Photon Source. Tasks include automated zone plate focusing, natural language-described feature search, and interactive data acquisition. Baselines, specific metrics, and N are unstated.",
+   "results": "Qualitative demonstration of automated zone plate focusing, feature search, and data acquisition. No quantitative metrics reported in the abstract.",
+   "takeaways": "Vision-capable agents with tool-augmented actions and flexible task management can automate complex experimental microscopy workflows, reducing operational burden and expertise barriers.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7202167518",
+   "stratum": "frontier",
+   "context": "simulation",
+   "mechanism": "An offline LLM-based generative AI agent using Mistral-7B-Instruct on local hardware (Ollama), integrating a Retrieval-Augmented Generation (RAG) pipeline with a curated local corpus and a caching mechanism for latency reduction.",
+   "experimental_setup": "Evaluated on representative queries comparing the RAG-augmented system against an LLM-only baseline. Specific number of queries, judge identity, and exact baseline configuration unstated.",
+   "results": "100% factual accuracy on representative queries (vs 60% hallucination rate in LLM-only baseline); 35% reduction in average query latency.",
+   "takeaways": "Combining offline local LLM deployment with a grounded RAG pipeline and caching can eliminate hallucinations and significantly improve latency for domain-specific, privacy-sensitive applications.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "Mistral-7B-Instruct"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4403662537",
+   "stratum": "typical",
+   "context": "software-engineering",
+   "mechanism": "A system integrating LLM agents with graph database interfaces extracted from code repositories, allowing the agent to construct and execute graph queries for structural code navigation and context retrieval.",
+   "experimental_setup": "Evaluated on CrossCodeEval, SWE-bench, and EvoCodeBench, plus five real-world coding applications. Baselines and specific metrics are not detailed in the abstract.",
+   "results": "Demonstrates competitive performance and potential in academic and real-world environments.",
+   "takeaways": "Integrating LLM agents with graph database interfaces extracted from code repositories provides a generalizable method for precise, structure-aware context retrieval that overcomes the low recall of similarity-based retrieval and the task-specificity of manual tools.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W7114782805",
+   "stratum": "typical",
+   "context": "finance",
+   "mechanism": "A conceptual LLM-based multi-agent architecture for financial decision support integrating Chain-of-Thought, self-consistency, Retrieval-Augmented Generation (RAG), and a structured dialogue between Strategist, Critic, and Moderator agents with verification guardrails.",
+   "experimental_setup": null,
+   "results": null,
+   "takeaways": "Synthesizing prompt engineering, RAG, and multi-agent workflows into a structured architecture with specialized roles and verification guardrails can improve the accuracy, reproducibility, and auditability of LLM-based financial decision support.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4415269918",
+   "stratum": "typical",
+   "context": "toy-benchmark",
+   "mechanism": "A method (T3) that tracks belief deviation in LLM agents during active reasoning and truncates reinforcement learning training trajectories when excessive deviation is detected to suppress uninformative tail effects and preserve credit for informative prefixes.",
+   "experimental_setup": "5 challenging tasks, base models unstated, baselines unstated, N unstated",
+   "results": "Performance gains of up to 30 points and token cost reduction of up to 34% across 5 tasks.",
+   "takeaways": "Tracking and controlling belief deviation by truncating RL trajectories improves training stability and performance in active reasoning agents.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

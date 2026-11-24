@@ -1,0 +1,131 @@
+{
+ "theme": "Learning and Adaptation",
+ "eligible_for_agreement": true,
+ "n_works": 478,
+ "oa_pool": 172,
+ "works": [
+  {
+   "id": "W4364384540",
+   "title": "OpenAGI: When LLM Meets Domain Experts",
+   "date": "2023-04-10",
+   "cites": 76,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4364384540.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p01.L0001-0433.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p02.L0434-0914.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p03.L0915-1464.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p04.L1465-2044.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p05.L2045-2092.txt"
+   ]
+  },
+  {
+   "id": "W4399205331",
+   "title": "Stance Detection with Collaborative Role-Infused LLM-Based Agents",
+   "date": "2024-05-28",
+   "cites": 63,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4399205331.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4399205331/W4399205331.p01.L0001-0317.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399205331/W4399205331.p02.L0318-0647.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4399205331/W4399205331.p03.L0648-0868.txt"
+   ]
+  },
+  {
+   "id": "W4393160097",
+   "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+   "date": "2024-03-24",
+   "cites": 58,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4393160097.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4393160097/W4393160097.p01.L0001-0346.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393160097/W4393160097.p02.L0347-0699.txt"
+   ]
+  },
+  {
+   "id": "W7165673607",
+   "title": "Towards Cybersecurity Superintelligence",
+   "date": "2026-06-23",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7165673607.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7165673607/W7165673607.p01.L0001-0627.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7165673607/W7165673607.p02.L0628-1098.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7165673607/W7165673607.p03.L1099-1388.txt"
+   ]
+  },
+  {
+   "id": "W7165950301",
+   "title": "BIM Design Assistant Driven by LLM Agents",
+   "date": "2026-06-22",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7165950301.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7165950301/W7165950301.p01.L0001-0378.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7165950301/W7165950301.p02.L0379-0702.txt"
+   ]
+  },
+  {
+   "id": "W7165192912",
+   "title": "VERIFY-DD: An Evidence-Grounded Agentic AI Framework for Hallucination Detection and Mitigation in LLM-Assisted Drug Discovery",
+   "date": "2026-06-17",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7165192912.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7165192912/W7165192912.p01.L0001-0448.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7165192912/W7165192912.p02.L0449-0576.txt"
+   ]
+  },
+  {
+   "id": "W7166010731",
+   "title": "AI-agent-based system for fact-checking support using large language models",
+   "date": "2025-02-07",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7166010731.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7166010731/W7166010731.p01.L0001-0523.txt"
+   ]
+  },
+  {
+   "id": "W4415084824",
+   "title": "Improving Retrospective Language Agents via Joint Policy Gradient Optimization",
+   "date": "2025-03-03",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415084824.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415084824/W4415084824.p01.L0001-0381.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415084824/W4415084824.p02.L0382-0764.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415084824/W4415084824.p03.L0765-1219.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415084824/W4415084824.p04.L1220-1735.txt"
+   ]
+  },
+  {
+   "id": "W4416744807",
+   "title": "Multi-Agent LLM Approach for Moderating E-Commerce Customer Service Responses",
+   "date": "2025-11-10",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416744807.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416744807/W4416744807.p01.L0001-0319.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416744807/W4416744807.p02.L0320-0526.txt"
+   ]
+  }
+ ]
+}

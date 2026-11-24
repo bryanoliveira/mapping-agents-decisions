@@ -1,0 +1,132 @@
+{
+ "theme": "System Architecture and Configuration",
+ "eligible_for_agreement": true,
+ "n_works": 494,
+ "oa_pool": 201,
+ "works": [
+  {
+   "id": "W4404641323",
+   "title": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+   "date": "2024-11-23",
+   "cites": 110,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4404641323.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p01.L0001-0323.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p02.L0324-0860.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p03.L0861-1223.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p04.L1224-1518.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p05.L1519-1803.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404641323/W4404641323.p06.L1804-1850.txt"
+   ]
+  },
+  {
+   "id": "W4364384540",
+   "title": "OpenAGI: When LLM Meets Domain Experts",
+   "date": "2023-04-10",
+   "cites": 76,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4364384540.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p01.L0001-0433.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p02.L0434-0914.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p03.L0915-1464.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p04.L1465-2044.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4364384540/W4364384540.p05.L2045-2092.txt"
+   ]
+  },
+  {
+   "id": "W4384812233",
+   "title": "ChatDev: Communicative Agents for Software Development",
+   "date": "2023-07-16",
+   "cites": 71,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4384812233.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4384812233/W4384812233.p01.L0001-0375.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4384812233/W4384812233.p02.L0376-0775.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4384812233/W4384812233.p03.L0776-0869.txt"
+   ]
+  },
+  {
+   "id": "W7171468711",
+   "title": "An Agentic AI Framework for Sectional Analysis of Reinforced Concrete Columns when Subjected to Fire",
+   "date": "2026-07-27",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171468711.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p01.L0001-0356.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p02.L0357-0716.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p03.L0717-0870.txt"
+   ]
+  },
+  {
+   "id": "W7170144439",
+   "title": "LLM-Supervised Point Cloud Processing: From Unsupervised 3D Scene-Graph Generation to Interactive Scene Manipulation",
+   "date": "2026-07-23",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7170144439.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7170144439/W7170144439.p01.L0001-0380.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7170144439/W7170144439.p02.L0381-0490.txt"
+   ]
+  },
+  {
+   "id": "W7168203863",
+   "title": "Sketch2Simulation: Automating Flowsheet Generation Via Multi-Agent Large Language Models",
+   "date": "2026-07-13",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7168203863.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7168203863/W7168203863.p01.L0001-0058.txt"
+   ]
+  },
+  {
+   "id": "W7131066418",
+   "title": "AI-Driven Production Support: Applying Large Language Models and Model Context Protocol to Distributed Systems Diagnostics",
+   "date": "2026-02-01",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7131066418.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7131066418/W7131066418.p01.L0001-0436.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7131066418/W7131066418.p02.L0437-0450.txt"
+   ]
+  },
+  {
+   "id": "W4413703364",
+   "title": "Automated Market Intelligence: A Multi-Agent Approach with MCP",
+   "date": "2025-08-26",
+   "cites": 1,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4413703364.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4413703364/W4413703364.p01.L0001-0221.txt"
+   ]
+  },
+  {
+   "id": "W4416170128",
+   "title": "Designing Agent-Native Automation in n8n: A Scalable Framework Integrating AI Agents, Multi-Agent Systems, and Retrieval-Augmented Generation",
+   "date": "2025-11-13",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416170128.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416170128/W4416170128.p01.L0001-0425.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416170128/W4416170128.p02.L0426-0509.txt"
+   ]
+  }
+ ]
+}

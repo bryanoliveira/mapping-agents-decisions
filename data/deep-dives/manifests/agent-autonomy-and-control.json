@@ -1,0 +1,73 @@
+{
+ "theme": "Agent Autonomy and Control",
+ "eligible_for_agreement": false,
+ "n_works": 17,
+ "oa_pool": 5,
+ "works": [
+  {
+   "id": "W7172232045",
+   "title": "Experiences of Using Agentic AI to Fill Tooling Gaps in a Security Operations Centers",
+   "date": "2026-01-01",
+   "cites": 1,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W7172232045.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7172232045/W7172232045.p01.L0001-0326.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172232045/W7172232045.p02.L0327-0483.txt"
+   ]
+  },
+  {
+   "id": "W4417275640",
+   "title": "Agent Safety Alignment via Reinforcement Learning",
+   "date": "2025-07-11",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417275640.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417275640/W4417275640.p01.L0001-0507.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417275640/W4417275640.p02.L0508-0716.txt"
+   ]
+  },
+  {
+   "id": "W4417002357",
+   "title": "STRIDE: A Systematic Framework for Selecting AI Modalities -- Agentic AI, AI Assistants, or LLM Calls",
+   "date": "2025-12-01",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417002357.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417002357/W4417002357.p01.L0001-0473.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417002357/W4417002357.p02.L0474-0606.txt"
+   ]
+  },
+  {
+   "id": "W4416071110",
+   "title": "Comparative Analysis of Multi-Agent Architectures for Entity Relationship Classification",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416071110.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416071110/W4416071110.p01.L0001-0368.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416071110/W4416071110.p02.L0369-0500.txt"
+   ]
+  },
+  {
+   "id": "W4417295438",
+   "title": "EpiPlanAgent: Agentic Automated Epidemic Response Planning",
+   "date": "2025-12-11",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W4417295438.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4417295438/W4417295438.p01.L0001-0491.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4417295438/W4417295438.p02.L0492-1123.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "theme": "Memory and Context Management",
+ "eligible_for_agreement": true,
+ "n_works": 1926,
+ "oa_pool": 578,
+ "works": [
+  {
+   "id": "W4393160747",
+   "title": "ExpeL: LLM Agents Are Experiential Learners",
+   "date": "2024-03-24",
+   "cites": 116,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4393160747.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4393160747/W4393160747.p01.L0001-0398.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393160747/W4393160747.p02.L0399-0728.txt"
+   ]
+  },
+  {
+   "id": "W4393160097",
+   "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+   "date": "2024-03-24",
+   "cites": 58,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4393160097.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4393160097/W4393160097.p01.L0001-0346.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4393160097/W4393160097.p02.L0347-0699.txt"
+   ]
+  },
+  {
+   "id": "W4409346832",
+   "title": "AnalogCoder: Analog Circuit Design via Training-Free Code Generation",
+   "date": "2025-04-11",
+   "cites": 54,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4409346832.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4409346832/W4409346832.p01.L0001-0345.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4409346832/W4409346832.p02.L0346-0653.txt"
+   ]
+  },
+  {
+   "id": "W7172172188",
+   "title": "MemHarness: Memory Is Reconstructed, Not Replayed",
+   "date": "2026-07-30",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7172172188.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7172172188/W7172172188.p01.L0001-0461.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172172188/W7172172188.p02.L0462-0969.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172172188/W7172172188.p03.L0970-1133.txt"
+   ]
+  },
+  {
+   "id": "W7171797689",
+   "title": "Experiment automation agents: automating materials characterization with vision language model agents",
+   "date": "2026-07-30",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171797689.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171797689/W7171797689.p01.L0001-0562.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171797689/W7171797689.p02.L0563-1142.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171797689/W7171797689.p03.L1143-1739.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171797689/W7171797689.p04.L1740-2043.txt"
+   ]
+  },
+  {
+   "id": "W7202167518",
+   "title": "Solar GenAI: An Offline LLM-Based Generative AI Agent for Solar Photovoltaics in Malaysia",
+   "date": "2026-07-28",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7202167518.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7202167518/W7202167518.p01.L0001-0334.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202167518/W7202167518.p02.L0335-0575.txt"
+   ]
+  },
+  {
+   "id": "W4403662537",
+   "title": "CodexGraph: Bridging Large Language Models and Code Repositories via Code Graph Databases",
+   "date": "2024-08-07",
+   "cites": 1,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4403662537.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4403662537/W4403662537.p01.L0001-0468.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403662537/W4403662537.p02.L0469-1091.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4403662537/W4403662537.p03.L1092-1146.txt"
+   ]
+  },
+  {
+   "id": "W7114782805",
+   "title": "Prompt Engineering in Finance: An LLM-Based Multi-Agent Architecture for Decision Support",
+   "date": "2025-07-01",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7114782805.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7114782805/W7114782805.p01.L0001-0628.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7114782805/W7114782805.p02.L0629-0824.txt"
+   ]
+  },
+  {
+   "id": "W4415269918",
+   "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning",
+   "date": "2025-10-14",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415269918.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p01.L0001-0431.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p02.L0432-0848.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p03.L0849-1393.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p04.L1394-1922.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415269918/W4415269918.p05.L1923-2440.txt"
+   ]
+  }
+ ]
+}

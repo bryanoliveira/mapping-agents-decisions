@@ -1,0 +1,154 @@
+{"decision_id": "D-0788", "groups": [], "note": ""}
+{"decision_id": "D-0852", "groups": [], "note": ""}
+{"decision_id": "D-0834", "groups": [], "note": ""}
+{"decision_id": "D-0931", "groups": [], "note": ""}
+{"decision_id": "D-0985", "groups": [], "note": ""}
+{"decision_id": "D-0941", "groups": [], "note": ""}
+{"decision_id": "D-0882", "groups": [], "note": ""}
+{"decision_id": "D-0900", "groups": [], "note": ""}
+{"decision_id": "D-0759", "groups": [], "note": ""}
+{"decision_id": "D-0842", "groups": [], "note": ""}
+{"decision_id": "D-0789", "groups": [], "note": ""}
+{"decision_id": "D-0819", "groups": [], "note": ""}
+{"decision_id": "D-0906", "groups": [], "note": ""}
+{"decision_id": "D-0945", "groups": [], "note": ""}
+{"decision_id": "D-0982", "groups": [[1, 2]], "note": "Web-based interface through which users access the agent system."}
+{"decision_id": "D-0983", "groups": [], "note": ""}
+{"decision_id": "D-0956", "groups": [], "note": ""}
+{"decision_id": "D-0920", "groups": [[0, 2]], "note": "Training-free, non-parametric adaptation through synthesized natural-language knowledge or memory updates."}
+{"decision_id": "D-0895", "groups": [], "note": ""}
+{"decision_id": "D-0927", "groups": [], "note": ""}
+{"decision_id": "D-0939", "groups": [], "note": ""}
+{"decision_id": "D-0978", "groups": [], "note": ""}
+{"decision_id": "D-0905", "groups": [], "note": ""}
+{"decision_id": "D-0947", "groups": [], "note": ""}
+{"decision_id": "D-0981", "groups": [], "note": ""}
+{"decision_id": "D-0916", "groups": [], "note": ""}
+{"decision_id": "D-0971", "groups": [], "note": ""}
+{"decision_id": "D-1049", "groups": [], "note": ""}
+{"decision_id": "D-1048", "groups": [], "note": ""}
+{"decision_id": "D-1039", "groups": [], "note": ""}
+{"decision_id": "D-1057", "groups": [], "note": ""}
+{"decision_id": "D-1119", "groups": [], "note": ""}
+{"decision_id": "D-1070", "groups": [], "note": ""}
+{"decision_id": "D-1095", "groups": [], "note": ""}
+{"decision_id": "D-1033", "groups": [], "note": ""}
+{"decision_id": "D-1111", "groups": [], "note": ""}
+{"decision_id": "D-1025", "groups": [], "note": ""}
+{"decision_id": "D-1103", "groups": [], "note": ""}
+{"decision_id": "D-1051", "groups": [], "note": ""}
+{"decision_id": "D-1060", "groups": [], "note": ""}
+{"decision_id": "D-1053", "groups": [], "note": ""}
+{"decision_id": "D-1139", "groups": [], "note": ""}
+{"decision_id": "D-1096", "groups": [], "note": ""}
+{"decision_id": "D-1046", "groups": [], "note": ""}
+{"decision_id": "D-1087", "groups": [], "note": ""}
+{"decision_id": "D-1114", "groups": [], "note": ""}
+{"decision_id": "D-1044", "groups": [], "note": ""}
+{"decision_id": "D-1113", "groups": [], "note": ""}
+{"decision_id": "D-1132", "groups": [], "note": ""}
+{"decision_id": "D-0086", "groups": [], "note": ""}
+{"decision_id": "D-0752", "groups": [], "note": ""}
+{"decision_id": "D-0181", "groups": [[1, 8]], "note": "External rule-based or deterministic validators that check outputs."}
+{"decision_id": "D-0139", "groups": [], "note": ""}
+{"decision_id": "D-0295", "groups": [], "note": ""}
+{"decision_id": "D-0964", "groups": [[22, 26]], "note": "Graph-guided synthesis of verifiable web QA data (web or knowledge graph expansion)."}
+{"decision_id": "D-0379", "groups": [[11, 27]], "note": "Dynamic scheduling of agent work (heartbeat-triggered or otherwise)."}
+{"decision_id": "D-0617", "groups": [], "note": ""}
+{"decision_id": "D-0986", "groups": [[0, 3]], "note": "Local or edge deployment of open-source LLMs for privacy."}
+{"decision_id": "D-0673", "groups": [], "note": ""}
+{"decision_id": "D-0751", "groups": [], "note": ""}
+{"decision_id": "D-0408", "groups": [], "note": ""}
+{"decision_id": "D-0369", "groups": [], "note": ""}
+{"decision_id": "D-0007", "groups": [[1, 5], [8, 12]], "note": "Group 1: load tool schemas on demand (lazy loading, progressive disclosure). Group 2: compress the context text itself (semantic or behavior-equivalent token compression)."}
+{"decision_id": "D-0754", "groups": [[3, 28]], "note": "Retrieval-augmented generation over external knowledge (on-premises deployment is incidental)."}
+{"decision_id": "D-0215", "groups": [], "note": ""}
+{"decision_id": "D-0363", "groups": [[2, 3], [5, 6]], "note": "Group 1: lifelong-learning benchmark of interdependent, skill-grounded tasks. Group 2: multi-agent debate framework (with or without memory masking)."}
+{"decision_id": "D-0068", "groups": [], "note": ""}
+{"decision_id": "D-0963", "groups": [[3, 4]], "note": "Dense step- or turn-level process rewards scoring intermediate actions."}
+{"decision_id": "D-0373", "groups": [[0, 2]], "note": "Fixed number of agents with predefined specialized roles."}
+{"decision_id": "D-0146", "groups": [], "note": ""}
+{"decision_id": "D-0794", "groups": [], "note": ""}
+{"decision_id": "D-0380", "groups": [[0, 1]], "note": "Dynamically refine or prune inter-agent communication links."}
+{"decision_id": "D-1021", "groups": [], "note": ""}
+{"decision_id": "D-0090", "groups": [], "note": ""}
+{"decision_id": "D-0374", "groups": [[2, 4], [7, 9], [11, 12]], "note": "Group 1: fixed set of predefined specialized agents for workflow steps. Group 2: structured debate among specialized agents adjudicated by a judge. Group 3: heterogeneous team mixing models or vendors to break correlated biases."}
+{"decision_id": "D-0887", "groups": [], "note": ""}
+{"decision_id": "D-0321", "groups": [[0, 8]], "note": "Deterministic graph-based orchestration outside the LLM (graph state, DAG kernels, LangGraph)."}
+{"decision_id": "D-0646", "groups": [], "note": ""}
+{"decision_id": "D-0426", "groups": [[7, 8], [10, 11]], "note": "Group 1: classify the query and route it to a matching pipeline (e.g., FAQ vs RAG vs Text-to-SQL). Group 2: semantic retrieval and multi-criteria ranking of candidate agents or tools."}
+{"decision_id": "D-0874", "groups": [], "note": ""}
+{"decision_id": "D-1020", "groups": [], "note": ""}
+{"decision_id": "D-0886", "groups": [], "note": ""}
+{"decision_id": "D-0087", "groups": [[7, 11]], "note": "Keep an auditable immutable history of memory changes (append-only logs, versioning, audit trails)."}
+{"decision_id": "D-0029", "groups": [], "note": ""}
+{"decision_id": "D-0967", "groups": [[0, 4]], "note": "Fine-tune the underlying model on domain or task data."}
+{"decision_id": "D-0236", "groups": [[0, 2, 3]], "note": "Write domain knowledge directly into the prompt or prompt template."}
+{"decision_id": "D-0239", "groups": [], "note": ""}
+{"decision_id": "D-0238", "groups": [[0, 1]], "note": "Fine-tuning or continued training on domain data."}
+{"decision_id": "D-0162", "groups": [], "note": ""}
+{"decision_id": "D-0160", "groups": [[2, 5]], "note": "Code generation as the execution output, with search or automated judging of candidates."}
+{"decision_id": "D-0385", "groups": [[5, 6]], "note": "Local offline deployment of small open-source LLMs."}
+{"decision_id": "D-0161", "groups": [[2, 5]], "note": "Native function calling by the LLM over predefined tool methods."}
+{"decision_id": "D-0158", "groups": [[0, 6]], "note": "Multi-round debate among LLM agents."}
+{"decision_id": "D-0865", "groups": [], "note": ""}
+{"decision_id": "D-0639", "groups": [[6, 7], [9, 10], [12, 13, 14]], "note": "Group 1: deterministically constrained autoformalization workflow. Group 2: unified computational model that predicts actions and triggers dialogue. Group 3: measured HR operational efficiency gains."}
+{"decision_id": "D-0641", "groups": [[1, 2], [3, 4], [9, 10]], "note": "Group 1: qualitative coding of failure modes. Group 2: counterfactual replay of agent runs to attribute failures. Group 3: error taxonomy for classifying failures."}
+{"decision_id": "D-0233", "groups": [], "note": ""}
+{"decision_id": "D-0862", "groups": [], "note": ""}
+{"decision_id": "D-0237", "groups": [[3, 4]], "note": "Explicit rule-based or normative frameworks that govern the workflow."}
+{"decision_id": "D-0156", "groups": [[8, 9]], "note": "LLM-prompted social simulation agents."}
+{"decision_id": "D-0154", "groups": [], "note": ""}
+{"decision_id": "D-0640", "groups": [], "note": ""}
+{"decision_id": "D-0159", "groups": [[1, 2, 3], [5, 6]], "note": "Group 1: iterative refinement driven by external execution or verifier feedback (tests, provers, APIs, measurements). Group 2: Reflexion-style self-reflection loops."}
+{"decision_id": "D-0006", "groups": [[1, 4]], "note": "Dual-memory architecture separating episodic and working memory."}
+{"decision_id": "D-0112", "groups": [], "note": ""}
+{"decision_id": "D-0235", "groups": [[0, 5], [1, 2]], "note": "Group 1: LLM controller that selects and orchestrates external expert models (including via MCP). Group 2: direct integration of specialized non-LLM domain models."}
+{"decision_id": "D-0642", "groups": [[0, 1], [7, 8]], "note": "Group 1: nested or hierarchical refinement loops for output correction. Group 2: self-evolution module that iteratively improves from trajectory data."}
+{"decision_id": "D-0157", "groups": [[2, 6, 7], [8, 9]], "note": "Group 1: hierarchical task decomposition (with parallel execution or multimodal subtasks as details). Group 2: translation of natural language into an intermediate representation."}
+{"decision_id": "D-0638", "groups": [[4, 5], [9, 10]], "note": "Group 1: comparison against baselines showing improvement. Group 2: multi-agent consensus protocol with formal or typed outcomes."}
+{"decision_id": "D-0155", "groups": [[0, 1, 2]], "note": "A deterministic layer outside the LLM gates or intercepts its actions and outputs before they take effect."}
+{"decision_id": "D-0234", "groups": [[0, 1, 10, 12], [4, 5]], "note": "Group 1: knowledge graph or ontology as the knowledge store. Group 2: digital twin simulation of the physical system."}
+{"decision_id": "D-0152", "groups": [], "note": ""}
+{"decision_id": "D-0400", "groups": [[5, 6]], "note": "Heterogeneous specialized agents or models whose outputs are combined by summative reasoning."}
+{"decision_id": "D-0863", "groups": [], "note": ""}
+{"decision_id": "D-0149", "groups": [[13, 15]], "note": "Bi-level optimization (including with textual gradients)."}
+{"decision_id": "D-0240", "groups": [], "note": ""}
+{"decision_id": "D-0151", "groups": [[7, 19, 22]], "note": "Integration of multimodal inputs through a unified pipeline."}
+{"decision_id": "D-0153", "groups": [[10, 11]], "note": "Automated chaos engineering."}
+{"decision_id": "D-0384", "groups": [[11, 12], [21, 28]], "note": "Group 1: event-driven reactive loop where environmental changes trigger agent behaviors. Group 2: modular multi-agent pipeline of specialized roles ending in validation and refinement."}
+{"decision_id": "D-0150", "groups": [[3, 11], [4, 5]], "note": "Group 1: declarative policies compiled into or enforced as action-level guards. Group 2: external runtime that intercepts and governs agent execution out of band."}
+{"decision_id": "D-0111", "groups": [[1, 2], [5, 6], [10, 11]], "note": "Group 1: persistent version-controlled filesystem (e.g., Git-backed). Group 2: shared cross-agent knowledge base. Group 3: multiple distinct persistent memory stores (episodic, procedural, etc.)."}
+{"decision_id": "D-0864", "groups": [[1, 9], [4, 16]], "note": "Group 1: adversarial challenge among role-specialized agents that generate, challenge and verify each other's outputs. Group 2: central orchestrator delegating to specialist and verifier/critic agents."}
+{"decision_id": "D-0637", "groups": [[2, 3, 5]], "note": "Hybrid evaluation combining human annotators or experts with AI agents."}
+{"decision_id": "D-0924", "groups": [], "note": ""}
+{"decision_id": "D-0861", "groups": [[3, 23], [7, 35], [13, 14]], "note": "Group 1: execution-based evaluation in real environments. Group 2: confidence calibration and quality assessment. Group 3: performance comparison against traditional or state-of-the-art query engines."}
+{"decision_id": "D-0636", "groups": [[29, 39]], "note": "Controlled comparison of three deployment architectures (platform-managed, custom multi-agent, direct API)."}
+{"decision_id": "D-0110", "groups": [[0, 6], [14, 18]], "note": "Group 1: embedding similarity search over vector stores and semantic caches. Group 2: caching plan templates or subgoals for reuse."}
+{"decision_id": "D-0163", "groups": [], "note": ""}
+{"decision_id": "D-0401", "groups": [[0, 16], [4, 8, 9], [5, 12, 26]], "note": "Group 1: static functional division into specialized agents (planner, executor, verifier, etc.). Group 2: split the task or input into parts processed separately, then merge. Group 3: debate or dialectic discussion among agents to reach consensus."}
+{"decision_id": "D-0398", "groups": [[5, 16], [33, 54]], "note": "Group 1: iterative adversarial loop between attacker (hacker) and defender (fixer) agents. Group 2: hierarchical delegation to specialized subagents."}
+{"decision_id": "D-0643", "groups": [[17, 18]], "note": "Experience-grounded agent frameworks that retrieve historical cases or evidence for prediction."}
+{"decision_id": "D-0635", "groups": [[15, 28]], "note": "Benchmarks graded deterministically from realistic workflow states."}
+{"decision_id": "D-0772", "groups": [[2, 7], [4, 9], [11, 14]], "note": "Group 1: direct calls to domain-specific tools and APIs. Group 2: knowledge graphs (including code knowledge graphs). Group 3: hybrid workflow dividing work between the LLM and deterministic code."}
+{"decision_id": "D-0969", "groups": [[0, 9], [2, 8], [3, 18]], "note": "Group 1: general-purpose LLM used as is with prompting as the reasoning engine. Group 2: supervised fine-tuning of model weights on domain data. Group 3: open-source or small models, fine-tuned or specialized."}
+{"decision_id": "D-0656", "groups": [[3, 18], [8, 22], [28, 47], [54, 58]], "note": "Group 1: LLM-as-judge with calibrated rubrics. Group 2: stage- or process-level auditing of agent failures. Group 3: continuous multi-dimensional evaluation on production telemetry. Group 4: trajectory-level scoring against expert rubrics or golden trajectories."}
+{"decision_id": "D-0860", "groups": [[0, 45], [1, 11, 14], [2, 22], [26, 28]], "note": "Group 1: feedback-driven debugging and repair loops on executed code. Group 2: dedicated reviewer or validation agent that critiques another agent's output for revision. Group 3: internal reflection modules in the reasoning loop. Group 4: reflector module that refines decisions from past outcomes and experience."}
+{"decision_id": "D-0399", "groups": [[0, 20, 21], [1, 3, 25], [2, 11], [4, 9], [5, 18], [6, 13], [8, 16, 43], [29, 33], [30, 37]], "note": "Group 1: single-agent architecture (with tools or memory). Group 2: centralized coordinator directing specialized worker agents. Group 3: decentralized peer agents without a central orchestrator. Group 4: fixed deterministic workflow or supervisor engine. Group 5: role-based collaboration among specialized agents. Group 6: iterative collaboration with review or peer-review feedback loops. Group 7: independent agents whose outputs are aggregated by consensus or voting. Group 8: sequential pipeline of role-specialized agents. Group 9: hybrid of deterministic rule-based logic and LLM agents."}
+{"decision_id": "D-0960", "groups": [[0, 16, 34], [1, 19]], "note": "Group 1: reinforcement learning with step-level or domain-aware reward signals. Group 2: joint evolution of policy and natural-language critic agents."}
+{"decision_id": "D-0290", "groups": [[0, 55], [1, 44], [6, 17], [16, 79], [19, 64], [21, 31], [27, 42], [33, 40], [34, 38]], "note": "Group 1: structured multi-round debate among agents. Group 2: hierarchical role decomposition (analyzer/executor). Group 3: predefined deterministic workflow topology. Group 4: LangGraph-style graph orchestration with shared reducer state. Group 5: asynchronous event or message-passing layer. Group 6: dedicated conflict-resolution and synthesis layer. Group 7: hybrid RL policy plus LLM communication. Group 8: deterministic rule engine paired with LLM agents. Group 9: latent or embedding-level communication in place of text."}
+{"decision_id": "D-0386", "groups": [[11, 14], [13, 61]], "note": "Group 1: supervisor or controller agent coordinating specialized sub-agents. Group 2: edge or edge-cloud deployment of the agent stack."}
+{"decision_id": "D-0866", "groups": [[1, 28], [4, 9], [20, 21]], "note": "Group 1: multi-layered validation pipeline combining several checks. Group 2: rubric-based scoring of outputs by an LLM judge. Group 3: local (possibly quantized) LLM deployment for privacy and control."}
+{"decision_id": "D-0859", "groups": [[0, 1], [2, 51], [4, 38], [6, 35], [9, 10], [15, 41], [18, 50], [20, 21, 49], [23, 28], [26, 31]], "note": "Group 1: validation in a simulation or digital twin. Group 2: unit test pass rates. Group 3: pre-production testing synchronized with production. Group 4: code quality metrics evaluated after generation. Group 5: blockchain or cryptographic verification. Group 6: constraint-aware adaptation checking domain constraints. Group 7: counterexample-guided inductive synthesis with inductive logic programming. Group 8: external deterministic non-AI verification. Group 9: dedicated verifier agent inspecting outputs against constraints. Group 10: LLM agent that simulates unit testing without real execution."}
+{"decision_id": "D-0147", "groups": [[5, 6], [10, 11], [12, 43], [22, 23]], "note": "Group 1: LLM paired with mathematical optimization algorithms. Group 2: hybrid of rule-based systems and LLM reasoning. Group 3: hybrid LLM and reinforcement learning. Group 4: contextual bandit decision-making."}
+{"decision_id": "D-0368", "groups": [[0, 1], [3, 11], [8, 57, 62], [9, 34], [13, 53], [14, 72], [16, 75], [22, 56], [28, 39], [30, 59], [38, 60]], "note": "Group 1: hierarchical architecture with a manager delegating to specialists. Group 2: fixed pipeline of specialized agents for distinct stages. Group 3: agent topology generated or grown dynamically at runtime. Group 4: adversarial dialectic between opposing agents. Group 5: decentralized agents deciding independently without cross-communication. Group 6: independent generation aggregated by voting or selection. Group 7: agents with distinct personas or personality traits. Group 8: graph-based coordination of specialized agents. Group 9: hybrid of deterministic models or execution with LLM agents. Group 10: single-agent system. Group 11: multi-agent reinforcement learning over LLM agents."}
+{"decision_id": "D-0148", "groups": [[0, 62], [2, 26, 74], [6, 12], [7, 19, 98], [14, 33, 53, 64], [27, 77], [54, 71], [63, 93], [68, 69]], "note": "Group 1: iterative plan/act/reflect (or learn) loop. Group 2: sequential pipeline of specialized agents. Group 3: three-stage perception, planning and execution loop. Group 4: LLM orchestrator that decomposes queries and routes subtasks to specialized models or tools. Group 5: separate planner and executor. Group 6: single-agent system (optionally with tools). Group 7: tiered hierarchy of autonomy levels. Group 8: planner, executor and verifier/validator roles. Group 9: hybrid reinforcement-learning agent paired with an LLM agent."}
+{"decision_id": "D-0109", "groups": [[0, 57], [1, 8], [4, 64, 74], [6, 34], [7, 33], [20, 39], [26, 54], [41, 65], [55, 58]], "note": "Group 1: compression policy learned with reinforcement learning. Group 2: bounded memory with score-based eviction or compression. Group 3: prefix or KV-cache reuse. Group 4: step-level compression of reasoning traces. Group 5: summarization of history into compact structured memory. Group 6: subgoal-level progress summaries. Group 7: multi-granularity storage keeping both raw and summarized layers. Group 8: dependency-aware pruning of context. Group 9: internalizing procedural context into model weights."}
+{"decision_id": "D-0232", "groups": [[0, 20, 40], [2, 11, 38, 39], [3, 23], [6, 7], [10, 28], [34, 35]], "note": "Group 1: standard dense-vector RAG. Group 2: graph-based retrieval over knowledge graphs. Group 3: agentic iterative or multi-agent RAG. Group 4: tool and API calls to fetch (live) data. Group 5: sensor and structured-identifier data feeds. Group 6: RAG combined with fine-tuning."}
+{"decision_id": "D-0858", "groups": [[4, 5, 33], [9, 10], [15, 16], [21, 22], [27, 61]], "note": "Group 1: execution, compiler and debugger feedback for iterative repair. Group 2: adaptive compute allocation by uncertainty or difficulty. Group 3: memory-augmented reinforcement learning. Group 4: outcome verification against ground truth. Group 5: panel of peer-review or validator agents reaching consensus."}
+{"decision_id": "D-0713", "groups": [[0, 18], [2, 3], [16, 56]], "note": "Group 1: single-agent architecture with internal loops. Group 2: multi-agent orchestration with specialized roles. Group 3: two-agent generate-and-analyze refinement loop."}
+{"decision_id": "D-0634", "groups": [[8, 9], [35, 54], [50, 51], [53, 60]], "note": "Group 1: scoring of harm-enabling actions. Group 2: accuracy compared against baselines. Group 3: pass@k and pass^k rates for peak versus consistent performance. Group 4: agreement between LLM evaluators and human judgments."}
+{"decision_id": "D-0108", "groups": [[3, 39, 88], [5, 95], [6, 7, 8, 120, 121], [9, 15, 122, 123], [11, 48], [13, 186, 189, 215], [16, 49], [17, 195], [18, 90], [20, 182], [22, 190], [23, 201], [24, 93, 94], [25, 42, 89, 140, 143, 146], [61, 165, 209], [172, 199]], "note": "Group 1: explicit memory module for experience inside the agent loop. Group 2: persistent memory modules that distill insights and strategies. Group 3: persistent multi-layer (e.g., three-layer) memory. Group 4: multi-tier memory (raw, atomic, synthesized; with index caching). Group 5: agent-specific role-aligned memory that evolves with the agent. Group 6: shared memory module for multi-agent collaboration. Group 7: agentic workflows that manage and extend memory. Group 8: dedicated memory agent inside a deterministic multi-stage pipeline. Group 9: file-based persistent memory (e.g., identity files). Group 10: 3D spatial memory for physical grounding. Group 11: trajectory memory organized into overlapping semantic units. Group 12: agent-centric semantic memory with relative coordinates. Group 13: knowledge graph as the persistent memory store. Group 14: explicit belief state over latent states. Group 15: hybrid vector plus knowledge-graph memory. Group 16: associative graph memory."}
+{"decision_id": "D-0113", "groups": [[0, 124], [22, 140], [40, 61, 173], [42, 106], [43, 95], [44, 170], [45, 78], [46, 111], [47, 186], [48, 53], [49, 55], [50, 183], [51, 71, 103], [60, 125], [64, 82, 159], [70, 102], [72, 164], [76, 92], [77, 97], [79, 134], [110, 142]], "note": "Group 1: RAG-based long-term memory. Group 2: subgoal-chunked working memory that folds completed subgoals. Group 3: provenance-based memory management. Group 4: structured writing pipelines with consolidation. Group 5: stateless or memoryless architecture. Group 6: selective persistence of reusable context categories. Group 7: injecting weighted incident memories with self-critique prompts. Group 8: skill and lineage extraction from trajectories. Group 9: write-time admission control and curation. Group 10: recursively evolving skill library. Group 11: deterministic identity/persona layer decoupled from the LLM. Group 12: selective, utility-driven forgetting. Group 13: policy-driven memory governance with provenance and budget isolation. Group 14: hierarchical working/episodic/semantic memory tiers. Group 15: graph memory with spreading activation and decay. Group 16: State Twin replicas of the environment. Group 17: optic-inspired projected reads and authorized write regions. Group 18: shared asymmetrically compressed KV cache pool. Group 19: copy-on-write state replication for cheap snapshots. Group 20: skills stored in model weights. Group 21: multi-factor scoring of memories for decay, forgetting and retrieval."}
+{"decision_id": "D-0383", "groups": [[0, 233, 344], [3, 234, 345], [4, 235, 346], [5, 236, 347], [6, 237, 348], [7, 238, 349], [8, 239, 350], [9, 240, 351], [10, 111, 241, 352], [11, 242, 243, 353, 354], [12, 244, 355], [13, 245, 356], [14, 246, 247, 357, 358], [15, 248, 359], [16, 249, 360], [1, 110, 250, 361], [17, 251, 362], [2, 252, 253, 254, 363, 364, 365], [18, 255, 366], [19, 256, 367], [20, 257, 368], [230, 310, 399, 445, 472], [21, 47, 123, 388], [23, 52, 144, 161], [116, 261], [27, 118, 127, 136, 154, 160, 212, 227, 288, 291, 312, 315], [124, 162, 193, 228, 278, 290, 327, 329, 369, 371, 390, 402, 408, 440, 460, 470], [29, 96, 125, 139, 282, 285, 317, 389, 401, 407, 432, 458], [28, 89, 275, 276], [85, 274, 311, 459], [33, 101], [34, 75], [31, 78], [37, 149, 152], [41, 271], [44, 145], [77, 91, 129], [183, 313], [32, 379], [373, 385], [151, 400], [73, 155, 319, 403, 449], [178, 321, 471], [410, 425], [335, 398]], "note": "Group 1: single agent with task blueprints. Group 2: single agent with cross-task generalization. Group 3: single agent with baseline feature analysis. Group 4: single agent with CTG feature analysis. Group 5: single agent with decelerations feature analysis. Group 6: single agent with accelerations feature analysis. Group 7: single agent with variability feature analysis. Group 8: single agent with vulnerability detection. Group 9: single agent with execution security. Group 10: single agent with security governance (framework). Group 11: single agent deriving cybersecurity goals from scenarios. Group 12: single agent with threat/scenario generation. Group 13: single agent with simulation validation and success-rate metrics. Group 14: single agent with legality feedback. Group 15: single agent with claim verification. Group 16: single agent with self-reflection. Group 17: single agent with contextual richness. Group 18: single agent with memory (components, archive, influence). Group 19: single agent with a knowledge repository. Group 20: single agent with repository code graphs. Group 21: single agent with automated qualitative coding. Group 22: monolithic single-agent system (often a baseline). Group 23: single agent with modular internal components. Group 24: single agent with external tool integration. Group 25: single agent with memory and tool invocation. Group 26: multi-agent system with specialized roles. Group 27: central orchestrator or supervisor coordinating specialized worker agents. Group 28: sequential multi-agent pipeline of stages. Group 29: multi-agent debate. Group 30: generator-critic (writer-reviewer) agent pair. Group 31: multi-agent with a verification layer in the loop. Group 32: multi-agent negotiation with critique or mediation. Group 33: multi-agent role-play simulation (e.g., student/professor). Group 34: multi-agent social or opinion-dynamics simulation. Group 35: multi-agent adversarial generation. Group 36: two-agent message-passing system. Group 37: dynamically formed agent teams generated at runtime. Group 38: sub-agents for distinct cognitive functions. Group 39: multi-agent system with shared RAG memory. Group 40: agentic RAG workflow. Group 41: parallel multi-agent collaboration. Group 42: hybrid of traditional ML components and LLM agents. Group 43: hybrid of deterministic rule-based steps and LLM agents. Group 44: hybrid BDI agents with deterministic decisions (HADD). Group 45: layered governance architecture."}
+{"decision_id": "D-0782", "groups": [], "note": ""}

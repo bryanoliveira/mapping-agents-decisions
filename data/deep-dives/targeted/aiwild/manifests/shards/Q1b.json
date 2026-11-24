@@ -1,0 +1,120 @@
+{
+ "question": "Q1",
+ "title": "Is what the map calls *settled* measured or asserted?",
+ "decisions": [
+  "D-0434",
+  "D-0522",
+  "D-0540",
+  "D-0536",
+  "D-0533",
+  "D-0502",
+  "D-0575"
+ ],
+ "mode": "all",
+ "n_works_carrying": 61,
+ "n_oa": 11,
+ "n_readable": 11,
+ "unreadable": [],
+ "works": [
+  {
+   "id": "W4403884175",
+   "title": "Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents",
+   "date": "2024-10-03",
+   "cites": 6,
+   "type": "preprint",
+   "words": 22235,
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4403884175.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4403884175/W4403884175.p01.L0001-0445.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4403884175/W4403884175.p02.L0446-0811.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4403884175/W4403884175.p03.L0812-1330.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4403884175/W4403884175.p04.L1331-1777.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4403884175/W4403884175.p05.L1778-2317.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4403884175/W4403884175.p06.L2318-2551.txt"
+   ]
+  },
+  {
+   "id": "W4414383951",
+   "title": "SciFi-Benchmark: Leveraging Science Fiction To Improve Robot Behavior",
+   "date": "2025-03-12",
+   "cites": 0,
+   "type": "preprint",
+   "words": 78122,
+   "decisions": [
+    [
+     "D-0522",
+     "What is the primary unit of analysis for safety enforcement in agentic systems?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4414383951.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p01.L0001-0309.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p02.L0310-0760.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p03.L0761-1219.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p04.L1220-1674.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p05.L1675-2175.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p06.L2176-2596.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p07.L2597-2941.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p08.L2942-3453.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p09.L3454-3826.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p10.L3827-4188.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p11.L4189-4587.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p12.L4588-4963.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p13.L4964-5342.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p14.L5343-5702.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p15.L5703-6020.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p16.L6021-6314.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p17.L6315-6656.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p18.L6657-6996.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p19.L6997-7384.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4414383951/W4414383951.p20.L7385-7563.txt"
+   ]
+  },
+  {
+   "id": "W7167088649",
+   "title": "Intent-Based Security: Replacing Identity-Centric Trust in Autonomous AI Agentic Systems",
+   "date": "2026-01-01",
+   "cites": 0,
+   "type": "article",
+   "words": 5672,
+   "decisions": [
+    [
+     "D-0434",
+     "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7167088649.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7167088649/W7167088649.p01.L0001-0361.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7167088649/W7167088649.p02.L0362-0516.txt"
+   ]
+  },
+  {
+   "id": "W7166348404",
+   "title": "Electronic Governance Controls for AI-Enabled Agentic Large Language Models in Digital Government (Compliance-by-Design and Evidence-Linked Evaluation)",
+   "date": "2026-06-20",
+   "cites": 0,
+   "type": "article",
+   "words": 9265,
+   "decisions": [
+    [
+     "D-0434",
+     "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7166348404.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p01.L0001-0441.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p02.L0442-0923.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7166348404/W7166348404.p03.L0924-1284.txt"
+   ]
+  }
+ ],
+ "shard": "b"
+}

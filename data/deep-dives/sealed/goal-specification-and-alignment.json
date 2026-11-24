@@ -1,0 +1,66 @@
+{
+ "theme": "Goal Specification and Alignment",
+ "extractions": [
+  {
+   "id": "W4398156927",
+   "stratum": "seminal",
+   "context": "unstated",
+   "mechanism": "An analytical framework using metrics of task customizability, transparency, and complexity to evaluate the usability of Auto-regressive LLM prompting paradigms, and a conceptual mapping of free-form text inputs to four specific cognitive behaviors in LLMs.",
+   "experimental_setup": "Analysis of two LLM types and six task-specific channels; no empirical benchmark, dataset size, or specific model names stated.",
+   "results": "Qualitative conclusion that AR-LLM prompting paradigms are superior in usability and better imitate human-like cognitive behaviors compared to other modalities.",
+   "takeaways": "Free-form text prompting in AR-LLMs offers higher usability and transparency than other modalities and can be leveraged to elicit specific cognitive behaviors for autonomous and multi-agent deployment.",
+   "has_evaluation": false,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4399115805",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "A structural causal game (SCG) framework that formalizes human-AI interaction to identify the optimal Nash Equilibrium matching human desires, combined with a 'pre-policy intervention' learned via a reinforcement learning-like algorithm to steer agent policy selection.",
+   "experimental_setup": "Gridworld environments and dialogue scenarios with LLMs. Baselines unstated, specific LLMs unstated, number of instances unstated, metric for 'effectiveness' unstated.",
+   "results": "The abstract claims the algorithm demonstrates adaptability and potential effectiveness but provides no specific quantitative metrics or comparison numbers.",
+   "takeaways": "Structural causal games can be used to formalize human-AI alignment problems, and a learned pre-policy intervention can steer agents toward specific desirable Nash Equilibria in multi-agent settings.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4399510221",
+   "stratum": "seminal",
+   "context": "software-engineering",
+   "mechanism": "Decoupling context retrieval from the rest of the repository-level code editing pipeline to isolate and evaluate the role of reasoning in gathering relevant code context.",
+   "experimental_setup": "Experiments focusing solely on context retrieval in repository-level code editing tasks. Specific benchmarks, number of instances, base models, and comparison baselines are not stated in the abstract.",
+   "results": "Reasoning improves the precision of gathered context but lacks the ability to identify its sufficiency.",
+   "takeaways": "Reasoning enhances context retrieval precision in code editing but fails to determine if the retrieved context is sufficient, highlighting the need for specialized tools or mechanisms for sufficiency checking.",
+   "has_evaluation": true,
+   "controls": [],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  },
+  {
+   "id": "W4399836710",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "A frozen pretrained language model paired with a small trained planner that predicts a continuous action vector to steer controlled generation, treating each dialogue utterance as an action in a game-theoretic framework.",
+   "experimental_setup": "Evaluated on the Sotopia platform; compared against GPT-4; specific metrics, N, and baseline details unstated.",
+   "results": "DAT-steered LLaMA model surpasses GPT-4's performance on Sotopia; reveals a potential new attack surface in red-teaming.",
+   "takeaways": "Freezing the base LLM and training a separate planner to output continuous action vectors allows for goal-directed dialogue steering without the language degradation associated with direct reward optimization.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "LLaMA",
+    "GPT-4"
+   ],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

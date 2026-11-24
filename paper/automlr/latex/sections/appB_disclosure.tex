@@ -1,0 +1,14 @@
+
+
+
+
+
+\paragraph{Agent(s) / model(s) used}
+The research result in the first part of this paper was produced by an autonomous agent system, not by us directly. A persistent orchestrator agent running on claude-opus-5 planned the pipeline, wrote and executed its scripts, and supervised worker agents. The bulk stages --- screening, taxonomy induction and node synthesis --- ran on the local open-weight checkpoint \texttt{Qwen3.8-27B-FP8}, served by vLLM at the configuration stated in \cref{sec:p2-agent}. The full-text reading stage used worker agents on \fact{F-460} commercial models: gpt-5.6-sol, claude-opus-5 and gemini-3.7-flash. Reviewer agents assessed each draft against guidelines we set: \fact{F-730} rounds, \fact{F-731} reports, \fact{F-732} distinct reviewer models and \fact{F-733} recorded blockers. We set the goal and the brief, made the \fact{F-707} recorded interventions described in \cref{sec:p2-interventions}, validated each stage design, and analyzed the result. After peer review we directed the analyses of threshold sensitivity, field-wise agreement and query recall (\cref{tab:sensitivity,tab:fieldwise}, \cref{sec:app_queries}); an agent on claude-opus-5.5 ran them, with judge subagents on the same model, over the frozen store. The roles are separated throughout: the agent system produced the evidence and the draft; we directed it and take accountability for the submission.
+
+\begin{itemize}
+  \item[$\boxtimes$] A human author has curated this work and verified every claim,
+    figure, methodology detail, and reference.
+  \item[$\boxtimes$] A human author takes full accountability for the submission as
+    a human-authored, human-verified artifact.
+\end{itemize}

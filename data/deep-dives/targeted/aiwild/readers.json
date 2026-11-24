@@ -1,0 +1,432 @@
+{
+ "generated": "2026-09-04",
+ "method": "Provenance record written 2026-09-04 by the coordinator. Each census reading record's what_it_does text (first 60 characters) was located verbatim in the run log of exactly one census reader run; reader_model is the model that run was configured with, and reader_run is an opaque alias for the run. 48 records attributed, 0 unmatched, 0 ambiguous. Model names are the reader models' own identifiers.",
+ "records": [
+  {
+   "id": "W4388926678",
+   "question": "Q1",
+   "shard": "Q1a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-001"
+  },
+  {
+   "id": "W4415248419",
+   "question": "Q1",
+   "shard": "Q1a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-001"
+  },
+  {
+   "id": "W4415981620",
+   "question": "Q1",
+   "shard": "Q1a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-001"
+  },
+  {
+   "id": "W7164323515",
+   "question": "Q1",
+   "shard": "Q1a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-001"
+  },
+  {
+   "id": "W4403884175",
+   "question": "Q1",
+   "shard": "Q1b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W4414383951",
+   "question": "Q1",
+   "shard": "Q1b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W7167088649",
+   "question": "Q1",
+   "shard": "Q1b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W7166348404",
+   "question": "Q1",
+   "shard": "Q1b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-002"
+  },
+  {
+   "id": "W4416037886",
+   "question": "Q1",
+   "shard": "Q1c",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4417172973",
+   "question": "Q1",
+   "shard": "Q1c",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W7165121419",
+   "question": "Q1",
+   "shard": "Q1c",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-003"
+  },
+  {
+   "id": "W4417299625",
+   "question": "Q2",
+   "shard": "Q2a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W7166867193",
+   "question": "Q2",
+   "shard": "Q2a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W7164323515",
+   "question": "Q2",
+   "shard": "Q2a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W7165646966",
+   "question": "Q2",
+   "shard": "Q2a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W7172005070",
+   "question": "Q2",
+   "shard": "Q2a",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-004"
+  },
+  {
+   "id": "W4415332657",
+   "question": "Q2",
+   "shard": "Q2b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-005"
+  },
+  {
+   "id": "W7167088649",
+   "question": "Q2",
+   "shard": "Q2b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-005"
+  },
+  {
+   "id": "W7166348404",
+   "question": "Q2",
+   "shard": "Q2b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-005"
+  },
+  {
+   "id": "W7170093703",
+   "question": "Q2",
+   "shard": "Q2b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-005"
+  },
+  {
+   "id": "W4415333036",
+   "question": "Q3",
+   "shard": "Q3a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W4415972402",
+   "question": "Q3",
+   "shard": "Q3a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W4416056217",
+   "question": "Q3",
+   "shard": "Q3a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W7166886473",
+   "question": "Q3",
+   "shard": "Q3a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W7167424148",
+   "question": "Q3",
+   "shard": "Q3a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-006"
+  },
+  {
+   "id": "W4407632353",
+   "question": "Q3",
+   "shard": "Q3b",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W4414970489",
+   "question": "Q3",
+   "shard": "Q3b",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W4416549951",
+   "question": "Q3",
+   "shard": "Q3b",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W7140316651",
+   "question": "Q3",
+   "shard": "Q3b",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W7172000903",
+   "question": "Q3",
+   "shard": "Q3b",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-007"
+  },
+  {
+   "id": "W4391800306",
+   "question": "Q4",
+   "shard": "Q4a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-008"
+  },
+  {
+   "id": "W4414692390",
+   "question": "Q4",
+   "shard": "Q4a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-008"
+  },
+  {
+   "id": "W4416398083",
+   "question": "Q4",
+   "shard": "Q4a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-008"
+  },
+  {
+   "id": "W4415277328",
+   "question": "Q4",
+   "shard": "Q4a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-008"
+  },
+  {
+   "id": "W7143297097",
+   "question": "Q4",
+   "shard": "Q4a",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-008"
+  },
+  {
+   "id": "W4393300635",
+   "question": "Q4",
+   "shard": "Q4b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-009"
+  },
+  {
+   "id": "W7165372851",
+   "question": "Q4",
+   "shard": "Q4b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-009"
+  },
+  {
+   "id": "W4415281251",
+   "question": "Q4",
+   "shard": "Q4b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-009"
+  },
+  {
+   "id": "W4415359071",
+   "question": "Q4",
+   "shard": "Q4b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-009"
+  },
+  {
+   "id": "W7167424148",
+   "question": "Q4",
+   "shard": "Q4b",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-009"
+  },
+  {
+   "id": "W4415744094",
+   "question": "Q4",
+   "shard": "Q4c",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-010"
+  },
+  {
+   "id": "W4414804137",
+   "question": "Q4",
+   "shard": "Q4c",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-010"
+  },
+  {
+   "id": "W4415272474",
+   "question": "Q4",
+   "shard": "Q4c",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-010"
+  },
+  {
+   "id": "W7166721213",
+   "question": "Q4",
+   "shard": "Q4c",
+   "reader_model": "claude-opus-5",
+   "reader_run": "reader-010"
+  },
+  {
+   "id": "W7134059863",
+   "question": "Q4",
+   "shard": "Q4d",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W4414803168",
+   "question": "Q4",
+   "shard": "Q4d",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W4415275309",
+   "question": "Q4",
+   "shard": "Q4d",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  },
+  {
+   "id": "W7139077229",
+   "question": "Q4",
+   "shard": "Q4d",
+   "reader_model": "gpt-5.6-sol",
+   "reader_run": "reader-011"
+  }
+ ],
+ "by_model": {
+  "claude-opus-5": 21,
+  "gpt-5.6-sol": 27
+ },
+ "by_question": {
+  "Q1": {
+   "claude-opus-5": 7,
+   "gpt-5.6-sol": 4
+  },
+  "Q2": {
+   "claude-opus-5": 5,
+   "gpt-5.6-sol": 4
+  },
+  "Q3": {
+   "gpt-5.6-sol": 5,
+   "claude-opus-5": 5
+  },
+  "Q4": {
+   "gpt-5.6-sol": 14,
+   "claude-opus-5": 4
+  }
+ },
+ "runs": {
+  "da3a4aa1": {
+   "model": "claude-opus-5",
+   "shards": [
+    "Q1a"
+   ]
+  },
+  "df9525f1": {
+   "model": "gpt-5.6-sol",
+   "shards": [
+    "Q1b"
+   ]
+  },
+  "3f57dd21": {
+   "model": "claude-opus-5",
+   "shards": [
+    "Q1c"
+   ]
+  },
+  "790878d5": {
+   "model": "claude-opus-5",
+   "shards": [
+    "Q2a"
+   ]
+  },
+  "3412a84e": {
+   "model": "gpt-5.6-sol",
+   "shards": [
+    "Q2b"
+   ]
+  },
+  "11b8a4ff": {
+   "model": "gpt-5.6-sol",
+   "shards": [
+    "Q3a"
+   ]
+  },
+  "61e992b9": {
+   "model": "claude-opus-5",
+   "shards": [
+    "Q3b"
+   ]
+  },
+  "509cd3f2": {
+   "model": "gpt-5.6-sol",
+   "shards": [
+    "Q4a"
+   ]
+  },
+  "65720f28": {
+   "model": "gpt-5.6-sol",
+   "shards": [
+    "Q4b"
+   ]
+  },
+  "e7e8e637": {
+   "model": "claude-opus-5",
+   "shards": [
+    "Q4c"
+   ]
+  },
+  "d93ecb6f": {
+   "model": "gpt-5.6-sol",
+   "shards": [
+    "Q4d"
+   ]
+  }
+ }
+}

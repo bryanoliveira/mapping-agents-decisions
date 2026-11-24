@@ -1,0 +1,97 @@
+{
+ "question": "Q1",
+ "title": "Is what the map calls *settled* measured or asserted?",
+ "decisions": [
+  "D-0434",
+  "D-0522",
+  "D-0540",
+  "D-0536",
+  "D-0533",
+  "D-0502",
+  "D-0575"
+ ],
+ "mode": "all",
+ "n_works_carrying": 61,
+ "n_oa": 11,
+ "n_readable": 11,
+ "unreadable": [],
+ "works": [
+  {
+   "id": "W4388926678",
+   "title": "Evil Geniuses: Delving into the Safety of LLM-based Agents",
+   "date": "2023-11-20",
+   "cites": 6,
+   "type": "preprint",
+   "words": 7185,
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4388926678.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4388926678/W4388926678.p01.L0001-0356.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4388926678/W4388926678.p02.L0357-0706.txt"
+   ]
+  },
+  {
+   "id": "W4415248419",
+   "title": "LlamaFirewall: An open source guardrail system for building secure AI agents",
+   "date": "2025-05-06",
+   "cites": 1,
+   "type": "preprint",
+   "words": 17278,
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415248419.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415248419/W4415248419.p01.L0001-0410.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415248419/W4415248419.p02.L0411-0861.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415248419/W4415248419.p03.L0862-1249.txt"
+   ]
+  },
+  {
+   "id": "W4415981620",
+   "title": "ToolTweak: An Attack on Tool Selection in LLM-based Agents",
+   "date": "2025-10-02",
+   "cites": 0,
+   "type": "preprint",
+   "words": 8627,
+   "decisions": [
+    [
+     "D-0540",
+     "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W4415981620.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415981620/W4415981620.p01.L0001-0476.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W4415981620/W4415981620.p02.L0477-1034.txt"
+   ]
+  },
+  {
+   "id": "W7164323515",
+   "title": "Prompt Injection Attacks and Mitigation Strategies in Advanced Large Language Model Applications",
+   "date": "2026-06-11",
+   "cites": 0,
+   "type": "article",
+   "words": 2930,
+   "decisions": [
+    [
+     "D-0533",
+     "How should defense layers be combined?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild/text/W7164323515.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild/text/parts/W7164323515/W7164323515.p01.L0001-0410.txt"
+   ]
+  }
+ ],
+ "shard": "a"
+}

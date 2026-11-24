@@ -1,0 +1,1951 @@
+{
+ "Memory and Context Management": {
+  "Context Window Budgeting and Compression": {
+   "Memory Compression and Bounding Strategies": [
+    "How is agent memory bounded or compressed to manage resource constraints?",
+    "How is long-horizon context bounded or compressed?",
+    "How should agent memory and context be managed as history grows or when dealing with large tool catalogs?",
+    "How should the system address the 'relinking' vulnerability in summarization/compression?"
+   ],
+   "Context Window Budgeting and Compression": [
+    "How is agent memory and context managed to reduce cost and latency?",
+    "How is agent memory managed to handle context window limits or long-running tasks?",
+    "How is the agent's context window managed to prevent overflow from large tool outputs or long histories?",
+    "How is the agent's context window or prompt content determined at runtime?",
+    "How is the scope of work or context allocated for a task?",
+    "How is the size or granularity of retrieved context determined?",
+    "How should context and metadata be managed to optimize token consumption and latency?"
+   ]
+  },
+  "External Knowledge Integration and RAG": {
+   "External Knowledge Structuring and Access": [
+    "How are external knowledge sources structured for retrieval by the agent?",
+    "How is the agent's knowledge base managed as it scales or becomes fragmented?",
+    "How is the scope of external knowledge access configured for the agent?",
+    "How should organizational or procedural knowledge be stored for enterprise agents?"
+   ],
+   "External Knowledge Integration and RAG": [
+    "How are unstructured data sources (e.g., scientific documents) made accessible to agents?",
+    "How is the RAG pipeline optimized or adapted?",
+    "How is the format and architecture of agent context structured for structured data?",
+    "How is the retrieval mechanism structured for RAG?",
+    "How should the system handle the integration of unstructured or domain-specific knowledge?"
+   ]
+  },
+  "Input Processing and Standardization": {
+   "Input Processing and Standardization": [
+    "How is agent behavior and instruction managed over time?",
+    "How is agent context and instructions standardized across the system?",
+    "How is agent context or memory surfaced to the agent for self-management?",
+    "How is the agent's input processed to improve accuracy or standardization?",
+    "How is the input context prepared for the LLM to improve accuracy and efficiency?"
+   ]
+  },
+  "Knowledge Grounding and Hallucination Mitigation": {
+   "Knowledge Augmentation and Grounding": [
+    "How is the LLM's knowledge of the domain augmented to improve accuracy and reduce hallucination?",
+    "How is the agent's decision-making grounded in external data or evidence?",
+    "How is the agent's knowledge grounded to improve accuracy and reduce hallucination in domain-specific tasks?",
+    "How is the agent's knowledge or context augmented, acquired, and utilized to improve task performance?",
+    "What is the primary mechanism for grounding the LLM to reduce hallucination?"
+   ],
+   "Knowledge Grounding and Hallucination Mitigation": [
+    "How is the agent's ability to handle belief updates improved?",
+    "How is the agent's interaction with the environment or repository constrained to prevent hallucination or context blindness?",
+    "How is the agent's state or belief updated in response to new evidence?",
+    "How is the authority or trustworthiness of external data sources (retrieved context, tool outputs) managed?",
+    "How should the agent handle uncertainty or insufficient evidence in memory tasks?"
+   ]
+  },
+  "Long-Horizon State and Persistence": {
+   "Long-Horizon Execution and Context Handling": [
+    "How is agent memory and state managed during execution?",
+    "How is agent memory and state managed to support reasoning and context?",
+    "How is agent memory or context managed during long-horizon tasks?",
+    "How is long-horizon agent memory and state management engineered?",
+    "How is long-horizon context or state handled during execution?",
+    "How is the agent's reasoning process structured to maintain stability in long-context or multi-turn tasks?"
+   ],
+   "Long-Context Optimization and Degradation Prevention": [
+    "How is context or memory managed to prevent information overload, leakage, or contamination?",
+    "How is long-context history managed to prevent information loss or token overflow?",
+    "How is long-context information managed to mitigate focus issues or positional bias?",
+    "How is long-context information processed to prevent forgetting or degradation?"
+   ],
+   "Persistence, Identity, and Multi-Agent Consistency": [
+    "How is agent identity and state persisted across sessions or stateless calls?",
+    "How is agent state and communication managed in production-scale systems?",
+    "How is long-term agent state or identity managed?",
+    "How should agents synchronize or share state to prevent information contamination and hallucination?"
+   ],
+   "Long-Horizon State and Persistence": [
+    "How is agent execution state and history represented for inspection or manipulation?",
+    "How is agent memory or experience management handled during execution or training?",
+    "How is agent state and history managed for security and control purposes?",
+    "How is agent state persistence and divergence from operator knowledge managed?",
+    "How is state or context represented for consistency in long-horizon or multi-step tasks?"
+   ]
+  },
+  "Memory Architecture and Representation": {
+   "Memory and Skill Data Structures": [
+    "How are skills and memories represented for storage and retrieval?",
+    "How is agent memory and state represented, structured, and managed for persistence?",
+    "How is agent memory structured and managed as context grows?",
+    "How is agent memory structured to manage context and history?",
+    "How is memory and knowledge structured for retrieval?",
+    "How is the internal data structure of agent memory organized?",
+    "How is the structure of agent memory or retrieved context defined?",
+    "How is the structure of long-term memory organized?",
+    "How should the structure of the agent's memory or skill library be organized?"
+   ],
+   "Environmental and State Representation": [
+    "How is the agent's context or state represented?",
+    "How is the agent's environment represented to the LLM?",
+    "How is the agent's interaction with the environment represented?",
+    "How is the agent's knowledge of the environment or tools represented?",
+    "How is the agent's long-term experience or knowledge represented and stored?",
+    "How is the complexity of the environmental or task representation managed for the LLM?"
+   ],
+   "Memory Architecture and Representation": [
+    "How is the relationship between the LLM and the memory system architecturally defined?",
+    "What model architecture is used to perform memory operations (ingestion, retrieval, consolidation)?",
+    "What type of content is stored in long-term memory?"
+   ]
+  },
+  "Memory Ingestion and Consolidation": {
+   "Memory Ingestion and Consolidation": [
+    "How is memory written or consolidated?",
+    "How is the memory write/update process managed?",
+    "How is the reliability of memory writes ensured?",
+    "How should the system determine what information to write into long-term memory?",
+    "When and how is memory updated or consolidated?"
+   ]
+  },
+  "Memory Maintenance and Integrity": {
+   "Conflict and Redundancy Resolution": [
+    "How are conflicts between new and existing memory records handled?",
+    "How are conflicts or redundancies in memory resolved?",
+    "How is long-term agent memory structured to handle contradictions and historical queries?",
+    "How should conflicting, evolving, or new information be integrated into existing memory?"
+   ],
+   "Update, Correction, and Retention": [
+    "How is agent memory extracted and maintained?",
+    "How is memory managed for correction and rollback?",
+    "How is the agent's long-term memory or knowledge base updated and managed over time?",
+    "How is the retention and decay of memory facts managed over time?"
+   ],
+   "Memory Maintenance and Integrity": [
+    "How is agent memory managed to prevent semantic drift, leakage, or inconsistency over time?",
+    "How is memory integrity, consistency, and security maintained against corruption or drift?",
+    "How is the trust and provenance of persistent agent memory managed?",
+    "How should the system verify the integrity and quality of memory updates or transitions?"
+   ]
+  },
+  "Memory Retrieval and Injection": {
+   "Retrieval Mechanism Implementation": [
+    "How is the agent's retrieval and query handling mechanism structured to manage complex or domain-specific queries?",
+    "How is the retrieval mechanism implemented for grounding the LLM?",
+    "How is the retrieval mechanism implemented for long-term memory?",
+    "How is the retrieval mechanism structured to locate relevant information for the agent?"
+   ],
+   "Memory Retrieval and Injection": [
+    "How are memories retrieved for current tasks?",
+    "How is agent memory or context retrieved?",
+    "How is agent memory structured and managed for efficient retrieval and reuse?",
+    "How is memory injected into the agent's context or prompt?",
+    "How is memory retrieval triggered or scheduled?",
+    "How is memory retrieved for use in the agent's reasoning?",
+    "How is the agent's long-term memory structured and retrieved to balance fidelity, cost, and latency?",
+    "How is the retrieval process controlled during agent execution?",
+    "How is the retrieval strategy determined?",
+    "How is the semantic cache or response retrieval strategy managed?",
+    "What retrieval strategy should be used to select relevant memories or skills?"
+   ]
+  },
+  "Multi-Agent Memory Sharing and Governance": {
+   "Multi-Agent Memory Sharing and Governance": [
+    "How is agent memory structured to manage context, identity, or knowledge across turns and agents?",
+    "How should agent memory be managed to balance utility, privacy, and governance?",
+    "What is the scope of memory shared across agents?"
+   ]
+  },
+  "Other — Memory and Context Management": {
+   "Other — Memory and Context Management": [
+    "What is the fundamental data structure or architectural pattern used to organize the agent's memory?",
+    "How is memory bounded, compressed, or evicted as history grows?",
+    "How is memory retrieved or accessed?",
+    "What is the underlying storage technology or infrastructure used to persist memory?",
+    "How is memory managed across multiple agents, sessions, or episodes?",
+    "How is the agent's memory structured and bounded as history grows?"
+   ]
+  },
+  "Personalization and User Context": {
+   "Personalization and User Context": [
+    "How are user preferences or constraints incorporated into agent behavior?",
+    "How is personalization or user-specific context integrated into the agent?",
+    "How is the agent's memory or context managed to support safety or personalization?",
+    "How is user-specific context or expertise utilized?",
+    "How should user context or domain knowledge be represented for the agent?"
+   ]
+  },
+  "Procedural Memory and Skill Management": {
+   "Long-term Memory Structure and Transfer": [
+    "How is agent memory structured and managed to support long-term experience, adaptation, and lifelong learning?",
+    "How is the agent's ability to handle persistent memory improved?",
+    "How should cross-trajectory or experiential memory be structured and transferred?",
+    "How should memory or experience be stored and utilized for self-improvement?"
+   ],
+   "Procedural Memory and Skill Management": [
+    "How are new skills or memories acquired and integrated into the agent's knowledge base?",
+    "How are reusable capabilities or skills managed for long-term improvement?",
+    "How is procedural memory (know-how) implemented?",
+    "How is the agent's capability to sustain multi-stage or long-horizon campaigns enhanced?",
+    "How is the content of retrieved skills presented to the LLM?",
+    "How is the skill library size and growth managed over time?",
+    "How should skills be distilled or generated from experience?",
+    "How should the value of procedural knowledge (skills) be managed relative to environment feedback?"
+   ]
+  },
+  "State Visibility and Interaction Transparency": {
+   "State Visibility and Interaction Transparency": [
+    "How is the visibility of agent confidence or internal state managed during interaction?"
+   ]
+  },
+  "knowledge storage for cross-environment transfer": {
+   "knowledge storage for cross-environment transfer": [
+    "Where is reusable tool or task knowledge stored to enable transfer across environments?"
+   ]
+  }
+ },
+ "Planning and Reasoning": {
+  "Action Selection and Cost Optimization": {
+   "Action Selection and Cost Optimization": [
+    "How is the selection of the best response or action determined?",
+    "How should high-level plans be selected to reduce LLM query costs while improving success rates?"
+   ]
+  },
+  "Execution Orchestration and Control": {
+   "Execution Orchestration and Control": [
+    "How are LLM semantic reasoning and deterministic control/orchestration separated?",
+    "How are dependencies and execution order among subtasks managed?",
+    "How are logical stages or workflows executed by the LLM?",
+    "How is the agent's decision-making process structured temporally?",
+    "How is the agent's reasoning or execution loop structured to handle complex or iterative tasks?",
+    "How is the agent's reasoning or search process guided during complex problem solving?",
+    "How is the internal state or reasoning process of the agent structured?",
+    "How is the processing of input and output handled in reasoning LLMs to improve responsiveness?",
+    "How is the reasoning or search strategy structured for task execution?",
+    "How is the reasoning process decomposed to improve reliability?",
+    "How is the reasoning process structured for complex tasks?",
+    "How is the reasoning process structured or bounded?",
+    "What specific algorithmic, computational, or representational framework drives the agent's reasoning, planning, or decision-making process?",
+    "What is the high-level architectural pattern, topology, or workflow structure used to organize the agent's execution and reasoning?",
+    "How is the agent trained, grounded, or adapted using data, execution, or optimization methods to shape its decision-making policy?",
+    "What governance, safety, or oversight mechanisms are applied to constrain, monitor, or align the agent's behavior with human expectations and domain requirements?",
+    "How does the agent retrieve, integrate, or utilize external information, data sources, or knowledge bases to inform its decisions?",
+    "What specific evaluation metrics, benchmarks, or objective functions are used to assess the agent's performance, integrity, or reasoning outcomes?",
+    "What methods are used to verify, critique, audit, or adversarially test the agent's reasoning, outputs, or decisions?",
+    "What external scaffolding, control layers, or orchestration strategies are used to manage resource allocation, task distribution, and system-level constraints?",
+    "How is the agent's reasoning process integrated with deterministic execution, logic, or specific domain procedural methodologies?",
+    "What simulation, world-modeling, or persona strategies are used to model environments or human-like interactions for reasoning and planning?",
+    "How is the high-level task decomposed or structured into sub-tasks or intermediate representations to guide execution?",
+    "What multi-agent collaboration, social, or debate-based interaction mechanisms are used to support or refine reasoning?",
+    "What iterative refinement, feedback loop, or self-improvement mechanisms are used to optimize the agent's output or policy during operation or training?",
+    "What is the primary modality, output format, or interaction strategy used for the agent's decision execution and external communication?",
+    "How are skills, tools, or capabilities packaged, accessed, and mediated through interfaces to support the agent's reasoning and action?",
+    "How are trajectories, execution paths, or histories managed, summarized, or replayed for context and optimization?",
+    "How is the agent's reasoning or decision-making process structured, guided, or constrained?"
+   ]
+  },
+  "Heterogeneous Input Handling": {
+   "Heterogeneous Input Handling": [
+    "How should heterogeneous tasks or data streams be handled in agent learning or inference?"
+   ]
+  },
+  "Hybrid Reasoning Architectures": {
+   "Hybrid Reasoning Architectures": [
+    "How are LLM capabilities combined with deterministic or symbolic logic to ensure precision?",
+    "How is the primary reasoning and planning logic implemented?"
+   ]
+  },
+  "Long-Horizon and Complexity Management": {
+   "Long-Horizon and Complexity Management": [
+    "How does the agent handle long-horizon tasks?",
+    "How is task complexity handled in multi-step environments?",
+    "How is the agent adapted to varying environmental conditions or task complexities?",
+    "How is the complexity of the input task handled by the agent?"
+   ]
+  },
+  "Memory-Integrated Planning": {
+   "Memory-Integrated Planning": [
+    "How is memory integrated with reasoning/planning?",
+    "How is memory used to support agent planning or decision-making?"
+   ]
+  },
+  "Other — Planning and Reasoning": {
+   "Other — Planning and Reasoning": [
+    "How is the agent's planning and execution process optimized over time?"
+   ]
+  },
+  "Plan Refinement and Adaptation": {
+   "Plan Refinement and Adaptation": [
+    "How is the LLM agent's plan refined or corrected during execution?",
+    "How is the agent's planning process adapted to environmental feedback or history?"
+   ]
+  },
+  "Plan Representation and Structure": {
+   "Plan Representation and Structure": [
+    "How is goal pursuit or decision-making structured in autonomous agents?",
+    "How is the agent's reasoning loop structured to balance exploration and exploitation?",
+    "How is the agent's reasoning or planning structure organized to manage complexity and token usage?",
+    "How is the agent's reasoning or tool selection strategy structured?",
+    "How is the plan represented or formatted?"
+   ]
+  },
+  "Planning Constraints and Safety": {
+   "Planning Constraints and Safety": [
+    "How are the agent's actions or outputs constrained to prevent hallucination and ensure valid execution?",
+    "How is agent planning constrained to prevent incoherent or unsafe workflows?",
+    "How is the agent's action space constrained to ensure valid, safe, and reliable behavior?",
+    "How is the planning process structured to improve reliability and reduce hallucinations?"
+   ]
+  },
+  "Reasoning Enhancement and Verification": {
+   "Reasoning Enhancement and Verification": [
+    "How is agent reasoning enhanced for complex inference tasks?",
+    "How is oversight or verification of agent actions implemented?",
+    "How is the agent's decision-making process augmented to improve accuracy or efficiency?",
+    "How is the agent's reasoning process structured to improve output quality, accuracy, and debuggability?",
+    "How is the reasoning process optimized for accuracy or success rate?",
+    "How is the reasoning process structured to improve planning or strategic depth?"
+   ]
+  },
+  "Reasoning Robustness and Simplification": {
+   "Reasoning Robustness and Simplification": [
+    "How are conflicting information sources resolved in agent reasoning?",
+    "How are conflicting or heterogeneous inputs (evidence, advice) handled?",
+    "How is agent reasoning bias mitigated?",
+    "How is spatial or complex reasoning simplified for the LLM?"
+   ]
+  },
+  "Reasoning Strategy Selection and Adaptation": {
+   "Reasoning Strategy Selection and Adaptation": [
+    "How is the agent's cognitive effort or reasoning depth allocated across different steps or tasks?",
+    "How is the agent's reasoning process structured or selected to balance depth/accuracy against speed, cost, or latency?",
+    "How is the agent's reasoning strategy adapted to the task or model capabilities?",
+    "How is the choice of reasoning strategy or model determined for a specific task?"
+   ]
+  },
+  "Search and Exploration Strategies": {
+   "Search and Exploration Strategies": [
+    "How is exploration-exploitation balanced?",
+    "How is the agent's action selection or exploration strategy determined?",
+    "How is the agent's action sequence or plan determined?",
+    "How is the agent's action space or method selection determined?",
+    "How is the agent's reasoning or action space explored and optimized?",
+    "How is the optimization space navigated for code/kernel tasks?",
+    "How is the optimization strategy for agent reasoning or action selection chosen?",
+    "How is the search or exploration process for generating solutions (e.g., architectures, ideas, features) structured?",
+    "How is the search or exploration process structured?",
+    "How is the search or planning space explored?",
+    "How should agent actions be planned or refined in novel or complex environments?",
+    "How should agent planning be formalized to improve generalization and adaptability?"
+   ]
+  },
+  "Task Decomposition and Hierarchy": {
+   "Task Decomposition and Hierarchy": [
+    "How are agent roles or tasks decomposed to improve reliability and reduce cost?",
+    "How are agent workflows and task dependencies structured?",
+    "How are complex tasks decomposed and executed?",
+    "How are high-level user goals translated into executable agent tasks?",
+    "How is the agent's decision-making process structured to handle complex, multi-step, or divergent tasks?",
+    "How is the agent's planning and execution pipeline structured for complex tasks?",
+    "How is the logical structure of complex procedural tasks or workflows represented to guide agent execution?",
+    "How is the task decomposition strategy structured?",
+    "How should complex tasks be decomposed for LLM agent execution?",
+    "How should complex tasks be decomposed to improve agent success rates?",
+    "How should high-level tasks be broken down for execution?"
+   ]
+  }
+ },
+ "Knowledge Integration and Representation": {
+  "Grounding and Hallucination Mitigation": {
+   "Grounding and Hallucination Mitigation": [
+    "How are LLM outputs grounded in external knowledge or structure?",
+    "How are LLM outputs verified or grounded to prevent hallucination?",
+    "How are domain-specific constraints grounded in LLM reasoning?",
+    "How is knowledge retrieval integrated into the agent's reasoning process?"
+   ]
+  },
+  "Knowledge Structuring and Representation": {
+   "Knowledge Structuring and Representation": [
+    "How are external procedural skills or knowledge represented and loaded into the agent at runtime?",
+    "How are heterogeneous data sources or evidence integrated?",
+    "How are knowledge graphs constructed from text for system dynamics prediction?",
+    "How is domain-specific knowledge or constraints integrated into the agent system?",
+    "How is multi-modal or specialized domain knowledge integrated?",
+    "How is procedural knowledge or skills stored and accessed?",
+    "What is the primary mechanism for retrieving external knowledge?",
+    "How is the knowledge or action space structurally organized?",
+    "How is external knowledge represented or stored?",
+    "How are specialized non-LLM models or external tools integrated for reasoning or data access?",
+    "How is domain knowledge injected into the prompt or context window?",
+    "How are constraints, rules, or professional frameworks integrated to guide reasoning?",
+    "How is domain knowledge integrated into the model's parameters or weights?",
+    "What security or isolation mechanisms are used to manage knowledge and execution?",
+    "How is external knowledge structured, retrieved, and integrated to ground the agent's reasoning?"
+   ]
+  },
+  "Retrieval Mechanisms and Optimization": {
+   "Retrieval Mechanisms and Optimization": [
+    "How is external knowledge or context retrieved?",
+    "How is external knowledge retrieved to ground the LLM's responses or actions?",
+    "How is retrieval efficiency and precision balanced?",
+    "How is retrieval from external knowledge sources executed?",
+    "How is retrieval or agent discovery optimized for latency and accuracy in large-scale systems?"
+   ]
+  }
+ },
+ "Agent Control Flow and Orchestration": {
+  "Conflict Resolution, Trust, and Safety": {
+   "Conflict and Deadlock Management": [
+    "How are conflicting actions or decisions resolved when multiple agents interact over shared resources or goals?",
+    "How are conflicts and deadlocks prevented in multi-agent coordination?",
+    "How is multi-agent coordination and conflict resolution handled?",
+    "How should the system handle misalignment or conflicting objectives among agents?"
+   ],
+   "System Architecture and Governance": [
+    "How is agent interoperability across organizational boundaries handled?",
+    "How is the agent's interaction with external systems or other agents managed in decentralized or P2P settings?",
+    "How is the organizational governance structure of a multi-agent system selected?",
+    "How is the scale of the multi-agent system managed to ensure coordination stability?"
+   ],
+   "Conflict Resolution, Trust, and Safety": [
+    "How are incentives and anti-free-riding managed in decentralized multi-agent systems?",
+    "How are multi-agent interactions structured to ensure safety and prevent collusion?",
+    "How is agent behavior driven in open-ended or social environments?",
+    "How is collaboration between agents established or learned?",
+    "How should agent behavior be calibrated to influence collaboration or conformity?",
+    "How should inter-agent relationships and trust be modeled to handle conflict?"
+   ]
+  },
+  "Decision Aggregation and Output Synthesis": {
+   "Output Combination and Synthesis": [
+    "How are multiple LLM agents' outputs combined to produce a final answer?",
+    "How are the outputs of multiple agents combined or aggregated to produce the final result?",
+    "How is the final answer synthesized or selected from multiple agent outputs?",
+    "How is the interface between parallel or multi-agent branches and a synthesizer/orchestrator structured?"
+   ],
+   "Consensus and Debate Mechanisms": [
+    "How is consensus or agreement reached among agents?",
+    "How is consensus or reliability achieved in critical decisions?",
+    "How is multi-agent debate or consensus triggered?",
+    "How should the initial stances or roles of agents in a debate be assigned?"
+   ],
+   "Decision Aggregation and Output Synthesis": [
+    "How are decisions aggregated or validated in multi-agent or complex systems?",
+    "How are specialized sub-models or agents coordinated to produce a final output?"
+   ]
+  },
+  "Deployment Scalability and Autonomy": {
+   "Deployment Scalability and Autonomy": [
+    "How should the system handle the trade-off between scalability and autonomy in deployment?"
+   ]
+  },
+  "Hierarchical Control and Supervision": {
+   "Hierarchical Control and Supervision": [
+    "How are multi-unit actions in complex games decomposed for learning?",
+    "How is agent state managed during dynamic role changes or handoffs?",
+    "How is the hand-off representation between agents structured?",
+    "How is the hierarchy of control and supervision managed?"
+   ]
+  },
+  "Human-AI Interaction and Social Dynamics": {
+   "Human-AI Interaction and Social Dynamics": [
+    "How is the agent's interaction with the environment structured to optimize solution quality, efficiency, and reliability?",
+    "How is the agent's interaction with users or environment optimized for information gain?",
+    "How is the system designed to handle multi-user or social dynamics?",
+    "How is the temporal or action selection logic governed in simulations?",
+    "How is the temporal structure of agent interaction modeled?",
+    "How should agents be configured to simulate social or psychological dynamics?",
+    "How should the system handle human involvement in the decision loop?"
+   ]
+  },
+  "Inter-Agent Communication and Coordination": {
+   "Communication Topology and Architecture": [
+    "How are multiple LLM agents structured to communicate and coordinate?",
+    "How is the agent runtime and communication architecture structured?",
+    "How is the control flow or reasoning topology structured?",
+    "How is the coordination structure and control flow organized in the system?",
+    "How is the coordination topology structured among multiple LLM agents?",
+    "How is the multi-agent communication topology structured?"
+   ],
+   "Protocol and Message Design": [
+    "How are coordination responsibilities (state, lifecycle, communication) distributed between the protocol and the application?",
+    "How is information shared and coordinated among multiple agents?",
+    "How is inter-agent communication and coordination managed?",
+    "How is the communication or turn-taking structure managed among agents?",
+    "How is the message format for multi-agent communication chosen?",
+    "How should communication between agents be standardized to ensure scalability and efficiency?",
+    "How should inter-agent communication be structured to balance information fidelity and efficiency?"
+   ],
+   "Coordination Logic and Stability": [
+    "How are multi-agent interactions coordinated to ensure goal progression or consensus?",
+    "How are multi-agent systems coordinated to improve accuracy and stability?",
+    "How is communication between agents managed to prevent instability or misuse?",
+    "How is coordination or control logic implemented in multi-agent systems?",
+    "How is multi-agent coordination or stopping criteria managed?",
+    "How is the control flow structured among multiple agents during task execution?",
+    "How should agent collaboration be structured to enhance problem-solving capabilities?"
+   ],
+   "Inter-Agent Communication and Coordination": [
+    "How is communication overhead reduced in multi-agent systems?",
+    "How is the volume of inter-agent communication managed to reduce cost or latency?",
+    "How should multi-agent state synchronization be handled to reduce communication overhead?"
+   ]
+  },
+  "Orchestration Logic and Workflow Design": {
+   "Orchestration Architecture and Structure": [
+    "How is the agent's workflow structured to balance flexibility with auditability and efficiency?",
+    "How is the execution flow structured to handle complex tasks (iterative vs. single-shot)?",
+    "How is the execution paradigm structured for task completion?",
+    "How is the high-level orchestration architecture structured to manage task flow?",
+    "How is the orchestration of agent tasks and tools structured?",
+    "How is the visibility or structure of the orchestrator handled in multi-agent systems?"
+   ],
+   "Task Routing and Dependency Management": [
+    "How are task dependencies and execution flow managed?",
+    "How are tasks or queries routed to specific processing components?",
+    "How is the execution order or dependency management handled in multi-agent simulations?",
+    "How is the execution workflow orchestrated to manage latency and dependencies?",
+    "How is the workflow or task graph structured to optimize execution?",
+    "How is the workflow or task routing managed?"
+   ],
+   "Planning and Execution Coordination": [
+    "How are multi-step reasoning and planning tasks orchestrated?",
+    "How are multi-step tasks planned and executed?",
+    "How are planning and execution components coordinated?",
+    "How are tasks scheduled and orchestrated?",
+    "How is the execution flow or orchestration logic managed?",
+    "How is the execution of complex tasks orchestrated across components?",
+    "How is the orchestration logic for multi-step tasks implemented?"
+   ],
+   "Autonomy, Determinism, and Design Principles": [
+    "How is execution determinism balanced with conversational flexibility?",
+    "How is execution parallelism handled?",
+    "How is the agent's decision-making policy or orchestration strategy determined?",
+    "How should LLM autonomy be allocated across workflow steps?",
+    "How should the workflow be designed relative to human processes vs. LLM capabilities?",
+    "How should workflow structures be designed or adapted?"
+   ],
+   "Orchestration Logic and Workflow Design": [
+    "How is the orchestration logic separated from semantic reasoning to improve reliability?",
+    "How is the workflow logic separated from the inference-time strategy?"
+   ]
+  },
+  "Other — Agent Control Flow and Orchestration": {
+   "Other — Agent Control Flow and Orchestration": [
+    "How is agent cooperation sustained in multi-agent social dilemmas?",
+    "How is the agent's state and execution logic managed during runtime?"
+   ]
+  },
+  "Resource Optimization and Cost Management": {
+   "Sizing and Configuration": [
+    "How is the number of agents and the number of communication or debate rounds determined?",
+    "How is the set of LLM agents configured to maximize output reliability or coverage?",
+    "How many LLM instances are used in the agent system?",
+    "How should the number of agents in a voting or ensemble system be determined to balance accuracy and robustness?"
+   ],
+   "Reasoning and Diversity Control": [
+    "How are multi-agent interactions structured to prevent bias, homogenization, or ensure quality?",
+    "How is diversity or novelty encouraged in multi-agent systems?",
+    "How is the agentic system design automated or optimized?",
+    "How should the agent's reasoning or search process be guided to improve performance?"
+   ],
+   "Resource Optimization and Cost Management": [
+    "How is the control and oversight of the multi-agent system governed?",
+    "How is the selection of models or resources for different pipeline stages optimized?",
+    "How should LLM agents be used for data processing and strategy optimization?",
+    "How should multi-agent coordination be optimized for performance or cost?",
+    "How should multi-agent dependencies and collaboration be modeled for optimization?",
+    "How should the system manage computational and token costs for security and governance?",
+    "How should the training or optimization of the multi-agent system be approached?"
+   ]
+  },
+  "Search, Exploration, and Reasoning Control": {
+   "Dynamic Adaptation and Real-Time Decision Making": [
+    "How are the agent's decisions made in real-time or dynamic environments?",
+    "How does the agent adapt to dynamic or changing environments?",
+    "How does the agent handle action selection in dynamic or partially observable environments?",
+    "How is agent proactivity and action triggering determined?"
+   ],
+   "Search, Exploration, and Reasoning Control": [
+    "How are subtasks or reasoning steps executed in a multi-agent pipeline?",
+    "How does the agent handle ambiguity or underspecified instructions?",
+    "How is agent behavior decomposed across levels of abstraction?",
+    "How is agent proficiency or performance controlled?",
+    "How is the agent's exploration strategy managed in open-ended or search-heavy tasks?",
+    "How should the agent adapt its strategy based on task complexity?",
+    "How should the agent decide which model, role, or workflow to execute at a given step?",
+    "How should the intermediate representation or reasoning formalism be structured?",
+    "How should the order of reasoning and action be structured in the agent's output?",
+    "How should the search space for autonomous experimentation or design loops be constrained?",
+    "How should the task complexity be considered in system design?"
+   ]
+  },
+  "Speculative Execution": {
+   "Speculative Execution": [
+    "How is speculative execution managed in agent workflows?"
+   ]
+  },
+  "System Architecture and Topology": {
+   "System Topology and Decomposition": [
+    "How are LLM agents decomposed or organized within the system architecture?",
+    "How is the agent architecture organized hierarchically?",
+    "How is the agent topology structured to handle task complexity?",
+    "How is the multi-agent system architected?",
+    "What is the primary architectural topology for the agent system?"
+   ],
+   "Agent Collaboration and Roles": [
+    "How are agent roles and workflows structured to handle complex tasks?",
+    "How are multiple LLM agents organized to collaborate?",
+    "How is the heterogeneity of LLM capabilities addressed in multi-agent collaboration?",
+    "How is the number and role of agents determined for a given task?"
+   ],
+   "Architectural Trade-offs and Selection": [
+    "How is the composition of the agent team (single vs. multi-agent) determined for robustness?",
+    "How is the decision made to deploy a multi-agent versus single-agent architecture?",
+    "How is the trade-off between multi-agent complexity and single-agent efficiency managed?",
+    "How should agent execution be structured to balance reliability, cost, and adaptability?",
+    "How should the system structure its agent topology to balance performance, cost, and reliability?"
+   ],
+   "Operational Structure and Resilience": [
+    "How is the agent's workflow or architecture structured and orchestrated?",
+    "How is the efficiency and scalability of multi-agent systems managed?",
+    "How should the system architecture be structured to manage complexity and failure attribution?",
+    "How should the system handle runtime entropy or self-rewriting artifacts in multi-agent systems?",
+    "What is the high-level structural topology of the agent system (e.g., single vs. multi-agent, hierarchical, or pipeline)?",
+    "What is the primary control flow or reasoning loop used by the agent to process tasks?",
+    "How is the agent's execution environment or 'harness' implemented?",
+    "How is the agent architecture structured to handle complex tasks?"
+   ],
+   "System Architecture and Topology": [
+    "How is the architectural boundary between LLM reasoning/planning and tool execution defined?",
+    "How is the architectural boundary between perception (input processing) and reasoning (logic/planning) defined?",
+    "How is the execution of multi-step procedures distributed between the LLM agent and external tools?"
+   ]
+  },
+  "Task Decomposition and Assignment": {
+   "Task Decomposition and Allocation": [
+    "How are specialized sub-tasks (e.g., planning, execution, evaluation) assigned to LLM agents?",
+    "How are subtasks or requests allocated between local Small Language Models (SLMs) and cloud Large Language Models (LLMs)?",
+    "How are tasks allocated or delegated among models or agents?",
+    "How is task routing or trust assigned among multiple agents?",
+    "How is the collaboration size or routing of queries in a multi-agent system determined?",
+    "How is the routing of queries between models of different sizes/capabilities managed?",
+    "How should routing or task assignment be handled in multi-agent systems?",
+    "How should specific tasks or queries be assigned to different LLM backbones or agents?",
+    "How is the task decomposed and assigned among agents?",
+    "What is the top-level architectural pattern for organizing agents (e.g., centralized vs. decentralized, single vs. multi-agent)?",
+    "What is the basis for decomposing the task or defining the workflow stages?",
+    "How is the complex task decomposed and assigned among agents?"
+   ],
+   "Role Definition and Division of Labor": [
+    "How are agent roles defined and coordinated in a multi-agent system?",
+    "How are specialized agents defined and instantiated?",
+    "How are specialized skills or subtasks handled when the primary agent lacks capability?",
+    "How is the division of labor or role specialization defined among agents?",
+    "How is the division of labor structured between the primary reasoning agent and auxiliary components?",
+    "How should the system structure the division of labor among agents?"
+   ],
+   "Task Decomposition and Assignment": [
+    "How are LLMs positioned relative to the orchestration or control logic?",
+    "How should LLMs be integrated into the diagnostic or reasoning workflow?",
+    "How should the system handle high-volume tasks versus complex reasoning tasks to manage costs?",
+    "What is the primary role of the LLM within the pipeline?"
+   ]
+  },
+  "Termination and Stopping Criteria": {
+   "Termination Criteria and Loop Control": [
+    "How is completion or task termination determined?",
+    "How is the agent's execution loop terminated?",
+    "How is the completion of a long-running agent task defined?",
+    "How is the dynamical behavior of iterative LLM loops controlled?"
+   ],
+   "Termination and Stopping Criteria": [
+    "How is long-running task execution managed?",
+    "How is task execution gated or controlled?",
+    "How is task selection or initiation handled?",
+    "How is the decision to route or evaluate intermediate steps made?",
+    "How is the scope of the routing or scheduling decision defined?",
+    "How should the debate process be terminated or optimized for efficiency?",
+    "When should the multi-agent process terminate?"
+   ]
+  },
+  "runtime routing and selection": {
+   "runtime routing and selection": [
+    "How are agents routed or selected for specific tasks?",
+    "How are agents selected or composed within the system?",
+    "How are model selections and agent compositions determined?",
+    "How is the routing or selection of agents/tools determined?",
+    "How is the selection of agent instances or routing decisions made at runtime?"
+   ]
+  }
+ },
+ "Safety, Security, and Compliance": {
+  "Access Control and Identity Management": {
+   "Trust Establishment and Provenance": [
+    "How is agent authority and trust established and bounded?",
+    "How is trust established in third-party tool servers or agents?",
+    "How is trust in the agent's output or actions established for external stakeholders?",
+    "How should trust and provenance be managed in multi-agent or tool-use systems?"
+   ],
+   "Access Control and Autonomy Scoping": [
+    "How is the agent's access to external tools and resources controlled?",
+    "How is the scope and scale of an agent's capabilities defined and bounded?",
+    "How is the scope of agent autonomy and tool access constrained to prevent over-privileged actions?",
+    "How is the scope of agent autonomy bounded during task execution?",
+    "How should access control granularity be structured for agent resources?",
+    "How should authorization and accountability be managed for tool access?"
+   ],
+   "Access Control and Identity Management": [
+    "How is agent identity defined and verified?",
+    "How is user or agent identity authenticated?",
+    "How should agent identity and authority be managed?"
+   ]
+  },
+  "Action Validation and Runtime Interception": {
+   "Action Validation and Runtime Interception": [
+    "How are LLM-generated program or model improvements optimized and selected?",
+    "How are agent actions and workflows secured against attacks or errors?",
+    "How are agent actions verified or authorized before execution to prevent unsafe or unauthorized behavior?",
+    "How are tool calls or actions validated before execution?",
+    "How are unsafe or erroneous agent actions intercepted and corrected at runtime?",
+    "How is LLM reasoning constrained to ensure validity and prevent hallucination?",
+    "How is governance over LLM-produced writes or actions maintained?",
+    "How is the agent's action scope and granularity controlled to prevent boundary errors?",
+    "How is the agent's interaction with the external environment or tools governed to prevent overstepping or hallucination?",
+    "How is the quality or safety of agent actions verified during execution?",
+    "How is the risk of irreversible or high-impact actions mitigated?",
+    "How is the safety of untrusted or speculative agent actions guaranteed?",
+    "How is the scope of LLM autonomy and decision-making bounded within a larger system?",
+    "How should agent actions or tools be governed during self-bootstrapping or evolution?"
+   ]
+  },
+  "Adversarial Robustness and Red Teaming": {
+   "Adversarial Robustness and Red Teaming": [
+    "How are adversarial attacks simulated or tested in realistic contexts?",
+    "How are anomalies or attacks in multi-agent systems detected?",
+    "How are backdoor or poisoning attacks detected in multi-agent systems?",
+    "How is agent behavior governed under social or adversarial pressure?",
+    "How is agent safety defended against multi-turn attacks?",
+    "How is network egress or data exfiltration prevented in agentic systems?",
+    "How is safety enforced in autonomous agent networks to prevent resource exhaustion or unconstrained optimization?",
+    "How is the agent's ability to handle red teaming improved?",
+    "How should agent skills or tools be vetted for malicious instructions?",
+    "How should credential or sensitive data exfiltration be detected?",
+    "How should security detection be structured across the agent stack?"
+   ]
+  },
+  "Data Privacy and Leakage Prevention": {
+   "Multi-Agent and Shared State Privacy": [
+    "How are shared states or interactions between agents protected against contamination or leakage?",
+    "How is privacy and data over-disclosure managed in multi-agent workflows?",
+    "How is privacy and data security managed in multi-agent or retrieval-augmented systems?",
+    "How is sensitive information protected when sharing state (e.g., KV cache) between agents?",
+    "How should privacy risks be managed in multi-agent systems where compositional interactions may leak sensitive information?"
+   ],
+   "General Data Protection and Leakage Prevention": [
+    "How are data leakage vectors in knowledge-based agents addressed?",
+    "How is data privacy and PII handled in agentic pipelines?",
+    "How is data privacy and leakage controlled in benchmarks?",
+    "How is privacy handled in multi-turn LLM communication?",
+    "How is sensitive data protected during agent operations?",
+    "How is the agent's privacy leakage managed?"
+   ],
+   "Data Privacy and Leakage Prevention": [
+    "How are adversarial influences in memory-augmented agents mitigated?",
+    "How is the agent's access to sensitive information or secrets controlled?",
+    "How is the agent's memory (short-term or long-term) secured against poisoning, corruption, or unauthorized access?",
+    "How should the system enforce privacy when exposing context to external planners or tools?"
+   ]
+  },
+  "Domain-Specific Compliance": {
+   "Domain-Specific Compliance": [
+    "How is the system designed for clinical or high-stakes domains?",
+    "How should retrieval-augmented generation (RAG) be integrated into the agent pipeline to manage safety risks?",
+    "How should the system ensure safety and alignment with user or domain constraints?"
+   ]
+  },
+  "Multi-Agent Security and Trust": {
+   "Multi-Agent Security and Trust": [
+    "How are security or alignment risks in multi-agent systems mitigated?",
+    "How are unreliable or malicious agents handled in a multi-agent system?",
+    "How is inter-agent communication secured?",
+    "How is the security and privacy of multi-agent systems ensured?",
+    "How is trust, security, and information flow managed in the multi-agent system?"
+   ]
+  },
+  "Output Reliability and Alignment": {
+   "Alignment and Calibration": [
+    "How are agent behaviors calibrated or parameterized for specific outcomes?",
+    "How is agent alignment maintained over time?",
+    "How is agent behavior aligned or steered in interactive or narrative contexts?",
+    "How is the agent's behavior or output aligned with desired values or standards?"
+   ],
+   "Output Reliability and Alignment": [
+    "How are agent capabilities adapted at test time without retraining?",
+    "How is agent reliability and safety ensured in high-stakes or code-generation contexts?",
+    "How is safety, reliability, or hallucination risk managed in agent outputs?",
+    "How is the agent's perception data processed for safety-critical decisions?",
+    "How is the trustworthiness of agent outputs or provenance verified?",
+    "How should agent safety and normative alignment be maintained under pressure or conflicting constraints?"
+   ]
+  },
+  "Policy Governance and Enforcement": {
+   "Enforcement Architecture and Placement": [
+    "How is the architectural relationship between the probabilistic LLM and the safety/governance layer structured?",
+    "How is the security boundary enforced between the LLM agent and its execution environment or tools?",
+    "Where in the agent pipeline should security and safety checks be enforced?",
+    "Where is the security policy enforced to prevent unauthorized tool execution?",
+    "Where is the security/governance logic placed relative to the agent execution loop?",
+    "Where should the policy enforcement logic for agent actions reside?"
+   ],
+   "Runtime Behavior and Action Control": [
+    "How are agent workflows constrained to ensure safety, reliability, and termination?",
+    "How are safety and reliability constraints enforced?",
+    "How are safety, policy, and behavioral constraints enforced on agent actions?",
+    "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?",
+    "How is agent behavior constrained or authorized at runtime?",
+    "How is agent behavior controlled and regulated?",
+    "How is safety and containment ensured in agentic frameworks?",
+    "How is the agent's output or action controlled for safety and accuracy?",
+    "How is the governance of consequential agent actions enforced?",
+    "How should agent actions be constrained or delegated?"
+   ],
+   "Behavioral Alignment and Persona Regulation": [
+    "How does the agent handle safety and constraint adherence?",
+    "How is agent behavior or output constrained to ensure validity or specific properties?",
+    "How is agent behavior or persona defined and controlled?",
+    "How is the agent's behavior aligned with specific personas, domains, or safety constraints?",
+    "How is the agent's behavior regulated to ensure consistency and safety in critical or complex domains?"
+   ],
+   "Monitoring, Verification, and Scope": [
+    "How is the trust and safety of agent actions verified or governed?",
+    "How is the trust and safety of agent actions verified?",
+    "What is the primary unit of analysis for safety enforcement in agentic systems?",
+    "What is the scope of safety monitoring regarding agent inspection?"
+   ],
+   "Compliance, Risk, and High-Stakes Governance": [
+    "How are security controls mapped to regulatory or compliance requirements?",
+    "How is compliance and reliability ensured in regulated or high-stakes environments?",
+    "How is safety and compliance enforced in high-stakes domains?",
+    "How is safety and governance managed?",
+    "How is the risk or cost of autonomous agent deployment managed?"
+   ],
+   "Policy Representation and Defense Strategies": [
+    "How are governance and safety requirements operationalized for the agent system?",
+    "How are normative constraints or regulations enforced in agent decision environments?",
+    "How are safety guarantees or boundary policies enforced for LLM agents?",
+    "How are safety instructions or ethical constraints implemented and validated?",
+    "How should defense layers be combined?",
+    "How should security and governance be enforced in the multi-agent system?",
+    "How should security policies or constraints be represented and enforced?",
+    "How should the system enforce security boundaries to prevent unauthorized actions?"
+   ],
+   "Policy Governance and Enforcement": [
+    "How is the agent's reasoning or decision-making process structured or constrained to ensure reliability, safety, and structural consistency?"
+   ]
+  },
+  "Prompt Injection and Input Integrity": {
+   "Prompt Injection Detection and Mitigation": [
+    "How are prompt injection attacks detected?",
+    "How is the agent protected against prompt injection and malicious tool inputs?",
+    "How is the agent's robustness against adversarial attacks (e.g., prompt injection, tool poisoning) evaluated or mitigated?",
+    "How is the detection of adversarial prompts or injections performed?",
+    "How is the system defended against adaptive or novel prompt injection attacks?",
+    "What is the primary mechanism for detecting malicious inputs or injections?"
+   ],
+   "General Adversarial Security and Threat Mitigation": [
+    "How are adversarial attacks or vulnerabilities in agent systems detected and mitigated?",
+    "How are security threats (injection, jailbreak, Byzantine behavior) mitigated?",
+    "How is agent behavior secured against injection or malicious coordination?",
+    "How is safety and security enforced against malicious inputs or outputs?",
+    "How is the agent's reasoning trajectory protected from adversarial manipulation?",
+    "How is the robustness of safety monitoring mechanisms secured against adversarial manipulation?",
+    "How should defenses handle the potential for 'backfire' or model-specific vulnerabilities?"
+   ],
+   "Input Handling and Trust Boundary Management": [
+    "How are conflicting instructions or privilege levels resolved within the agent?",
+    "How are multimodal inputs (e.g., audio) protected against concurrent injection?",
+    "How are security rules or instructions framed for LLM coding agents?",
+    "How are untrusted inputs or contexts handled to prevent contamination of privileged state?",
+    "How is the separation between trusted instructions and untrusted data handled?",
+    "How should prompt separators or delimiters be managed to prevent breakout?",
+    "How should the scope of untrusted data tracking be defined?",
+    "How should the system handle system prompt configurations regarding refusal?"
+   ],
+   "Prompt Injection and Input Integrity": [
+    "How are LLM agents aligned to specific behavioral traits or values?",
+    "How are LLM agents fine-tuned for multi-agent coordination?"
+   ]
+  },
+  "Runtime Environment Isolation": {
+   "Runtime Environment Isolation": [
+    "How is the agent's execution environment secured and isolated?",
+    "How is the security of the agent runtime or execution layer enforced?"
+   ]
+  },
+  "Safety Evaluation and Auditability": {
+   "Safety-Utility Trade-offs": [
+    "How does the safety system handle the trade-off between blocking harmful actions and allowing benign tasks (over-refusal)?",
+    "How is the trade-off between security and utility managed in guardrails?",
+    "How should safety and helpfulness/operational goals be balanced in agent design or training?",
+    "How should the system handle the trade-off between safety and utility/performance?",
+    "How should the system handle the trade-off between task success and security/privacy risks?"
+   ],
+   "Safety Evaluation and Auditability": [
+    "How is safety and robustness validated before deployment?",
+    "How is safety or reliability monitored and calibrated?",
+    "How is the reliability, robustness, or safety of the LLM agent system evaluated and ensured?",
+    "How is the safety or guardrail mechanism implemented technically?",
+    "How is the system made auditable or verifiable?",
+    "How should agent safety and risk be assessed in multi-step tool interactions?",
+    "How should guardrail policies be configured regarding user or context specificity?",
+    "How should safety and risk be managed for tool-using or autonomous agents?"
+   ]
+  },
+  "Security Monitoring and Threat Detection": {
+   "Security Monitoring and Threat Detection": [
+    "At what level of abstraction is security verification or filtering applied to agent actions?",
+    "How are agent behaviors and preferences aligned to mitigate specific failure modes like over-reliance or conservatism?",
+    "How are agent trajectories monitored or verified during execution?",
+    "How are security vulnerabilities or attacks detected and evaluated?",
+    "How is agent behavior initialized or stabilized to prevent drift, sycophancy, or structural inertia?",
+    "How is agent safety and conformance verified before or during deployment?",
+    "How is security monitoring and threat detection implemented?",
+    "How is the agent's ability to handle misinformation resilience improved?",
+    "How is the agent's ability to handle safety instruction validation improved?",
+    "How is the agent's safety or alignment monitored and managed?",
+    "How is the security of agent communication and data flow enforced?",
+    "How should the agent's internal state or decision-making process be constrained to prevent instability or harmful behavior?",
+    "What is the primary mechanism for detecting and preventing unsafe or malicious agent behavior?",
+    "What logic or mechanism is used to validate the safety, validity, or integrity of an agent's actions or reasoning?"
+   ]
+  },
+  "Tool and Supply Chain Security": {
+   "Trust Boundaries and Input Sanitization": [
+    "How are security and trust boundaries managed for agent inputs and tool interactions?",
+    "How are tool descriptions and metadata secured against injection or poisoning attacks?",
+    "How are untrusted external inputs (prompts, skills, tools) sanitized or filtered before processing?",
+    "How is the agent's input from external sources secured against manipulation?",
+    "How is the agent's interaction with external tools or data sources secured?",
+    "How is the trust boundary between agent reasoning and external tool/skill execution defined?",
+    "How should the system handle untrusted or external inputs to prevent injection attacks?",
+    "How should tool outputs or external data be processed to prevent injection?",
+    "Where in the agent pipeline should injection detection or blocking occur?"
+   ],
+   "Tool and Server Security": [
+    "How are security vulnerabilities in MCP servers assessed?",
+    "How are security vulnerabilities in agent configurations or tool interactions mitigated?",
+    "How is the security of tool invocations and MCP servers assessed or defended?",
+    "How should agent tool retrieval be secured against adversarial attacks?",
+    "How should the reliability and security of the agent's tool selection process be ensured?"
+   ],
+   "Access Control and System Infrastructure": [
+    "How is access control or authorization enforced in the system?",
+    "How is data flow and access enforced within the system infrastructure?",
+    "How is the robustness of LLMs in multi-user or multi-principal settings handled?",
+    "How should the security logic be implemented?"
+   ]
+  }
+ },
+ "Evaluation and Measurement": {
+  "Capability and Quality Assessment": {
+   "Capability and Quality Assessment": [
+    "How is agent behavior evaluated when ground-truth labels or verifiable rewards are unavailable?",
+    "How is output quality or hallucination mitigated?",
+    "How is skill quality and validity ensured before or during use?",
+    "How is step-level reward or progress signaled for agent training or test-time scaling?",
+    "How is task success or correctness determined in the evaluation?",
+    "How is the agent's output quality improved in creative or generative tasks?",
+    "How is the effectiveness of agent memory evaluated?",
+    "How is the system evaluated for cognitive impact or capability boundaries?",
+    "How is the system evaluated for tool use capabilities?"
+   ]
+  },
+  "Data and Environment Provenance": {
+   "Data and Environment Provenance": [
+    "How are LLM agents evaluated for performance in realistic environments?",
+    "How are LLM-based simulations or synthetic populations validated?",
+    "How are model-dataset links discovered in large artifact repositories?",
+    "How are synthetic users or human behaviors simulated?",
+    "How is the agent's environment or user interaction simulated or constructed for training and evaluation?",
+    "How is the fidelity of LLM agents simulating human behavior ensured?"
+   ]
+  },
+  "Evaluation Methodology and Design": {
+   "Evaluation Environment Design": [
+    "How are the training or evaluation environments and task sets constructed?",
+    "How is the evaluation environment constructed to prevent data contamination or ensure realism?",
+    "How is the evaluation environment isolated from the live system to measure agent impact?",
+    "How should the evaluation environment be structured to ensure the results reflect real-world or production capabilities?"
+   ],
+   "Evaluation Methodology and Design": [
+    "How are agent capabilities decomposed for measurement and analysis?",
+    "How are open-ended or ambiguous tasks made evaluable?",
+    "How is the discovery of agent failure cases generated for evaluation?",
+    "How is the diversity of evaluation or judgment generated?",
+    "How is the evaluation dataset for agent performance constructed and maintained?",
+    "How is the evaluation of agent capabilities structured to capture specific weaknesses?",
+    "How is the quality of benchmarks or evaluation data ensured?",
+    "What specific quantitative metrics, statistical measures, or scoring functions are used to measure agent performance?",
+    "What specific benchmark datasets, test suites, or task environments are used to evaluate the agent?",
+    "What evaluation framework, methodology, or experimental design is used to structure the assessment?",
+    "Who or what acts as the evaluator, judge, or source of feedback for the agent's output?",
+    "How is the agent's performance compared against other methods, baselines, or fairness criteria?",
+    "What is the primary objective, success criterion, or operational outcome used to define success?",
+    "What automated testing, verification, monitoring, or quality assurance infrastructure is deployed to validate system behavior?",
+    "How are evaluation results analyzed to understand failures, errors, or system behavior?",
+    "How does the system handle iterative refinement, feedback loops, or dynamic self-improvement during evaluation?",
+    "How is agent performance evaluated or benchmarked?"
+   ]
+  },
+  "Metric Design and Validation": {
+   "Metric Design and Validation": [
+    "How is evaluation integrity ensured against reward hacking or tampering?",
+    "How is the agent's performance or safety evaluated to ensure metrics are not gameable?",
+    "How is the evaluation metric for agent performance defined?",
+    "How is the evaluation metric or judge itself validated to ensure it is not flawed or biased?",
+    "How is the evaluator or judge selected for agent performance assessment?",
+    "How should agent behavior be evaluated or aligned to specific domains or standards?",
+    "How should the LLM judge be conditioned or grounded to improve reliability?",
+    "How should the evaluation metric be designed to capture true capability rather than superficial success?",
+    "How should the scope of agent evaluation be defined to ensure validity?"
+   ]
+  },
+  "Multi-Agent System Evaluation": {
+   "Multi-Agent System Evaluation": [
+    "How are LLM agents evaluated in multi-agent or complex interaction settings?",
+    "How are multi-agent coordination and privacy trade-offs evaluated?",
+    "How is the performance or efficiency of the multi-agent system evaluated?"
+   ]
+  },
+  "Other — Evaluation and Measurement": {
+   "Other — Evaluation and Measurement": [
+    "How is the performance, quality, and safety of the agent system evaluated?"
+   ]
+  },
+  "Output Verification and Factuality": {
+   "Output Verification and Factuality": [
+    "How is output correctness and adherence to schemas enforced?",
+    "How is the agent's output grounded or validated to ensure factual accuracy and prevent hallucinations?",
+    "How is the agent's output provenance or dataset origin verified?",
+    "How is the agent's output verified or corrected before finalization?",
+    "How is the quality of LLM self-assessment or self-grading ensured?",
+    "How is the quality of LLM-generated outputs or judgments evaluated?",
+    "How is the quality or correctness of the system's outputs verified or evaluated?",
+    "How should factuality and source attribution be verified in agent outputs?",
+    "How should the system handle iterative refinement or verification of outputs?"
+   ]
+  },
+  "Robustness and Generalization": {
+   "Robustness and Adversarial Resilience": [
+    "How is the agent's performance evaluated in dynamic or adversarial environments?",
+    "How is the system evaluated for performance, reliability, and safety?",
+    "How is the system evaluated for robustness or generalization?",
+    "How should the agent's robustness be evaluated beyond standard accuracy metrics?"
+   ],
+   "Validation, Reproducibility, and Framework Comparison": [
+    "How is the performance of agent configurations evaluated relative to software frameworks?",
+    "How is the system evaluated for reproducibility and validity?",
+    "How is the system evaluated or optimized?",
+    "How is the system evaluated or validated?"
+   ],
+   "Robustness and Generalization": [
+    "How is the agent's ability to handle long-horizon tasks evaluated?",
+    "How is the consistency or fidelity of an agent's behavior measured across different model runtimes?",
+    "How is the generalization of agent behaviors or detectors across different LLMs or environments handled?",
+    "How is the memory system evaluated?",
+    "How is the non-deterministic behavior of LLM agents evaluated or tested?",
+    "How should the system handle bias or memorization in agent decisions?"
+   ]
+  },
+  "Runtime Observability and Monitoring": {
+   "Runtime Observability and Monitoring": [
+    "How are LLM agents evaluated for transparency and reproducibility?",
+    "How are testing strategies refined for real-time performance diagnostics?",
+    "How is agent behavior monitored and controlled at runtime?",
+    "How is system testability and observability achieved?",
+    "How is the agent's behavior modeled or simulated for analysis?",
+    "How is the agent's behavior monitored for health or success?",
+    "How is the agent's internal reasoning or belief state monitored and evaluated?",
+    "How is the agent's performance or progress evaluated to prevent false signals of success?",
+    "How is the agent's reasoning stability or input-dependence diagnosed and improved?",
+    "How is the reliability or trustworthiness of an agent predicted or monitored over time?",
+    "How should observability and fault detection be implemented for LLM agents?"
+   ]
+  },
+  "Safety and Security Evaluation": {
+   "Safety and Security Evaluation": [
+    "How is drift or operational stability monitored and corrected?",
+    "How is the robustness of safety alignment evaluated?",
+    "How is the safety of multi-agent systems verified or certified?",
+    "How is the security of reusable agent skills or plugins evaluated?",
+    "How is the security/safety evaluation of LLM agents structured to identify vulnerabilities?",
+    "How should security evaluation metrics be structured?",
+    "How should the defense be evaluated or tested?",
+    "How should the effectiveness of security defenses be evaluated?"
+   ]
+  },
+  "Traceability and Auditability": {
+   "Traceability and Auditability": [
+    "How are agent loops and control flows analyzed for correctness?",
+    "How is the agent's execution made auditable and forensically traceable?",
+    "How is the agent's execution status and evidence verified?",
+    "How is the correctness or success of an agent's trajectory evaluated?",
+    "How is the internal decision-making process of an LLM agent exposed for debugging and interpretability?",
+    "How is the success of an agent action or attack evaluated?",
+    "What is the scope of the agent's execution trace provided for evaluation or failure attribution?"
+   ]
+  },
+  "Workflow Optimization and Prediction": {
+   "Workflow Optimization and Prediction": [
+    "How are agentic workflows optimized and evaluated?",
+    "How is the performance of agentic workflows evaluated or predicted to avoid costly LLM invocations?"
+   ]
+  }
+ },
+ "System Architecture and Configuration": {
+  "Architectural Decomposition and Modularity": {
+   "Architectural Decomposition and Modularity": [
+    "How is the agent scaffold or architecture improved over time?",
+    "How is the agent's architecture decomposed or modularized?",
+    "How is the complexity of the agentic architecture scaled or adopted?",
+    "How is the core reasoning capability of the agent system implemented?",
+    "How is the semantic reasoning of the agent separated from system execution or policy synthesis?",
+    "How is the system architecture structured to handle complex tasks?",
+    "How should the agent framework be structured for developer usability and portability?",
+    "How should the agent's environment or infrastructure be structured for scalability and reuse?",
+    "How should the agent's reasoning and execution layers be architecturally separated?"
+   ]
+  },
+  "Component Configuration and Lifecycle Management": {
+   "Component Configuration and Lifecycle Management": [
+    "How are agent components (LLMs, prompts, architectures) managed?",
+    "How are agent dependencies and structures represented for analysis or governance?",
+    "How is the agent's code or specification artifact managed?",
+    "How should agent components (tools, prompts, workflows) be generated or configured?",
+    "How should agent components be selected or configured?",
+    "How should the agent's initial state be prepared for deployment?"
+   ]
+  },
+  "LLM Integration and Role Definition": {
+   "LLM Integration and Role Definition": [
+    "How is the LLM integrated into the agent system architecture?",
+    "How is the LLM's role defined relative to the core decision-making logic?",
+    "How is the LLM's role in the system architecture defined?",
+    "How is the division of labor between LLM reasoning and deterministic execution defined?",
+    "How is the role of the LLM constrained within the overall agent system architecture?",
+    "How is the separation of concerns between LLM generation and deterministic execution enforced?"
+   ]
+  },
+  "Planning-Execution Separation and Scheduling": {
+   "Planning-Execution Separation and Scheduling": [
+    "How is the decision-making logic routed or executed?",
+    "How is the division of labor structured between high-level reasoning/planning and low-level execution?",
+    "How is the separation between high-level planning and low-level execution handled?",
+    "How is the separation of concerns handled between planning/reasoning and execution?",
+    "How should the execution of LLM reasoning and tool calls be scheduled?"
+   ]
+  },
+  "Scalability, Resource Optimization, and Infrastructure": {
+   "Scalability, Resource Optimization, and Infrastructure": [
+    "How are heterogeneous components (LLMs, specialized models, hardware) integrated into a unified system?",
+    "How is the agent system optimized for resource constraints (e.g., power, latency)?",
+    "How is the agent system scaled for large populations or complex environments?",
+    "How is the agent's ability to handle local-first autonomy improved?",
+    "How should agent workflows be scheduled and managed to optimize serving efficiency and cache performance?",
+    "How should the agent's interaction with external data synthesis or generation processes be structured?",
+    "How should the capability budget be allocated between the task-solving agent and the self-evolving/harness-updating agent?",
+    "How should the physical infrastructure or scheduling support the multi-agent workload?",
+    "How should the safety mechanism scale or adapt to different agent harnesses or models?"
+   ]
+  }
+ },
+ "Input and Interface Design": {
+  "Action Space and Output Definition": {
+   "Action Space and Output Definition": [
+    "How is the agent's action space defined and constrained?",
+    "What is the primary action space or output format for the agent's decisions?"
+   ]
+  },
+  "External System and Environment Integration": {
+   "External System and Environment Integration": [
+    "How are LLM agents integrated with external tools or environments?",
+    "How are MCP tools deployed or hosted for agent access?",
+    "How are agent tools sourced or expanded for domain-specific tasks?",
+    "How are device or environment capabilities exposed to the agent for interaction?",
+    "How are external tools and actions integrated and executed?",
+    "How are external tools and capabilities integrated with and presented to the agents?",
+    "How are external tools and data sources exposed to the LLM agent?",
+    "How are external tools integrated into the agent's reasoning process?",
+    "How are external tools or APIs managed for agent reliability and updates?",
+    "How are external tools or data sources integrated?",
+    "How are external tools or deterministic systems integrated with the LLM?",
+    "How are legacy or specialized systems integrated with the agent?",
+    "How are retrieval and computation tasks decomposed or specialized within the agent architecture?",
+    "How are specialized capabilities, skills, and tools organized and integrated within the agent system?",
+    "How are specialized computational tasks or deterministic operations handled by the agent?",
+    "How are tool interactions represented and executed?",
+    "How are tools and domain expertise integrated into the agent architecture?",
+    "How are tools integrated and orchestrated within the agent system?",
+    "How do agents acquire or internalize specific skills for tasks?",
+    "How does the LLM agent integrate with and interact with external tools, specialized models, or classical algorithms to ground reasoning or execute actions?",
+    "How does the agent acquire new capabilities or solve problems it cannot handle natively?",
+    "How does the agent select which tools or actions to execute?",
+    "How is data exchange between systems and LLMs handled?",
+    "How is domain-specific tool integration handled?",
+    "How is the LLM agent integrated with specialized non-LLM components?",
+    "How is the agent architecture organized for tool use and interaction?",
+    "How is the agent's interaction with external tools or data sources structured?",
+    "How is the agent's interaction with external tools, APIs, or codebases mediated?",
+    "How is the agent's interaction with the environment managed?",
+    "How is the agent's interaction with the environment or tools mediated?",
+    "How is the agent's interaction with the environment structured?",
+    "How is the agent's tool usage managed to optimize cost and performance?",
+    "How is the agent's toolset defined or evolved?",
+    "How is the integration of external knowledge sources (e.g., graphs, databases) with LLM agents optimized?",
+    "How is the set of tools available to the agent determined at runtime?",
+    "How is the tool surface (the set of available tools) defined and managed for the agent?",
+    "How should the agent's tools or environment be designed to support complex tasks?"
+   ]
+  },
+  "Input Modality and Representation": {
+   "Input Modality and Representation": [
+    "How is the input modality for agent workflows structured to handle ambiguity?",
+    "How is the input modality or data representation structured for the agent?",
+    "How is the input representation for UI or visual agents optimized?",
+    "How is the input to agents prepared or perturbed?",
+    "How is the quality of the agent's input or task specification improved?",
+    "What input modality is used to present data to the LLM agent?"
+   ]
+  },
+  "Skill Library Management": {
+   "Skill Library Management": [
+    "How are skills adapted to different LLM backbones or models?",
+    "How are skills or reusable behaviors generated from agent trajectories?",
+    "How is the evolution and modification of the skill library governed?",
+    "How is the structure of the skill library organized to optimize routing?"
+   ]
+  },
+  "Stateful Environment Interaction": {
+   "Stateful Environment Interaction": [
+    "How is the interaction with external hardware or specialized environments handled?",
+    "How is the physical or stateful nature of tools/instruments modeled in the protocol?",
+    "How should the system handle interaction with the physical world or external tools?"
+   ]
+  },
+  "Tool Interface and Schema Design": {
+   "Tool Interface and Schema Design": [
+    "How are tool descriptions and documentation managed to ensure accuracy and utility?",
+    "How are tool input and output formats structured to optimize token usage?",
+    "How are tool interfaces designed to constrain LLM generation?",
+    "How are tool schemas and documentation enhanced to improve retrieval and usage accuracy?",
+    "How are tool schemas and inputs formatted to optimize model performance?",
+    "How is the documentation for tools optimized for LLM interaction?",
+    "How is the interface between the LLM and external tools defined to ensure reliability?",
+    "How is the tool interface specified to the LLM?",
+    "How is the validity of LLM-generated tool calls or actions enforced?",
+    "How should the cost and efficiency of tool schema injection be managed?"
+   ]
+  },
+  "Tool Selection and Routing": {
+   "Tool Selection and Routing": [
+    "How are skills retrieved and selected for a specific task?",
+    "How are tools or capabilities selected and invoked?",
+    "How is model or tool selection routed for a given task?",
+    "How is the correctness of tool use ensured when binding natural language to real-world entities?",
+    "How is the decision to use external tools versus parametric knowledge made?",
+    "How is the mapping from natural language intent to specific tool invocations optimized?",
+    "How is the relationship between natural language input and executable action defined?",
+    "How is tool selection or retrieval performed in large inventories?"
+   ]
+  },
+  "Workflow Logic and Execution Constraints": {
+   "Workflow Logic and Execution Constraints": [
+    "How are qualitative reasoning and quantitative computation handled within the agent workflow?",
+    "How are specialized models or capabilities integrated?",
+    "How are tool calls and execution optimized for latency?",
+    "How are tools or actions defined to balance flexibility and rigidity in the agent's execution?",
+    "How is the agent's output format and structure enforced for downstream compatibility?",
+    "How is web page understanding integrated into the LLM agent's decision-making process?",
+    "How should domain knowledge and complex computations be handled by the LLM?"
+   ]
+  }
+ },
+ "Failure Handling and Recovery": {
+  "Adaptive Execution Strategy": {
+   "Adaptive Execution Strategy": [
+    "How should the system adapt its behavior or strategy during execution?"
+   ]
+  },
+  "Anomaly and Attack Remediation": {
+   "Anomaly and Attack Remediation": [
+    "How is propagation of anomalies or attacks in LLM-MAS traced and remediated?"
+   ]
+  },
+  "Error Detection and Diagnosis": {
+   "Error Detection and Diagnosis": [
+    "How are agent failures, errors, or malicious actions detected and handled?",
+    "How are agent runs analyzed for failure prediction or fault localization?",
+    "How are errors and failures handled during execution?",
+    "How are errors or deviations in the agent's workflow detected and corrected?",
+    "How are errors or quality issues detected and corrected during execution?",
+    "How are failures detected and mitigated in multi-agent systems?",
+    "How are hallucinations or tool-calling errors detected?",
+    "How is agent stability or failure predicted during runtime?",
+    "How is failure diagnosis or attribution performed?",
+    "How is self-correction or error detection handled?",
+    "How is the integrity of the agent's model or behavior monitored over time?",
+    "How is the monitoring of long-running agent stability performed?",
+    "How is the system's operational state monitored to detect failure modes?",
+    "How is verification and error correction handled?",
+    "How should errors or suboptimal outputs from LLM agents be detected and corrected?",
+    "Where in the multi-step pipeline is verification or error-checking performed?"
+   ]
+  },
+  "Multi-Agent Failure Handling": {
+   "Multi-Agent Failure Handling": [
+    "How are failures attributed or localized in multi-agent systems?",
+    "How are failures or inefficiencies in multi-agent interaction mitigated?",
+    "How are multi-agent coordination failures (e.g., shared state, termination) mitigated?",
+    "How are multi-agent systems secured against correlated failures or blind spots?",
+    "How is the reliability of multi-agent system failures addressed?",
+    "How is the system made resilient to faulty or malicious agents?"
+   ]
+  },
+  "Output Reliability and Hallucination Control": {
+   "Output Reliability and Hallucination Control": [
+    "How are LLM hallucinations or knowledge gaps addressed?",
+    "How are biases or errors in LLM agents mitigated?",
+    "How are errors or hallucinations in the output mitigated during generation?",
+    "How are hallucinations, errors, or safety risks mitigated in agent outputs or actions?",
+    "How is the LLM's output constrained to ensure reliability and prevent hallucinations or silent failures?",
+    "How is the reliability and success of agent actions verified to prevent false positives or infinite loops?",
+    "How is the reliability of LLM-based verification or judgment ensured?",
+    "How is the reliability of agent plans validated before execution?",
+    "How is the robustness of agent skills or specifications verified?",
+    "How is the success or failure of an agent's action verified?",
+    "How is the system protected against errors or hallucinations propagating through the workflow?",
+    "How is the system's output reliability ensured against hallucination or errors?",
+    "How should the LLM be grounded in domain-specific constraints to prevent hallucination or invalid outputs?",
+    "How should the agent handle errors or low-quality outputs?",
+    "What specific method is used to verify, evaluate, or correct the correctness, quality, or safety of the agent's output or reasoning?",
+    "How is the correctness of the agent's output verified against ground truth, tests, or simulations?",
+    "What internal mechanisms does the agent use to self-correct, reflect, or repair its own reasoning and output?",
+    "What metrics, datasets, or evaluation protocols are used to assess the quality or performance of the agent?",
+    "How is the agent's behavior monitored, governed, or audited for compliance and safety?",
+    "How is the agent's output evaluated or validated through human oversight or peer review?",
+    "How are multiple agents utilized to cross-verify or challenge each other's outputs?",
+    "How are failures diagnosed, attributed, or corrected after they occur?",
+    "How is the agent's output or reasoning verified, evaluated, or corrected for correctness, quality, and safety?"
+   ]
+  },
+  "Post-Failure Analysis and Improvement": {
+   "Post-Failure Analysis and Improvement": [
+    "How should agent failures be analyzed and converted into improvements or repairs?"
+   ]
+  },
+  "Safety and Drift Control": {
+   "Safety and Drift Control": [
+    "How is long-horizon stability or drift in agent reasoning bounded?",
+    "How should interventions or actions be triggered in autonomous agents?",
+    "How should the safety mechanism handle a detected violation or risky action?",
+    "How should the safety mechanism handle the accumulation of errors or drift over time?"
+   ]
+  },
+  "Self-Correction and Repair": {
+   "Self-Correction and Repair": [
+    "How are errors in agent-generated code or actions corrected?",
+    "How is agent drift or error mitigated during execution?",
+    "How is feedback and self-correction integrated into the agent loop?",
+    "How is self-correction or error handling implemented in agentic workflows?",
+    "How is the detection of recursive cognitive loops or 'rabbit holes' in agents handled?",
+    "How is verification and error correction handled in multi-agent systems?",
+    "How should errors or exceptions be handled in agent workflows?",
+    "How should interventions be designed to rescue agent failure loops?",
+    "How should the agent handle failed trajectories or negative experiences?",
+    "How should the agent's planning loop be adapted when initial plans fail?"
+   ]
+  },
+  "State Management and Recovery": {
+   "State Management and Recovery": [
+    "How are irreversible or side-effectful actions handled during rollback or restoration?",
+    "How are multi-agent states managed to handle transient failures or hallucinations?",
+    "How are side effects and tool calls managed to ensure transactional integrity?",
+    "How is agent failure recovery orchestrated?",
+    "How is agent state checkpointed and restored to support rollback or recovery?"
+   ]
+  },
+  "System Reliability and Determinism": {
+   "System Reliability and Determinism": [
+    "How is system reliability and fault recovery handled?",
+    "How is system reliability and trustworthiness ensured in production?",
+    "How is the agent's behavior or invocation triggered to ensure determinism and reliability?",
+    "How is the agent's decision-making stability or robustness ensured?",
+    "How is the agent's robustness to environmental noise or faults tested?",
+    "How is the reliability of the agent system decomposed or engineered?",
+    "How is the system's determinism and reliability ensured?",
+    "How is the system's response to failures or errors managed?",
+    "How should the system ensure quality and reliability of agent services?",
+    "How should the system ensure reliability, safety, and integrity?",
+    "How should the system manage the reliability of stochastic agent decisions in multi-agent systems?"
+   ]
+  },
+  "Termination and Convergence Control": {
+   "Termination and Convergence Control": [
+    "How is the stopping condition for iterative repair or refinement loops determined?"
+   ]
+  },
+  "Tool and Resource Resilience": {
+   "Tool and Resource Resilience": [
+    "How are tool failures diagnosed and repaired?",
+    "How is the reliability of the agent's execution layer ensured?",
+    "How is the reliability of tool execution ensured when tools fail or produce errors?",
+    "How is the system designed to handle resource scarcity or overload?",
+    "How should the system handle hardware or computational bottlenecks?"
+   ]
+  },
+  "Uncertainty and Escalation Management": {
+   "Uncertainty and Escalation Management": [
+    "How does the agent handle errors, failures, or uncertainty during execution?",
+    "How is the agent's interaction with the environment structured to handle uncertainty or missing information?",
+    "How is the decision to act versus defer or escalate made?",
+    "How is uncertainty or confidence handled to guide agent actions (e.g., clarification, retrieval, stopping)?",
+    "How is uncertainty or confidence in agent outputs handled?",
+    "How is uncertainty or trustworthiness of agent decisions quantified?",
+    "How should an agent decide when to seek clarification versus acting on incomplete information?",
+    "How should the system handle ambiguous or clarification-seeking states?",
+    "How should the system handle uncertainty or latent variables in decision-making?"
+   ]
+  }
+ },
+ "Observability and Debugging": {
+  "Observability and Debugging": {
+   "Observability and Debugging": [
+    "How are agent actions monitored and debugged in production?"
+   ]
+  }
+ },
+ "Learning and Adaptation": {
+  "Behavioral steering and alignment": {
+   "Behavioral steering and alignment": [
+    "How is the agent's behavior aligned with domain-specific constraints and user contexts?",
+    "How is the agent's behavior conditioned to simulate specific human personas or groups?",
+    "How is the agent's behavior optimized for specific biases or failure modes?",
+    "How is the agent's behavior or reasoning guided relative to the base model weights?",
+    "How is the agent's behavior steered or governed?"
+   ]
+  },
+  "Domain and task adaptation": {
+   "Domain and task adaptation": [
+    "How is the system adapted to input difficulty or task complexity?",
+    "How is the system adapted to new agents or tasks without retraining the core model?",
+    "How is the system adapted to specific domains or tasks?",
+    "How is the system adapted to specific verticals or tasks?"
+   ]
+  },
+  "Post-deployment optimization and self-improvement": {
+   "Post-deployment optimization and self-improvement": [
+    "How does the agent learn from experience or improve over time?",
+    "How does the agent system improve or adapt its performance over time?",
+    "How is agent adaptation or self-improvement implemented?",
+    "How is agent capability improved when facing task-specific failures or performance gaps?",
+    "How is agent performance improved at test time or post-hoc?",
+    "How is agent performance optimized or improved beyond base model capabilities without full retraining?",
+    "How is the agent system optimized or improved after initial deployment?",
+    "How is the agent system optimized or tuned for performance?",
+    "How is the agent's adaptation to new threats or tasks managed?",
+    "How is the agent's behavior or policy improved without retraining the base model?",
+    "How is the agent's capability or behavior improved beyond base prompting/inference?",
+    "How is the agent's memory or experience utilized to improve future performance?"
+   ]
+  },
+  "Reward design and credit assignment": {
+   "Reward design and credit assignment": [
+    "How is alignment and reward design managed to prevent misbehavior or ensure strategic stability?",
+    "How is credit assigned or agents weighted in cooperative multi-agent systems?",
+    "How is credit assignment handled in reinforcement learning for agents?",
+    "How is credit assignment or reward signal designed for training?",
+    "How is the agent's objective function or reward signal defined to steer behavior?",
+    "How is the granularity of credit assignment or branching in agent learning defined?"
+   ]
+  },
+  "Robustness and generalization": {
+   "Robustness and generalization": [
+    "How is agent robustness and generalization improved against distributional shifts or failures?"
+   ]
+  },
+  "Skill evolution and capability refinement": {
+   "Skill evolution and capability refinement": [
+    "How are the agent's skills, capabilities, or knowledge evolved, refined, or selected over time?",
+    "How is agent behavior diversified or specialized for specific tasks?",
+    "How is the agent's behavior parameterized or evolved?"
+   ]
+  },
+  "Training process and exploration strategy": {
+   "Training process and exploration strategy": [
+    "How is agent exploration and exploitation balanced during training or execution?",
+    "How is agent training optimized for edge-scale or specific model sizes?",
+    "How is the agent's interaction with the environment structured for learning?",
+    "How is the agent's learning or fine-tuning process structured to handle multi-agent dependencies or long-horizon tasks?",
+    "How is the agent's learning or optimization method selected?",
+    "How should agent trajectories be utilized for distillation or training?"
+   ]
+  }
+ },
+ "Model Training and Optimization": {
+  "Advanced Training Techniques": {
+   "Advanced Training Techniques": [
+    "How is the agent's ability to handle multi-agent fine-tuning improved?",
+    "How is the agent's ability to handle self-distillation improved?",
+    "How is the reliability of group-based reinforcement learning improved?"
+   ]
+  },
+  "Architectural and Representation Learning": {
+   "Architectural and Representation Learning": [
+    "How is the agent's ability to handle action representation learning improved?",
+    "How is the agent's ability to handle neural architecture search improved?"
+   ]
+  },
+  "Curriculum and Environmental Design": {
+   "Curriculum and Environmental Design": [
+    "How is environmental pressure or curriculum designed for agent development?"
+   ]
+  },
+  "Fine-Tuning and Specialization": {
+   "Fine-Tuning and Specialization": [
+    "How is the agent conditioned or personalized to reflect specific user or domain characteristics?",
+    "How is the agent trained or fine-tuned for tool-calling capabilities?"
+   ]
+  },
+  "Generalization and Adaptation Strategies": {
+   "Generalization and Adaptation Strategies": [
+    "How is the agent's training or adaptation strategy designed to improve generalization to unseen tasks?"
+   ]
+  },
+  "Policy Optimization and Instantiation": {
+   "Policy Optimization and Instantiation": [
+    "How are the agent's behaviors, prompts, or policies trained or optimized?",
+    "How should the agent's final policy or behavior be instantiated?"
+   ]
+  },
+  "Reward and Evaluation Design": {
+   "Reward and Evaluation Design": [
+    "How is the reward model or evaluation function constructed?",
+    "How is the reward signal structured to guide agent behavior?"
+   ]
+  },
+  "Training Data and Experience Sourcing": {
+   "Training Data and Experience Sourcing": [
+    "How is the agent's training data or experience sourced?"
+   ]
+  }
+ },
+ "Model Selection and Routing": {
+  "Model Selection and Routing": {
+   "Model Selection and Routing": [
+    "How is the LLM backend or model size selected?",
+    "How is the LLM model modified or augmented to improve agentic performance?",
+    "How is the model or agent adapted or fine-tuned for specific domains or tasks?",
+    "How is the system designed to handle uncertainty or bias?",
+    "How is the underlying LLM model selected, configured, or deployed for the specific task?",
+    "What is the underlying generation paradigm for the agent backbone?"
+   ]
+  }
+ },
+ "Deployment and Infrastructure": {
+  "Deployment and Infrastructure": {
+   "Deployment and Infrastructure": [
+    "How are LLM agents integrated with existing enterprise or operational infrastructure?",
+    "How are LLMs deployed to handle resource constraints (hardware or compute)?",
+    "How are agent capabilities and interfaces structured for software integration?",
+    "How is agent improvement and release managed?",
+    "How is the agent integrated into existing workflows and external systems?",
+    "How is the agent's ability to handle P2P interoperability improved?",
+    "How is the agent's model selection or routing strategy determined to optimize cost and performance?",
+    "How is the agent's serving infrastructure optimized to reduce latency, particularly during tool execution?",
+    "How is the deployment environment configured to handle data and resource constraints?",
+    "How is the deployment environment configured?",
+    "How is the deployment environment for memory infrastructure configured?",
+    "How is the system deployed or accessed by users?",
+    "How is the system deployed or distributed across multiple entities or clients?",
+    "How is the system deployed or executed to ensure safety and isolation?",
+    "How is the system deployed or integrated with external tools?",
+    "How is the system deployed to balance performance, privacy, and cost?"
+   ]
+  }
+ },
+ "Human Oversight and Interaction": {
+  "Authority allocation and control": {
+   "Authority allocation and control": [
+    "How is decision authority allocated between the AI agent and human operators?",
+    "How is human agency or control maintained in the system?",
+    "How is the agent's behavior aligned with high-level human or operator intent?"
+   ]
+  },
+  "Collaborative data creation": {
+   "Collaborative data creation": [
+    "How is human-AI collaboration structured for data creation or annotation?"
+   ]
+  },
+  "Feedback and communication management": {
+   "Feedback and communication management": [
+    "How is the agent's feedback to the user managed?",
+    "How is the agent's response style designed for user interaction?",
+    "How should human feedback be incorporated into the LLM agent system?"
+   ]
+  },
+  "Human-in-the-loop workflow integration": {
+   "Human-in-the-loop workflow integration": [
+    "How is human involvement integrated into the agent system?",
+    "How is human involvement managed in the workflow?",
+    "How is human oversight or interaction integrated into the agent workflow?",
+    "How is human-in-the-loop interaction managed?",
+    "How is human-in-the-loop participation structured?"
+   ]
+  },
+  "Interaction structure and mediation": {
+   "Interaction structure and mediation": [
+    "How is the agent's interaction with the environment or user handled?",
+    "How is the agent's interaction with the environment or user structured?",
+    "How is the agent's interaction with the user structured for complex needs?",
+    "How is the interaction between human users and LLM agents structured?",
+    "How is the interaction with the external environment or user mediated?",
+    "How is the interaction with the user or environment modeled?"
+   ]
+  },
+  "Personalization and persona management": {
+   "Personalization and persona management": [
+    "How is the agent's identity or persona managed to influence interaction dynamics?",
+    "How is the agent's interaction with the environment or user adapted to individual characteristics?"
+   ]
+  }
+ },
+ "Output Validation and Safety": {
+  "Output constraint and quality refinement": {
+   "Output constraint and quality refinement": [
+    "How are LLM outputs validated, constrained, or refined to ensure reliability and domain-specific quality?"
+   ]
+  },
+  "Output correctness and hallucination mitigation": {
+   "Output correctness and hallucination mitigation": [
+    "How are agent outputs grounded to prevent hallucination?",
+    "How is agent output reliability and hallucination mitigated?",
+    "How is the LLM agent's output or process verified for correctness?"
+   ]
+  },
+  "Output integrity protection": {
+   "Output integrity protection": [
+    "How is agent output integrity protected against tampering or relay attacks?"
+   ]
+  },
+  "Output serialization and routing": {
+   "Output serialization and routing": [
+    "How is the output of the LLM agent serialized or formatted to manage token costs and payload constraints?",
+    "How is the output structure or routing of LLM responses managed?"
+   ]
+  },
+  "Pre-execution action governance": {
+   "Pre-execution action governance": [
+    "How are agent actions or decisions validated or governed before execution?",
+    "How are agent actions verified before being accepted or propagated?"
+   ]
+  },
+  "Runtime action verification and security": {
+   "Runtime action verification and security": [
+    "How are agent actions verified or safeguarded during execution?",
+    "How are agent actions verified or secured?",
+    "How are agent actions verified or validated?"
+   ]
+  }
+ },
+ "Resource Allocation and Efficiency": {
+  "Algorithmic and workflow efficiency": {
+   "Algorithmic and workflow efficiency": [
+    "How are deterministic segments of agent behavior optimized for cost and latency?",
+    "How is agent behavior or workflow optimized for performance?",
+    "How is computational efficiency and latency managed in agent workflows?",
+    "How is performance optimized through caching or state management?"
+   ]
+  },
+  "Constraint management": {
+   "Constraint management": [
+    "How are resource constraints (cost, latency, memory) managed?",
+    "How is privacy and latency balanced in agent deployment?"
+   ]
+  },
+  "Cost accounting and measurement": {
+   "Cost accounting and measurement": [
+    "How is energy and cost accounted for in agentic systems?",
+    "How is the compute cost and operational overhead of the agentic system managed or measured?"
+   ]
+  },
+  "Exploration-exploitation resource management": {
+   "Exploration-exploitation resource management": [
+    "How is the trade-off between exploring new actions/tools and exploiting known ones managed?",
+    "How should exploration strategies be internalized to reduce compute?"
+   ]
+  },
+  "Inference and execution cost optimization": {
+   "Inference and execution cost optimization": [
+    "How is data or communication payload optimized for efficiency?",
+    "How is structured output generation (e.g., JSON, code) optimized for speed?",
+    "How is the computational cost of reward modeling or trajectory scoring managed?",
+    "How is the execution or planning process managed to balance quality and cost?"
+   ]
+  },
+  "Infrastructure and serving optimization": {
+   "Infrastructure and serving optimization": [
+    "How are computational resources (GPU, energy) managed for agent serving?",
+    "How is computational resource allocation managed between local and remote devices?",
+    "How is the LLM serving infrastructure customized for agentic workflows?",
+    "How is the computational cost of large-scale agent simulations reduced?",
+    "How is the cost of communication and inference managed?",
+    "How is the execution environment managed for latency and cost efficiency?",
+    "How is the execution environment or resource management handled for LLM agents?",
+    "How is the system optimized for cost and latency?",
+    "How is the system optimized for efficiency or scalability?",
+    "How should compute or model resources be allocated across the system?"
+   ]
+  },
+  "Model selection and routing": {
+   "Model selection and routing": [
+    "How is LLM model capacity allocated across sub-tasks or agents?",
+    "How is the LLM model selection or cost managed during execution?",
+    "How is the cost and latency of LLM inference managed?",
+    "How is the decision to invoke full LLM reasoning versus lightweight processing made?",
+    "How is the trade-off between inference cost/latency and accuracy managed?",
+    "How is the trade-off between model size/cost and performance managed in agentic frameworks?"
+   ]
+  },
+  "Resource routing and runtime architecture": {
+   "Resource routing and runtime architecture": [
+    "How are inference requests routed across available models or computational resources?",
+    "How is the decision to commit resources to a task made?",
+    "How is the execution runtime architected for scalability and resilience?"
+   ]
+  },
+  "Scheduling and orchestration": {
+   "Scheduling and orchestration": [
+    "How are agents scheduled or coordinated for resource efficiency?",
+    "How are concurrent agent operations and resource usage managed?",
+    "How is resource orchestration optimized for agentic workloads?",
+    "How is the execution of agent pipelines optimized for performance?",
+    "How is the unit of optimization defined for scheduling agentic workflows?",
+    "How is the unit of scheduling or execution defined for LLM workflows?"
+   ]
+  },
+  "Test-time compute scaling and allocation": {
+   "Test-time compute scaling and allocation": [
+    "How is compute distributed during inference or refinement to balance cost and quality?",
+    "How is test-time compute or reasoning effort allocated?",
+    "How is the computational cost of reasoning balanced against accuracy?",
+    "How should test-time computation be scaled to improve performance?"
+   ]
+  },
+  "Token and compute budgeting": {
+   "Token and compute budgeting": [
+    "How are computational resources (tokens) allocated across agent steps or models?",
+    "How are computational resources (tokens, compute, time) allocated or optimized?",
+    "How are resource costs (tokens/compute) managed for LLM agents?",
+    "How is LLM usage optimized for efficiency?",
+    "How is agent resource consumption managed?",
+    "How is computational efficiency and cost managed?",
+    "How is the agent's reasoning effort or computational budget managed during execution?",
+    "How is the computational budget for LLM calls allocated during complex reasoning or search?",
+    "How is the cost of persistent agent memory managed?",
+    "How is the inference budget or compute allocated across agents or steps?"
+   ]
+  }
+ },
+ "Action Selection and Execution": {
+  "Action Selection and Execution": {
+   "Action Selection and Execution": [
+    "How are agent actions executed or routed?",
+    "How are agent actions optimized or refined during execution?",
+    "How are agent capabilities and actions structured for execution?"
+   ]
+  }
+ },
+ "Interpretability and Auditability": {
+  "Interpretability and Auditability": {
+   "Interpretability and Auditability": [
+    "How are the agent's actions, decisions, or reasoning made auditable, verifiable, or explainable?",
+    "How is accountability and auditability enforced in agent systems?",
+    "How is the agent's reasoning process or output made interpretable and transparent for human oversight?",
+    "How is the provenance and accountability of agent actions tracked?",
+    "How is the provenance and integrity of agent-generated artifacts ensured?",
+    "How is the provenance and traceability of agent decisions and data managed?"
+   ]
+  }
+ },
+ "Reliability and Hallucination Mitigation": {
+  "Reliability and Hallucination Mitigation": {
+   "Reliability and Hallucination Mitigation": [
+    "How is hallucination or redundancy mitigated?",
+    "How is hallucination or reliability managed in RAG-based agents?"
+   ]
+  }
+ },
+ "Prompt Engineering and Management": {
+  "Prompt Engineering and Management": {
+   "Prompt Engineering and Management": [
+    "How are agent instructions and tool schemas optimized?",
+    "How are agent instructions or prompts managed during the execution or learning process?",
+    "How are agent prompts specified to ensure behavioral stability?",
+    "How are agent requirements and reasoning focus specified?",
+    "How are inputs or prompts constructed to guide agent behavior?",
+    "How are prompts or task instructions optimized?",
+    "How are qualitative domain insights integrated into quantitative optimization models?",
+    "How should LLM prompts be managed and executed in complex workflows?",
+    "What prompting strategy should be used to guide LLM agent behavior in simulation or dialogue tasks?"
+   ]
+  }
+ },
+ "Input Interpretation and Intent Handling": {
+  "Input Interpretation and Intent Handling": {
+   "Input Interpretation and Intent Handling": [
+    "How is observation fidelity managed for embodied LLM agents?",
+    "How is the agent's state or environment perceived?",
+    "How is user input preprocessed before being passed to the agent?",
+    "How is user intent or input interpreted to drive agent actions?",
+    "How is user interaction or alignment handled?",
+    "How should agents adapt to user or environmental states (e.g., emotion, culture)?",
+    "How should multimodal data be processed?"
+   ]
+  }
+ },
+ "Feedback and Self-Correction": {
+  "Feedback and Self-Correction": {
+   "Feedback and Self-Correction": [
+    "How does the system handle feedback from the environment or users?",
+    "How does the system handle user interaction and control?",
+    "How is agent autonomy bounded relative to deterministic pipelines or human oversight?",
+    "How is agent behavior adapted to user or environmental feedback?",
+    "How is agent behavior steered or modified after deployment?",
+    "How is feedback or supervision signal attributed to agent actions?"
+   ]
+  }
+ },
+ "Agent Autonomy and Control": {
+  "Agent Autonomy and Control": {
+   "Agent Autonomy and Control": [
+    "How is the level of agent autonomy determined?",
+    "How is the output or decision-making process constrained to improve reliability or controllability?"
+   ]
+  }
+ },
+ "Uncertainty and Error Management": {
+  "Uncertainty and Error Management": {
+   "Uncertainty and Error Management": [
+    "How does the agent handle uncertainty in tool selection or action planning?",
+    "How does the agent manage uncertainty and risk in its decision-making process?",
+    "How does the system handle uncertainty or ambiguity in inputs or goals?",
+    "How does the system handle uncertainty or complex decision-making?",
+    "How is agent decision-making refined or improved after initial actions?"
+   ]
+  }
+ },
+ "Model Adaptation and Deployment": {
+  "Model Adaptation and Deployment": {
+   "Model Adaptation and Deployment": [
+    "How is the model deployment configured to meet system constraints?",
+    "How is the model optimized for specific tasks versus general adaptability?",
+    "How is the performance or prompt of LLM agents optimized for improvement?",
+    "How is the policy optimization or training stability addressed?"
+   ]
+  }
+ },
+ "Constraint Enforcement and Verification": {
+  "Constraint Enforcement and Verification": {
+   "Constraint Enforcement and Verification": [
+    "How are deterministic or verifiable constraints enforced relative to the LLM's generative output?",
+    "How are domain-specific constraints or rules enforced?"
+   ]
+  }
+ },
+ "Agent Capability and Specialization": {
+  "Agent Capability and Specialization": {
+   "Agent Capability and Specialization": [
+    "How are agent skills or policies evolved or improved without ground-truth labels?",
+    "How are agent skills or resources organized for retrieval and use?",
+    "How is the agent's ability to handle cognitive age alignment improved?",
+    "How is the agent's ability to handle compliance monitoring improved?",
+    "How is the agent's ability to handle educational feedback generation improved?",
+    "How is the agent's ability to handle formal model synthesis improved?",
+    "How is the agent's ability to handle formal verification improved?",
+    "How is the agent's ability to handle legacy code reverse-engineering improved?",
+    "How is the agent's ability to handle legacy or unstructured data improved?",
+    "How is the agent's ability to handle property-based testing improved?",
+    "How is the agent's ability to handle software artifact transformation improved?",
+    "How is the agent's ability to handle vulnerability repair improved?",
+    "How is the agent's capability to handle complex chemical engineering tasks improved?",
+    "How should agent capabilities be enhanced for domain-specific tasks?"
+   ]
+  }
+ },
+ "Persona and Behavioral Modeling": {
+  "Persona and Behavioral Modeling": {
+   "Persona and Behavioral Modeling": [
+    "How should the agent's behavior be shaped by persona or narrative framing?",
+    "How should the agent's persona or behavioral traits be modeled?"
+   ]
+  }
+ },
+ "Goal Specification and Alignment": {
+  "Goal Specification and Alignment": {
+   "Goal Specification and Alignment": [
+    "How should the agent interact with or be steered by external objectives?"
+   ]
+  }
+ },
+ "Output Formatting and Integration": {
+  "Output Formatting and Integration": {
+   "Output Formatting and Integration": [
+    "How are LLM agent outputs rendered for downstream design tasks?"
+   ]
+  }
+ },
+ "Simulation and Modeling": {
+  "Simulation and Modeling": {
+   "Simulation and Modeling": [
+    "How are heterogeneous agent behaviors simulated in complex systems (e.g., economics, information spread)?",
+    "How is the simulation of human-like behavior or social dynamics achieved?"
+   ]
+  }
+ },
+ "Long-Horizon Stability and Alignment": {
+  "Long-Horizon Stability and Alignment": {
+   "Long-Horizon Stability and Alignment": [
+    "How is long-horizon agent stability and alignment maintained over time?",
+    "How is long-horizon constraint adherence maintained?"
+   ]
+  }
+ },
+ "Domain-Specific Application Design": {
+  "Domain-Specific Application Design": {
+   "Domain-Specific Application Design": [
+    "How are bioinformatics workflows automated?"
+   ]
+  }
+ },
+ "Environment and Task Definition": {
+  "Environment and Task Definition": {
+   "Environment and Task Definition": [
+    "How is the agent's environment or problem space defined?"
+   ]
+  }
+ }
+}

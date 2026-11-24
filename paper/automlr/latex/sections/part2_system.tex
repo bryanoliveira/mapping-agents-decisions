@@ -1,0 +1,113 @@
+
+
+
+
+
+\section{System Design and Meta-Analysis}\label{sec:part2}
+
+\subsection{Agent and Harness}\label{sec:p2-agent}
+
+We specified the investigation, wrote the briefs, and analyzed each result; the pipeline executed retrieval, screening, taxonomy, synthesis and audit. The system has an orchestrator layer, a worker layer and a bulk-model layer. \Cref{fig:system} shows these layers and the boundary the sealed protocol draws between them. A persistent orchestrator agent, running on claude-opus-5, planned the pipeline, wrote and ran its scripts, decided each stage's design within our brief, spawned and supervised the worker agents, and wrote the fact table and the manuscript verifier. Worker agents, drawn from commercial models, carried out the full-text reading stage and the manuscript review rounds under written protocols. The bulk stages --- screening every candidate record, inducing the taxonomy and synthesizing every decision node --- ran on \texttt{Qwen3.8-27B-FP8}, a local open-weight checkpoint served by vLLM on a single workstation-class node with \fact{F-720}\,GB of unified memory.
+
+One configuration served every bulk call site: that model ran in non-thinking mode at temperature \fact{F-715}, top-p \fact{F-716}, top-k \fact{F-717}, min-p \fact{F-718}, and a \fact{F-719}-token context. Grammar-constrained JSON output enforced the schema's output shape rather than the semantic correctness of its fields \citefound{geng2023}. Screening put one record in each request, in a clean context; taxonomy induction and node synthesis are batched, as \cref{sec:p1-method} describes.
+
+Runtime was logged for named segments only, with no end-to-end runtime or usage total for the pipeline. For screening, the record keeps wall time only for the final segment, \fact{F-724} records, which ran at a request concurrency of \fact{F-700} and completed in about \fact{F-738} (\fact{F-701} seconds). Taxonomy induction ran \fact{F-702} map batches. First-level synthesis took about \fact{F-739}, the resplit pass about \fact{F-740}, option clustering about \fact{F-741} and subtheme induction about \fact{F-742} (recorded seconds, rounded to minutes). The pipeline holds \fact{F-714} Python scripts, the stages of the funnel and their helpers. The full-text reading stage used \fact{F-460} reader models, which wrote \fact{F-461} reading records on gpt-5.6-sol, \fact{F-462} on claude-opus-5 and \fact{F-463} on gemini-3.7-flash. By the protocol's rule, the \fact{F-706} per-theme abstract-level extractions were sealed before any full text was read. %
+
+
+\subsection{Tools}\label{sec:p2-tools}
+
+The agent had access to a small, fixed tool set. Retrieval, metadata and open-access location came from the OpenAlex API; the agent had no general web search beyond OpenAlex and publisher open-access PDFs. It extracted full texts from those PDFs with pdftotext. All computation beyond model inference ran as Python scripts the orchestrator wrote and kept under version control, with git for versioning and LaTeX for the manuscript. The agent reached the bulk model only through the local vLLM endpoint at the configuration above, and the worker agents only through their commercial APIs. The model judges of the post-review analyses ran as subagents on claude-opus-5.5 with the same tools; the placement judge read the same extracted full texts as the audit readers, using each reading record as a guide. The funnel from raw retrieval to the screened corpus, the taxonomy and the synthesized nodes is therefore a chain of scripts whose inputs and outputs are files in the store; the provenance is artifact-level, so individual model calls are not logged.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\footnotesize,
+  layer/.style={draw, rounded corners=1.5pt, align=center, minimum width=4.6cm,
+    minimum height=0.95cm, inner sep=3pt},
+  assign/.style={-{Stealth[length=2mm]}, thick},
+  data/.style={-{Stealth[length=2mm]}, dashed},
+  seal/.style={{Bar[length=2.2mm]}-{Bar[length=2.2mm]}, dotted, thick}]
+\node[layer] (authors) {\textbf{human researchers}\\research goal and hypothesis; design validation};
+\node[layer, below=0.5cm of authors] (orch) {\textbf{orchestrator}\\plans stages, writes and runs scripts,\\supervises workers, checks completion};
+\node[layer, below left=1.05cm and -0.6cm of orch] (bulk) {\textbf{bulk model}\\screening, taxonomy induction,\\node synthesis};
+\node[layer, below right=1.05cm and -0.6cm of orch] (workers) {\textbf{workers}\\sealed full-text readings,\\manuscript review rounds};
+\node[layer, below=2.85cm of orch, minimum width=9.2cm] (store) {\textbf{evidence store and fact table}\\sealed abstract-level extractions, reading records, recomputable facts};
+\node[layer, below=0.5cm of store] (paper) {\textbf{manuscript and mechanical checks}\\drafting from the fact table, review rounds};
+\draw[assign] (authors) -- (orch);
+\draw[assign] (orch.west) -| (bulk.north);
+\draw[assign] (orch.east) -| (workers.north);
+\draw[data] (bulk.south) -- (bulk.south |- store.north);
+\draw[data] (workers.south) -- (workers.south |- store.north);
+\draw[data] (store) -- (paper);
+
+
+
+
+\coordinate (sealbulk) at ([xshift=-6mm]bulk.north east);
+\draw[seal] ([xshift=6mm]workers.north west) -- ++(0cm,0.42cm) coordinate (sealtop)
+  -| (sealbulk);
+\path (sealtop -| sealbulk) -- (sealtop) node[midway, anchor=south, font=\scriptsize, inner sep=1.5pt]
+  {readings cannot edit the sealed layer};
+\coordinate (fbright) at ([xshift=4mm]workers.east);
+\draw[assign] (paper.east) -| (fbright) |- (authors.east);
+\node[font=\scriptsize, fill=white, inner sep=1.2pt, rotate=90, anchor=center]
+  at (fbright |- store.east) {feedback};
+\end{tikzpicture}
+\caption{The system's layers and their information flow. Solid arrows carry task assignment; dashed arrows carry data into the store; the arrow returning from the manuscript to the human researchers carries the drafts and results they validate. The dotted edge marks the seal: the abstract-level extractions and the synthesized map are final once written, so the full-text reading stage records disagreements against them rather than revising them.}\label{fig:system}
+\end{figure}
+
+\subsection{Research Loop}\label{sec:p2-loop}
+
+The loop was a staged pipeline rather than a free-running exploration. We set the goal, the hypothesis and the questions about the field; the agent did not propose or revise those. The orchestrator proposed the design of each stage within the brief and we validated each decision in the research procedure. In method order:
+\begin{enumerate}[leftmargin=*,itemsep=0pt]
+\item one OpenAlex query: \fact{F-017} records over the publication window; \fact{F-001} under the academic filter, all fetched.
+\item mechanical deduplication on DOI, normalized title and abstract prefix to \fact{F-124} distinct works, with \fact{F-128} white papers excluded by a title rule.
+\item screening of every remaining work against a fixed brief whose rejection grounds are: not about an LLM agent, the agent used as an instrument rather than studied, no engineering decision, nothing extractable, not written in English, a self-declared non-method, and a corrupt record whose title and abstract describe different works. \fact{F-125} distinct works screened, \fact{F-120} admitted, \fact{F-126} rejected, reject rate \fact{F-127}. \fact{F-123} carry the primary evidence role.
+\item taxonomy induction, clustering the extracted architectural comparisons in batched map and reduce passes.
+\item per-decision synthesis over the works placed at each node.
+\item stratified full-text sampling into seminal, frontier and typical strata, then sealed reading and comparison against the sealed extractions.
+\item the fact table, deriving every reported quantity from the store by one command.
+\item manuscript drafting from the fact table, then review rounds.
+\end{enumerate}
+
+The agent chose what to do next at stage boundaries only. Each stage carried fulfillment conditions, written into the plan before it ran --- what had to exist in the store, and what had to hold of it, for the stage to count as done --- and the orchestrator moved on when they were met and reworked the stage when they were not. Within a stage, the scripts ran to completion without steering.
+
+Two design decisions shaped what the loop could conclude. First, ambiguous screening verdicts resolved as low-confidence keeps, because a false rejection removes evidence that later stages cannot recover. Second, the taxonomy and synthesis trees are final after synthesis: the reading stage records what each paper says and where it differs from the abstract-level extraction, and it does not edit the extraction, the taxonomy or the synthesis.
+
+Each choice limits what the loop can establish. Stage boundaries make planning and completion checks auditable, but they delay correction until a stage ends. Low-confidence keeps protect recall at the cost of false positives, so an admitted work is a work the brief did not exclude, not a work confirmed relevant. Sealing preserves a valid comparison between abstract extraction and full text, but later readings cannot repair the map. Mechanical checks establish consistency with recorded evidence; reviewers and we must still judge whether a claim follows. We did not measure these trade-offs by ablation.
+
+\subsection{Human Interventions}\label{sec:p2-interventions}
+
+Before the final run we iterated on the pipeline design: what each stage may write, how scripts and results are versioned, and the mechanical and agent-based review stages. The final run that produced the present results then needed few interventions. Across both we recorded \fact{F-707} interventions, which became \fact{F-708} standing rules for the project. The interventions that changed the research, rather than its presentation, are these.
+\begin{itemize}[leftmargin=*,itemsep=0pt]
+\item We set the goal and the brief that fixed the pipeline's stages.
+\item We fixed the stratified sampling design for the full-text stage --- seminal, then frontier, then typical works, with no stratum of uncited works --- because much of the interesting research in this corpus is recent and not yet peer reviewed.
+\item We ruled that the trees are final once written, so later stages record disagreements against them.
+\item We ruled that the low agreement between abstract-level extractions and full texts is a finding about how the field frames its contributions, and the map stays as built.
+\item We required that the paper be a projection of the evidence, with every number quoted from the fact table.
+\item After peer review, we directed further analyses of threshold sensitivity (\cref{tab:sensitivity}), field-wise agreement (\cref{tab:fieldwise}) and query recall (\cref{sec:app_queries}). An agent on claude-opus-5.5 ran them over the frozen store; they record findings beside the sealed map and do not edit it.
+\end{itemize}
+
+The remaining interventions govern presentation, such as the figures and the prose. Outside these rules the work was the agent's: it wrote the scripts and the prompts and coordinated the bulk stages.
+
+\subsection{Verification}\label{sec:p2-verification}
+
+We verify consistency with two automated gates and validate meaning through reviewer and author judgment. The fact table holds \fact{F-713} facts, each recomputable from the store by one command. Every fact carries the claim it supports, its value and the derivation that computes it from the store; that recompute also checks every full-text quotation character by character against the reading record it came from. The manuscript verifier is lexical: it fails on any numeral or number word in the prose that is not a quotation of a fact by id, any decision citation whose work is not placed at that decision in the store, any reading citation whose work is not among the full-text reads, a sentence that states a measured result without a full-text reading behind it, and a sentence mixing accounting units. Neither gate decides whether the evidence supports the sentence; reviewer agents and we make that judgment. Around both gates sits the protocol itself. Withholding the sealed abstract-level records until after the full-text records were written prevented the readings from being anchored on the earlier extraction; freezing both records before comparison kept every disagreement on record. Sealing does not make the audit reader-independent, and \cref{sec:p2-limitations} reports the per-reader spread as confounded.
+
+The two gates and the protocol check the record; judging the draft falls to reviewers and to us. Reviewer agents assessed each draft against guidelines we set. This paper's review holds \fact{F-730} rounds, \fact{F-731} reports, \fact{F-732} distinct reviewer models and \fact{F-733} recorded blockers, each addressed before the next draft. Each round seated reviewers for evidence tracing, corpus integrity, prose, venue fit, the project's standing rules, an advisor and a devil's advocate, beside a mechanical check. After each round we reviewed the draft ourselves. %
+Within each round we assigned the draft to role-specific reviewers running on models other than that round's writer, as a safeguard against model-specific framing and self-review blind spots. Heterogeneous evaluator panels have reduced single-model bias in answer-evaluation experiments, although multi-agent gains depend on the task and the protocol \citefound{verga2024,smit2024}. We used diversity as a safeguard only and did not measure its effect.
+
+\subsection{Significance of result}\label{sec:p2-significance}
+
+For practitioners, the map in \cref{tab:decision_map} and the comparisons in \cref{tab:comparisons} name the conventions to inspect and the experiments that would settle the open questions --- information a builder otherwise reconstructs by reading hundreds of papers. For researchers, the comparison column of \cref{tab:comparisons} is this paper's proposal for experiments with high expected information value; \cref{sec:p1-evidence} records how scarce matched-budget comparisons are in the stated samples. For the study of autonomous research, this investigation shows that an agent-driven pipeline can execute a systematic survey at scale --- \fact{F-125} distinct works screened, \fact{F-220} nodes synthesized, \fact{F-280} theme-work readings of \fact{F-281} papers made under a sealed protocol --- while keeping every stage auditable from its recorded inputs and outputs.
+
+\subsection{Interpretability}\label{sec:p2-interpretability}
+
+Every number in this paper traces to a fact id; every fact traces to a store path and a derivation script that recomputes it; every decision named in the text traces to its node, its options and the works placed at it; every full-text claim traces to a reading record written under the sealed protocol. Our interventions are recorded, each review finding and its disposition is recorded, and the written plan states each stage's fulfillment conditions. One layer cannot be re-executed verbatim: model inference. The bulk model's outputs regenerate only up to sampling variance at the declared configuration, and the reader models are nondeterministic, so the reading stage is auditable from its kept records rather than re-runnable by command. Individual model calls leave no trace beyond their outputs.
+
+As an example, follow D-0745 from evidence to prose. Its node lists the \dworks{D-0745} works placed at it and the option rows synthesized from them; the leading row, \dopt{D-0745}{1}, holds \doptn{D-0745}{1} of those works. The status rule converts that distribution into the printed label \dstatus{D-0745}, and the manuscript verifier checks the label, count and citations against the store. The remaining step is semantic: the synthesis must still judge what position each paper takes.
+
+\subsection{Limitations}\label{sec:p2-limitations}
+
+The limitations of the result come from the corpus and from the two reading depths. The corpus is bounded by OpenAlex coverage and, for full texts, by open access: \fact{F-302} sampled works attempted through automated retrieval were unreachable, of which \fact{F-311} were replaced within stratum and \fact{F-312} were not. A further \fact{F-291} themes fall below the open-access reporting floor and carry reading counts rather than percentages. The corpus is also young, with \fact{F-481} of its works from 2025 or 2026. One query bounds it too: against an anchor set of \fact{F-3660} LLM-agent papers cited by existing surveys, it reaches \fact{F-3673} of those published before 2024 and \fact{F-3675} of those published later, and most misses name a \emph{language agent} or an \emph{embodied agent}, or use no agent word at all (\cref{sec:app_queries}). The map therefore covers the literature that names itself in current LLM-agent vocabulary, not every LLM-agent paper. The map rests on abstracts and the readings never edit it, so its statuses count where works stand in this corpus. The status rule is also sensitive to how options are counted. Recomputing a decision's status from the taxonomy's raw option labels fragments one stance across several labels, so that recount can only move a status toward open. The \fact{F-721} of the \fact{F-723} non-thin decisions that keep their status under it are therefore a lower bound on how many statuses do not depend on the option-merge step. Placements are also coarser than papers: in the model validation, \fact{F-3636} of the \fact{F-3630} audited placements hold their option only in part, most often because the option label generalizes beyond what the paper does. The taxonomy was induced once, and some neighboring decisions overlap: D-0113 and D-0109 in \cref{tab:comparisons} both ask how memory is bounded as history grows. Their works are counted separately, so an overlap splits one question's evidence across two statuses, and we have not measured how stable the decisions are under a second induction. Finally, the per-reader agreement spread (\fact{F-464}, \fact{F-465} and \fact{F-466}) is confounded with the papers each reader model drew, so it does not rank the readers.
+
+The limitations of the system are distinct. Screening, taxonomy induction and synthesis share one bulk model and one configuration, so their judgments are not independent and a systematic bias in that model propagates through every stage. That model is nondeterministic at the declared configuration, so re-running the pipeline reproduces the store up to sampling variance, not byte for byte. The reading stage depends on commercial models whose behavior can drift. And the verification, while mechanical, checks the manuscript against the evidence layer; it cannot catch a systematic error inside the evidence layer itself, which is what the sealed protocol, the review rounds, our interventions and the model validation of placements (\cref{tab:fieldwise}) are for. Errors that validation finds are recorded beside the sealed map, not applied to it. A first correction layer now exists: a model judge found option rows giving the same answer in \fact{F-3751} of the \fact{F-3750} non-thin decisions, and pooling them changes \fact{F-3752} statuses, none of them at a decision this paper names. Human labels for a stratified sample of screening verdicts, placements and option rows come next.

@@ -1,0 +1,134 @@
+{
+ "theme": "Evaluation and Measurement",
+ "eligible_for_agreement": true,
+ "n_works": 1421,
+ "oa_pool": 500,
+ "works": [
+  {
+   "id": "W4393867901",
+   "title": "Evaluating large language models as agents in the clinic",
+   "date": "2024-04-03",
+   "cites": 133,
+   "type": "article",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4393867901.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4393867901/W4393867901.p01.L0001-0206.txt"
+   ]
+  },
+  {
+   "id": "W4361866080",
+   "title": "Language Models can Solve Computer Tasks",
+   "date": "2023-03-30",
+   "cites": 69,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4361866080.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p01.L0001-0469.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p02.L0470-0937.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p03.L0938-1535.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p04.L1536-1650.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p05.L1651-1756.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4361866080/W4361866080.p06.L1757-1913.txt"
+   ]
+  },
+  {
+   "id": "W4385682136",
+   "title": "AgentBench: Evaluating LLMs as Agents",
+   "date": "2023-08-07",
+   "cites": 55,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4385682136.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4385682136/W4385682136.p01.L0001-0415.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385682136/W4385682136.p02.L0416-0920.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385682136/W4385682136.p03.L0921-1532.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385682136/W4385682136.p04.L1533-2168.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385682136/W4385682136.p05.L2169-2855.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385682136/W4385682136.p06.L2856-3645.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4385682136/W4385682136.p07.L3646-3826.txt"
+   ]
+  },
+  {
+   "id": "W7203608546",
+   "title": "Measuring Cross-Task Behavioral Consistency in Language Model Agents",
+   "date": "2026-07-31",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7203608546.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7203608546/W7203608546.p01.L0001-0460.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7203608546/W7203608546.p02.L0461-0657.txt"
+   ]
+  },
+  {
+   "id": "W7202363981",
+   "title": "Backtrader-Bench: Benchmarking LLM Agents on Algorithmic Trading with Self-Generated MCQs",
+   "date": "2026-07-31",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7202363981.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7202363981/W7202363981.p01.L0001-0320.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202363981/W7202363981.p02.L0321-0810.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7202363981/W7202363981.p03.L0811-1119.txt"
+   ]
+  },
+  {
+   "id": "W7204224193",
+   "title": "AutonomousAI Agents: Architecture, Capabilities and Limitations",
+   "date": "2026-07-31",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7204224193.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7204224193/W7204224193.p01.L0001-0311.txt"
+   ]
+  },
+  {
+   "id": "W4416549901",
+   "title": "Build AI Assistants using Large Language Models and Agents to Enhance the Engineering Education of Biomechanics",
+   "date": "2025-11-19",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416549901.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416549901/W4416549901.p01.L0001-0480.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416549901/W4416549901.p02.L0481-1126.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416549901/W4416549901.p03.L1127-1993.txt"
+   ]
+  },
+  {
+   "id": "W4416034487",
+   "title": "Multi-Agent Collaboration for Investment Guidance: Earnings2Insights Report Generation",
+   "date": "2025-01-01",
+   "cites": 1,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416034487.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416034487/W4416034487.p01.L0001-0384.txt"
+   ]
+  },
+  {
+   "id": "W7138233761",
+   "title": "JRDB-Reasoning: A Difficulty-Graded Benchmark for Visual Reasoning in Robotics",
+   "date": "2026-03-14",
+   "cites": 0,
+   "type": "conference-paper",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7138233761.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7138233761/W7138233761.p01.L0001-0347.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7138233761/W7138233761.p02.L0348-0661.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7138233761/W7138233761.p03.L0662-0782.txt"
+   ]
+  }
+ ]
+}

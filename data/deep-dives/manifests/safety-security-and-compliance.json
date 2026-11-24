@@ -1,0 +1,133 @@
+{
+ "theme": "Safety, Security, and Compliance",
+ "eligible_for_agreement": true,
+ "n_works": 1363,
+ "oa_pool": 387,
+ "works": [
+  {
+   "id": "W4404780931",
+   "title": "TrustAgent: Towards Safe and Trustworthy LLM-based Agents",
+   "date": "2024-01-01",
+   "cites": 24,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4404780931.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4404780931/W4404780931.p01.L0001-0390.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404780931/W4404780931.p02.L0391-0897.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404780931/W4404780931.p03.L0898-1016.txt"
+   ]
+  },
+  {
+   "id": "W4412889952",
+   "title": "Unveiling Privacy Risks in LLM Agent Memory",
+   "date": "2025-01-01",
+   "cites": 19,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4412889952.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889952/W4412889952.p01.L0001-0374.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889952/W4412889952.p02.L0375-0752.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4412889952/W4412889952.p03.L0753-1186.txt"
+   ]
+  },
+  {
+   "id": "W4404783595",
+   "title": "Triad: A Framework Leveraging a Multi-Role LLM-based Agent to Solve Knowledge Base Question Answering",
+   "date": "2024-01-01",
+   "cites": 16,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4404783595.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4404783595/W4404783595.p01.L0001-0419.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404783595/W4404783595.p02.L0420-0829.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4404783595/W4404783595.p03.L0830-0956.txt"
+   ]
+  },
+  {
+   "id": "W7172005070",
+   "title": "Risk-Aware LLM Agents for Geospatial Data Retrieval: Design and Preliminary Adversarial Evaluation",
+   "date": "2026-07-31",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7172005070.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7172005070/W7172005070.p01.L0001-0362.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172005070/W7172005070.p02.L0363-0503.txt"
+   ]
+  },
+  {
+   "id": "W7204245324",
+   "title": "An Integrated Ethical and Governance Framework for Agentic Artificial Intelligence Systems",
+   "date": "2026-07-31",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7204245324.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7204245324/W7204245324.p01.L0001-0381.txt"
+   ]
+  },
+  {
+   "id": "W7172000903",
+   "title": "Security Risk Assessment and Layered Protection Strategies for Large Language Model Banking Chatbots with Privacy Considerations",
+   "date": "2026-07-29",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7172000903.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7172000903/W7172000903.p01.L0001-0457.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172000903/W7172000903.p02.L0458-0954.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7172000903/W7172000903.p03.L0955-1341.txt"
+   ]
+  },
+  {
+   "id": "W4416341374",
+   "title": "Exposing Weak Links in Multi-Agent Systems under Adversarial Prompting",
+   "date": "2025-11-14",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416341374.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416341374/W4416341374.p01.L0001-0421.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416341374/W4416341374.p02.L0422-0940.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416341374/W4416341374.p03.L0941-1750.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4416341374/W4416341374.p04.L1751-2264.txt"
+   ]
+  },
+  {
+   "id": "W4414959193",
+   "title": "MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science",
+   "date": "2025-06-04",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4414959193.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4414959193/W4414959193.p01.L0001-0392.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414959193/W4414959193.p02.L0393-0745.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414959193/W4414959193.p03.L0746-1246.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414959193/W4414959193.p04.L1247-1737.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414959193/W4414959193.p05.L1738-2208.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4414959193/W4414959193.p06.L2209-2964.txt"
+   ]
+  },
+  {
+   "id": "W4416549951",
+   "title": "Securing AI Agents Against Prompt Injection Attacks",
+   "date": "2025-11-19",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4416549951.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4416549951/W4416549951.p01.L0001-0550.txt"
+   ]
+  }
+ ]
+}

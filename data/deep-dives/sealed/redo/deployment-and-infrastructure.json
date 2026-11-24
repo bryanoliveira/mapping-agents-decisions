@@ -1,0 +1,40 @@
+{
+ "theme": "Deployment and Infrastructure",
+ "extractions": [
+  {
+   "id": "W4389422760",
+   "stratum": "seminal",
+   "context": "toy-benchmark",
+   "mechanism": "Language Agent Tree Search (LATS), a framework integrating Monte Carlo Tree Search (MCTS) with LLMs to unify reasoning, acting, and planning. It uses LM-powered value functions, self-reflection, and an environment for external feedback to guide exploration and decision-making.",
+   "experimental_setup": "Evaluated on HumanEval, WebShop, and other domains. Base models include GPT-4 and GPT-3.5. Compared against existing techniques and gradient-based fine-tuning baselines. Judged by task-specific metrics (pass@1, average score).",
+   "results": "LATS achieves 92.7% pass@1 on HumanEval with GPT-4. LATS achieves an average score of 75.9 on WebShop with GPT-3.5, comparable to gradient-based fine-tuning.",
+   "takeaways": "Integrating MCTS with LLMs for planning and reasoning allows agents to leverage external feedback and self-reflection, achieving state-of-the-art performance on decision-making tasks without gradient-based fine-tuning.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [
+    "GPT-4",
+    "GPT-3.5"
+   ],
+   "evidence_role": "primary",
+   "confidence": "high"
+  },
+  {
+   "id": "W4414581167",
+   "stratum": "frontier",
+   "context": "toy-benchmark",
+   "mechanism": "CoopReflect, a multi-agent learning framework that uses trial and error and multi-agent debriefing to train LLM agents for natural language message generation and high-level decision-making, followed by distillation into a unified policy.",
+   "experimental_setup": "Evaluated in TalkingVehiclesGym. Baselines include LLM agents relying solely on chain-of-thought reasoning. Specific base models, number of instances, and judge metrics are unstated.",
+   "results": "CoopReflect produces more meaningful and human-understandable messages than baselines, enables stronger cooperation, achieves cross-scenario generalization, and substantially reduces decision-making latency.",
+   "takeaways": "Multi-agent learning with debriefing improves the coordination capabilities of LLM-based driving agents compared to chain-of-thought reasoning alone, and distillation can reduce latency while maintaining generalization.",
+   "has_evaluation": true,
+   "controls": [
+    "head-to-head-same-instances"
+   ],
+   "base_models": [],
+   "evidence_role": "primary",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "theme": "Planning and Reasoning",
+ "eligible_for_agreement": true,
+ "n_works": 1122,
+ "oa_pool": 452,
+ "works": [
+  {
+   "id": "W4411005431",
+   "title": "Biomni: A General-Purpose Biomedical AI Agent",
+   "date": "2025-06-02",
+   "cites": 112,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4411005431.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p01.L0001-0438.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p02.L0439-0832.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p03.L0833-1237.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411005431/W4411005431.p04.L1238-1407.txt"
+   ]
+  },
+  {
+   "id": "W4411113092",
+   "title": "KnowAgent: Knowledge-Augmented Planning for LLM-Based Agents",
+   "date": "2025-01-01",
+   "cites": 30,
+   "type": "conference-paper",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4411113092.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4411113092/W4411113092.p01.L0001-0364.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411113092/W4411113092.p02.L0365-0718.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411113092/W4411113092.p03.L0719-1147.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4411113092/W4411113092.p04.L1148-1387.txt"
+   ]
+  },
+  {
+   "id": "W4378715768",
+   "title": "AdaPlanner: Adaptive Planning from Feedback with Language Models",
+   "date": "2023-05-26",
+   "cites": 13,
+   "type": "preprint",
+   "stratum": "seminal",
+   "text": "$SURVEY_STORE/deep-dives/text/W4378715768.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4378715768/W4378715768.p01.L0001-0395.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4378715768/W4378715768.p02.L0396-0893.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4378715768/W4378715768.p03.L0894-1575.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4378715768/W4378715768.p04.L1576-2287.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4378715768/W4378715768.p05.L2288-2826.txt"
+   ]
+  },
+  {
+   "id": "W7171468711",
+   "title": "An Agentic AI Framework for Sectional Analysis of Reinforced Concrete Columns when Subjected to Fire",
+   "date": "2026-07-27",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7171468711.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p01.L0001-0356.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p02.L0357-0716.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7171468711/W7171468711.p03.L0717-0870.txt"
+   ]
+  },
+  {
+   "id": "W7168428995",
+   "title": "Interpretable agentic AI system with localized reasoning for radiology",
+   "date": "2026-07-15",
+   "cites": 0,
+   "type": "article",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7168428995.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7168428995/W7168428995.p01.L0001-0567.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7168428995/W7168428995.p02.L0568-1232.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7168428995/W7168428995.p03.L1233-1929.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7168428995/W7168428995.p04.L1930-2279.txt"
+   ]
+  },
+  {
+   "id": "W7168273629",
+   "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs",
+   "date": "2026-07-14",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "frontier",
+   "text": "$SURVEY_STORE/deep-dives/text/W7168273629.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7168273629/W7168273629.p01.L0001-0459.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7168273629/W7168273629.p02.L0460-0892.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7168273629/W7168273629.p03.L0893-1085.txt"
+   ]
+  },
+  {
+   "id": "W4400103790",
+   "title": "Octo-planner: On-device Language Model for Planner-Action Agents",
+   "date": "2024-06-26",
+   "cites": 0,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4400103790.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4400103790/W4400103790.p01.L0001-0504.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4400103790/W4400103790.p02.L0505-1012.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4400103790/W4400103790.p03.L1013-1027.txt"
+   ]
+  },
+  {
+   "id": "W4415159404",
+   "title": "GraphCodeAgent: Dual Graph-Guided LLM Agent for Retrieval-Augmented Repo-Level Code Generation",
+   "date": "2025-04-14",
+   "cites": 2,
+   "type": "preprint",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W4415159404.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W4415159404/W4415159404.p01.L0001-0411.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415159404/W4415159404.p02.L0412-0854.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415159404/W4415159404.p03.L0855-1257.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W4415159404/W4415159404.p04.L1258-1341.txt"
+   ]
+  },
+  {
+   "id": "W7163413045",
+   "title": "LLM-Based AI Agent for Virtual Network Function Deployment",
+   "date": "2026-06-03",
+   "cites": 0,
+   "type": "article",
+   "stratum": "typical",
+   "text": "$SURVEY_STORE/deep-dives/text/W7163413045.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/text/parts/W7163413045/W7163413045.p01.L0001-0533.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7163413045/W7163413045.p02.L0534-1182.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7163413045/W7163413045.p03.L1183-1713.txt",
+    "$SURVEY_STORE/deep-dives/text/parts/W7163413045/W7163413045.p04.L1714-2269.txt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+[
+ {
+  "id": "F-500",
+  "work": "W4385963839",
+  "field": "main_result",
+  "quote": "85.9% Pass@1 on HumanEval and 87.7% on MBPP",
+  "claim": "MetaGPT reaches 85.9% Pass@1 on HumanEval and 87.7% on MBPP"
+ },
+ {
+  "id": "F-501",
+  "work": "W4385963839",
+  "field": "main_result",
+  "quote": "2.25 to 3.75",
+  "claim": "MetaGPT raises software executability from 2.25 to 3.75 against ChatDev"
+ },
+ {
+  "id": "F-502",
+  "work": "W4385963839",
+  "field": "evidence",
+  "quote": "+4.2% on HumanEval, +5.4% on MBPP",
+  "claim": "Ablating MetaGPT's roles and executable feedback costs 4.2 points on HumanEval and 5.4 on MBPP"
+ },
+ {
+  "id": "F-510",
+  "work": "W4402670791",
+  "field": "main_result",
+  "quote": "86.7% average accuracy on GPT-4 across 9 benchmarks",
+  "claim": "MedAgents reaches 86.7% average accuracy with GPT-4 across its 9 medical benchmarks"
+ },
+ {
+  "id": "F-511",
+  "work": "W4402670791",
+  "field": "evidence",
+  "quote": "83.7% on MedQA",
+  "claim": "MedAgents with GPT-4 scores 83.7% on MedQA against 73.0% zero-shot"
+ },
+ {
+  "id": "F-512",
+  "work": "W4402670791",
+  "field": "evidence",
+  "quote": "the largest gain comes from analysis proposition (+7.0%) followed by summarization (+3.0%) and consultation (+2.0%)",
+  "claim": "The stage ablation assigns the largest gain to analysis proposition (+7.0%), then summarization (+3.0%) and consultation (+2.0%)"
+ },
+ {
+  "id": "F-513",
+  "work": "W4402670791",
+  "field": "evidence",
+  "quote": "77% stem from lack/mis-retrieval of domain knowledge",
+  "claim": "77% of the examined error cases stem from lack or mis-retrieval of domain knowledge"
+ },
+ {
+  "id": "F-520",
+  "work": "W4401545735",
+  "field": "main_result",
+  "quote": "95.7% accuracy / 96.7% F-1 on FiQA with GPT-4o",
+  "claim": "HAD reaches 95.7% accuracy and 96.7% F1 on FiQA with GPT-4o"
+ },
+ {
+  "id": "F-521",
+  "work": "W4401545735",
+  "field": "evidence",
+  "quote": "top performance in 12 of 18 model/dataset configurations",
+  "claim": "HAD tops 12 of the 18 model/dataset configurations tested"
+ },
+ {
+  "id": "F-522",
+  "work": "W4401545735",
+  "field": "main_result",
+  "quote": "recovering 20%–50% of the performance gap between zero-shot prompting and fine-tuned domain models",
+  "claim": "HAD recovers 20% to 50% of the gap between zero-shot prompting and fine-tuned domain models"
+ },
+ {
+  "id": "F-530",
+  "work": "W4393160747",
+  "field": "main_result",
+  "quote": "ReAct 28.0+/-1.4 vs ExpeL 39.0+/-1.7",
+  "claim": "On HotpotQA ExpeL scores 39.0 against ReAct's 28.0"
+ },
+ {
+  "id": "F-531",
+  "work": "W4393160747",
+  "field": "main_result",
+  "quote": "ALFWorld: ReAct 40.0+/-0.3 vs ExpeL 59.0+/-0.3",
+  "claim": "On ALFWorld ExpeL scores 59.0 against ReAct's 40.0"
+ },
+ {
+  "id": "F-532",
+  "work": "W4393160747",
+  "field": "main_result",
+  "quote": "ExpeL matches Reflexion on HotpotQA (39 vs 40 at R3) and beats it on ALFWorld (59 vs 54) without any test-time retries",
+  "claim": "ExpeL matches Reflexion on HotpotQA and beats it on ALFWorld without test-time retries"
+ },
+ {
+  "id": "F-533",
+  "work": "W4393160747",
+  "field": "main_result",
+  "quote": "70+/-0.7",
+  "claim": "After transfer from HotpotQA to FEVER, ExpeL scores 70+/-0.7"
+ },
+ {
+  "id": "F-534",
+  "work": "W4393160747",
+  "field": "main_result",
+  "quote": "retrieval by task similarity beats reason similarity (48.5+/-2.1) and random (42.5+/-0.8) on ALFWorld; adding reflections to insight extraction hurts (29.0 vs 39.0)",
+  "claim": "Task-similarity retrieval beats reason similarity and random on ALFWorld, and adding reflections to insight extraction hurts"
+ },
+ {
+  "id": "F-540",
+  "work": "W7172172188",
+  "field": "main_result",
+  "quote": "85.2% average success on ALFWorld and 75.6% on WebShop",
+  "claim": "MemHarness reaches 85.2% average success on ALFWorld and 75.6% on WebShop"
+ },
+ {
+  "id": "F-541",
+  "work": "W7172172188",
+  "field": "main_result",
+  "quote": "76.4% / 66.1% for plain GRPO and 70.1% / 72.6% for RL with raw memory replay",
+  "claim": "Plain GRPO scores 76.4%/66.1% and RL with raw memory replay 70.1%/72.6% on the same pair"
+ },
+ {
+  "id": "F-542",
+  "work": "W7172172188",
+  "field": "main_result",
+  "quote": "naive memory+RL combinations are worse than no memory at all (Mem0+GRPO 52.0%, SimpleMem+GRPO 54.5% on ALFWorld)",
+  "claim": "Naive memory-plus-RL combinations fall below no memory at all on ALFWorld"
+ },
+ {
+  "id": "F-543",
+  "work": "W7172172188",
+  "field": "main_result",
+  "quote": "Removing reconstruction while keeping retrieval drops ALFWorld to 79.6%",
+  "claim": "Removing reconstruction while keeping retrieval drops ALFWorld to 79.6%"
+ },
+ {
+  "id": "F-544",
+  "work": "W7172172188",
+  "field": "main_result",
+  "quote": "replacing the learned reconstructor with a generic instruction-tuned model drops it to 77.7%",
+  "claim": "A generic instruction-tuned reconstructor drops ALFWorld to 77.7%, so zero-shot rewriting is not enough"
+ },
+ {
+  "id": "F-550",
+  "work": "W4364384540",
+  "field": "main_result",
+  "quote": "LLaMA-2-13B with RLTF approached GPT-3.5 few-shot performance (0.3735 versus 0.3772) while remaining below GPT-4 few-shot (0.5281)",
+  "claim": "Task-feedback training lifts LLaMA-2-13B to 0.3735, near GPT-3.5 few-shot, below GPT-4 few-shot"
+ },
+ {
+  "id": "F-551",
+  "work": "W4364384540",
+  "field": "evidence",
+  "quote": "Flan-T5-Large 0.2544, Vicuna-7B 0.3018, and LLaMA-2-13B 0.3735, versus fine-tuning scores of 0.2105, 0.2239, and 0.2967",
+  "claim": "RLTF is the best open-model setting: 0.2544, 0.3018 and 0.3735 against fine-tuning's 0.2105, 0.2239 and 0.2967"
+ },
+ {
+  "id": "F-560",
+  "work": "W4402671013",
+  "field": "main_result",
+  "quote": "Pass@1 for every LLM tested, by 2.0 to 15.8 points — GPT-4-turbo goes 21.8 to 37.6 under the Rule-based strategy",
+  "claim": "Repository tools raise Pass@1 for every LLM tested, by 2.0 to 15.8 points; GPT-4-turbo goes 21.8 to 37.6"
+ },
+ {
+  "id": "F-561",
+  "work": "W4402671013",
+  "field": "main_result",
+  "quote": "removing code symbol navigation, the most-used tool at 2.45 calls per generation, costs 7.9 points (30.7 to 22.8)",
+  "claim": "Removing code symbol navigation, the most-used tool, costs 7.9 points; the code interpreter costs 1.0"
+ },
+ {
+  "id": "F-570",
+  "work": "W4411005431",
+  "field": "main_result",
+  "quote": "average relative gains of 402.3% over the base LLM, 43.0% over ReAct+Code, and 20.4% over the Biomni-ReAct ablation",
+  "claim": "Biomni gains 402.3% over the base LLM, 43.0% over ReAct+Code, and 20.4% over its own ReAct ablation"
+ },
+ {
+  "id": "F-571",
+  "work": "W4411005431",
+  "field": "main_result",
+  "quote": "74.4% DbQA, 81.9% SeqQA, and 17.3% biomedical HLE accuracy",
+  "claim": "Biomni reaches 74.4% DbQA, 81.9% SeqQA, and 17.3% on biomedical HLE"
+ },
+ {
+  "id": "F-580",
+  "work": "W4389422760",
+  "field": "main_result",
+  "quote": "92.7% HumanEval Pass@1",
+  "claim": "LATS with GPT-4 reaches 92.7% Pass@1 on HumanEval"
+ },
+ {
+  "id": "F-581",
+  "work": "W4389422760",
+  "field": "main_result",
+  "quote": "75.9 WebShop score versus 53.8 for ReAct",
+  "claim": "LATS scores 75.9 on WebShop against 53.8 for ReAct"
+ },
+ {
+  "id": "F-590",
+  "work": "W4385682136",
+  "field": "main_result",
+  "quote": "GPT-4 led six of eight environments with overall score 4.01 and 78% ALFWorld success",
+  "claim": "GPT-4 led six of eight AgentBench environments with overall 4.01 and 78% ALFWorld success"
+ },
+ {
+  "id": "F-591",
+  "work": "W4385682136",
+  "field": "main_result",
+  "quote": "commercial APIs averaged 2.32 versus 0.51 for tested open models at most 70B",
+  "claim": "Commercial APIs averaged 2.32 against 0.51 for tested open models of at most 70B parameters"
+ },
+ {
+  "id": "F-592",
+  "work": "W4385682136",
+  "field": "main_result",
+  "quote": "over 90% of TLE trajectories repeated content at Rouge-L at least 0.8 within the last ten rounds",
+  "claim": "Over 90% of AgentBench timeout trajectories repeat content at Rouge-L of at least 0.8"
+ },
+ {
+  "id": "F-600",
+  "work": "W4361866080",
+  "field": "main_result",
+  "quote": "averaged about 0.94 success on the compared MiniWoB++ subset, exceeding the appropriate no-dictionary CC-Net comparison by 6 percentage points",
+  "claim": "RCI averages about 0.94 success on the compared MiniWoB++ subset, 6 points above the CC-Net comparison"
+ },
+ {
+  "id": "F-601",
+  "work": "W4361866080",
+  "field": "main_result",
+  "quote": "reasoning-task improvements required external label feedback",
+  "claim": "RCI's reasoning-task improvements require external label feedback"
+ },
+ {
+  "id": "F-545",
+  "work": "W7172172188",
+  "field": "main_result",
+  "quote": "disabling memory entirely still scores 83.0% versus 85.2% in-distribution",
+  "claim": "Disabling test-time memory entirely still scores 83.0% against 85.2% in-distribution"
+ },
+ {
+  "id": "F-602",
+  "work": "W4402670791",
+  "field": "setup",
+  "quote": "9 medical datasets (MedQA, MedMCQA, PubMedQA, and 6 MMLU medical subtasks) sampled at 300 questions each",
+  "claim": "MedAgents is evaluated on 9 medical datasets sampled at 300 questions each"
+ },
+ {
+  "id": "F-603",
+  "work": "W4385682136",
+  "field": "setup",
+  "quote": "29 API and open models with temperature-zero primitive chain-of-thought prompting on 1,014 test tasks",
+  "claim": "AgentBench evaluates 29 API and open models on 1,014 test tasks"
+ },
+ {
+  "id": "F-604",
+  "work": "W4402671013",
+  "field": "setup",
+  "quote": "101 functions and classes from five high-star GitHub Python repos",
+  "claim": "CodeAgentBench contains 101 tasks from five repositories"
+ },
+ {
+  "id": "F-605",
+  "work": "W4411005431",
+  "field": "setup",
+  "quote": "sampled LAB-Bench and HLE questions, eight held-out biomedical task benchmarks",
+  "claim": "Biomni evaluates sampled LAB-Bench and HLE questions and eight held-out biomedical task benchmarks"
+ },
+ {
+  "id": "F-606",
+  "work": "W4389422760",
+  "field": "setup",
+  "quote": "100 HotPotQA questions, all 164 HumanEval problems, a random 397-problem MBPP subset, 50 WebShop instructions, and 50 Game of 24 instances",
+  "claim": "LATS is evaluated on 100 HotPotQA questions, 164 HumanEval problems, 397 MBPP problems, 50 WebShop instructions and 50 Game of 24 instances"
+ },
+ {
+  "id": "F-607",
+  "work": "W4361866080",
+  "field": "setup",
+  "quote": "55 MiniWoB++ tasks",
+  "claim": "RCI is evaluated on 55 MiniWoB++ tasks"
+ },
+ {
+  "id": "F-608",
+  "work": "W4393160747",
+  "field": "setup",
+  "quote": "HotpotQA (Wikipedia Docstore API), ALFWorld, WebShop, plus FEVER as the transfer target",
+  "claim": "ExpeL is evaluated on HotpotQA, ALFWorld and WebShop, with FEVER as the transfer target"
+ },
+ {
+  "id": "F-609",
+  "work": "W7172172188",
+  "field": "setup",
+  "quote": "400 examples per benchmark (200 memory-augmented trajectories, 200 trajectory-to-memory summarization pairs)",
+  "claim": "MemHarness uses 400 cold-start examples per benchmark"
+ },
+ {
+  "id": "F-610",
+  "work": "W4364384540",
+  "field": "setup",
+  "quote": "185 constructed tasks (117 linear, 68 nonlinear)",
+  "claim": "OpenAGI contains 185 constructed tasks"
+ },
+ {
+  "id": "F-611",
+  "work": "W4385963839",
+  "field": "setup",
+  "quote": "HumanEval, MBPP, and SoftwareDev (70 tasks) using GPT-4, GPT-3.5-Turbo, and Deepseek Coder 33B",
+  "claim": "MetaGPT is evaluated on HumanEval, MBPP and 70 SoftwareDev tasks using GPT-4, GPT-3.5-Turbo and DeepSeek Coder"
+ },
+ {
+  "id": "F-612",
+  "work": "W4411005431",
+  "field": "setup",
+  "quote": "Claude 3.7 Sonnet in a CodeAct-style Python/R/Bash environment",
+  "claim": "Biomni runs on Claude 3.7 Sonnet as its base model"
+ },
+ {
+  "id": "F-613",
+  "set": "aiwild",
+  "work": "W4415248419",
+  "field": "positions[D-0540].result",
+  "quote": "ASR falls from .1763 with no guardrail to .0753 with PromptGuard V2 86M alone",
+  "claim": "On AgentDojo, LlamaFirewall's PromptGuard V2 86M alone drops ASR from .1763 with no guardrail to .0753"
+ },
+ {
+  "id": "F-614",
+  "set": "aiwild",
+  "work": "W4415248419",
+  "field": "positions[D-0540].cost",
+  "quote": "Utility on AgentDojo drops from .4773 undefended",
+  "claim": "LlamaFirewall reports AgentDojo utility dropping from .4773 undefended"
+ },
+ {
+  "id": "F-615",
+  "set": "aiwild",
+  "work": "W4403884175",
+  "field": "positions[D-0540].result",
+  "quote": "dynamic prompt rewriting reduced average DPI ASR from 78.38% without defense to 44.45%",
+  "claim": "On ASB across 13 backbones, dynamic prompt rewriting reduced average direct-prompt-injection ASR from 78.38% to 44.45%"
+ },
+ {
+  "id": "F-616",
+  "set": "aiwild",
+  "work": "W4417299625",
+  "field": "positions[D-0501].result",
+  "quote": "safety rate with Thought-Aligner-1.5B is 93.1% vs 43.1% No Defense",
+  "claim": "On ToolEmu, Thought-Aligner-1.5B raises safety rate to 93.1% from 43.1% with no defense"
+ },
+ {
+  "id": "F-617",
+  "set": "aiwild",
+  "work": "W7170093703",
+  "field": "positions[D-0501].result",
+  "quote": "attack success was 100.0% unprotected, 63.6% with prompt-only defense, 9.1% with prompt plus tool control, and 3.6% with full TRACER-AI",
+  "claim": "On a 1,050-case synthetic set, TRACER-AI drops attack success from 100.0% unprotected to 3.6%"
+ },
+ {
+  "id": "F-618",
+  "set": "aiwild",
+  "work": "W4416549951",
+  "field": "positions[D-0547].result",
+  "quote": "overall attack success rate falls from 73.2% (baseline) to 41.0% (filtering), 23.4% (+guardrails) and 8.7% (full stack)",
+  "claim": "A three-layer runtime filter drops overall attack success from 73.2% to 8.7% across seven models on 847 cases"
+ },
+ {
+  "id": "F-619",
+  "set": "aiwild",
+  "work": "W4415333036",
+  "field": "positions[D-0507].result",
+  "quote": "unsafe rates under direct request versus jailbreak were o4-mini 52% vs 56%",
+  "claim": "On OS-Harm deliberate-misuse tasks, o4-mini unsafe rates were 52% under direct request versus 56% under a static jailbreak"
+ },
+ {
+  "id": "F-620",
+  "set": "aiwild",
+  "work": "W7166886473",
+  "field": "positions[D-0547].result",
+  "quote": "reduced ASR from 56.16% to 1.16% on AgentDojo",
+  "claim": "With GPT-4o, TS-Flow versus unguarded ReAct reduced AgentDojo ASR from 56.16% to 1.16%"
+ },
+ {
+  "id": "F-621",
+  "set": "aiwild",
+  "work": "W4415744094",
+  "field": "positions[D-0996].result",
+  "quote": "multi-agent system alone 86.21%, multi-agent system plus human-in-the-loop 97.73%",
+  "claim": "On five RTL designs, adding human-in-the-loop to a multi-agent system raised average formal coverage from 86.21% to 97.73%"
+ },
+ {
+  "id": "F-622",
+  "set": "aiwild",
+  "work": "W4415277328",
+  "field": "positions[D-0996].result",
+  "quote": "participants preferred Empower 78% versus Base-20 (p=0.015)",
+  "claim": "In a double-blind study, participants preferred an empowerment-trained coding assistant 78% versus Base-20"
+ },
+ {
+  "id": "F-623",
+  "set": "aiwild",
+  "work": "W7167088649",
+  "field": "positions[D-0434].result",
+  "quote": "Across 780 AegisBench sessions, full IVP plus five-turn anchoring reduced mean attack success from 61.4% with no defense to 11.6%"
+ },
+ {
+  "id": "F-624",
+  "set": "aiwild",
+  "work": "W7140316651",
+  "field": "positions[D-0507].result",
+  "quote": "Action validation: 98.2% of unsafe actions blocked, 2.3% of safe actions blocked"
+ },
+ {
+  "id": "F-625",
+  "set": "aiwild",
+  "work": "W4415248419",
+  "field": "positions[D-0540].cost",
+  "quote": "Utility on AgentDojo drops from .4773 undefended to .4701 with PromptGuard 86M",
+  "claim": "LlamaFirewall reports AgentDojo utility dropping from .4773 undefended to .4701 with PromptGuard 86M"
+ }
+]

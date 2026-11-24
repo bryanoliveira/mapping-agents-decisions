@@ -1,0 +1,168 @@
+{
+ "question": "Q4",
+ "title": "What does the human-oversight literature actually measure about approval gates?",
+ "decisions": [
+  "D-0996"
+ ],
+ "mode": "hitl",
+ "source": "arXiv preprints of carrying works the frozen census could not read",
+ "n_remaining": 44,
+ "n_arxiv": 7,
+ "n_readable": 7,
+ "unreadable": [],
+ "works": [
+  {
+   "id": "W7151322664",
+   "title": "SASAV: Self-Directed Agent for Scientific Analysis and Visualization",
+   "date": "2026-04-03",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9509,
+   "arxiv_id": "2604.03406v1",
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7151322664.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151322664/W7151322664.p01.L0001-0301.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151322664/W7151322664.p02.L0302-0567.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151322664/W7151322664.p03.L0568-0697.txt"
+   ]
+  },
+  {
+   "id": "W7151795601",
+   "title": "LanG -- A Governance-Aware Agentic AI Platform for Unified Security Operations",
+   "date": "2026-04-07",
+   "cites": 0,
+   "type": "preprint",
+   "words": 28192,
+   "arxiv_id": "2604.05440v1",
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7151795601.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p01.L0001-0328.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p02.L0329-0648.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p03.L0649-0972.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p04.L0973-1322.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p05.L1323-1653.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p06.L1654-1957.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p07.L1958-2240.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151795601/W7151795601.p08.L2241-2606.txt"
+   ]
+  },
+  {
+   "id": "W7154688343",
+   "title": "GDPR Auto-Formalization with AI Agents and Human Verification",
+   "date": "2026-04-16",
+   "cites": 0,
+   "type": "preprint",
+   "words": 7503,
+   "arxiv_id": "2604.14607v2",
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7154688343.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7154688343/W7154688343.p01.L0001-0289.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7154688343/W7154688343.p02.L0290-0617.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7154688343/W7154688343.p03.L0618-0631.txt"
+   ]
+  },
+  {
+   "id": "W7161261042",
+   "title": "Auditing Agent Harness Safety",
+   "date": "2026-05-14",
+   "cites": 0,
+   "type": "preprint",
+   "words": 13531,
+   "arxiv_id": "2605.14271v2",
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7161261042.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161261042/W7161261042.p01.L0001-0367.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161261042/W7161261042.p02.L0368-0743.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161261042/W7161261042.p03.L0744-1199.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161261042/W7161261042.p04.L1200-1740.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7161261042/W7161261042.p05.L1741-2156.txt"
+   ]
+  },
+  {
+   "id": "W7164045105",
+   "title": "Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human",
+   "date": "2026-06-08",
+   "cites": 0,
+   "type": "preprint",
+   "words": 4442,
+   "arxiv_id": "2606.08919v1",
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7164045105.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7164045105/W7164045105.p01.L0001-0480.txt"
+   ]
+  },
+  {
+   "id": "W7165378460",
+   "title": "Human-on-the-Loop Orchestration for AI-Assisted Legal Discovery",
+   "date": "2026-06-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 2941,
+   "arxiv_id": "2606.19812v1",
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7165378460.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7165378460/W7165378460.p01.L0001-0269.txt"
+   ]
+  },
+  {
+   "id": "W7166657907",
+   "title": "AI Agents Can Already Autonomously Perform Experimental High Energy Physics",
+   "date": "2026-06-29",
+   "cites": 0,
+   "type": "conference-paper",
+   "words": 25567,
+   "arxiv_id": "2603.20179v3",
+   "decisions": [
+    [
+     "D-0996",
+     "How is human oversight or interaction integrated into the agent workflow?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7166657907.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166657907/W7166657907.p01.L0001-0438.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166657907/W7166657907.p02.L0439-0905.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166657907/W7166657907.p03.L0906-1362.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166657907/W7166657907.p04.L1363-1809.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166657907/W7166657907.p05.L1810-2240.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7166657907/W7166657907.p06.L2241-2678.txt"
+   ]
+  }
+ ]
+}

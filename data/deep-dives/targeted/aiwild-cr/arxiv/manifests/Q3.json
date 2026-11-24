@@ -1,0 +1,321 @@
+{
+ "question": "Q3",
+ "title": "For the largest *open* decisions, does the leading option report a control and a utility or latency cost?",
+ "decisions": [
+  "D-0507",
+  "D-0508",
+  "D-0547"
+ ],
+ "mode": "leading",
+ "source": "arXiv preprints of carrying works the frozen census could not read",
+ "n_remaining": 30,
+ "n_arxiv": 14,
+ "n_readable": 14,
+ "unreadable": [],
+ "works": [
+  {
+   "id": "W4412751227",
+   "title": "Personalized Constitutionally-Aligned Agentic Superego: Secure AI Behavior Aligned to Diverse Human Values",
+   "date": "2025-07-30",
+   "cites": 1,
+   "type": "article",
+   "words": 20263,
+   "arxiv_id": "2506.13774v2",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W4412751227.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4412751227/W4412751227.p01.L0001-0362.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4412751227/W4412751227.p02.L0363-0745.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4412751227/W4412751227.p03.L0746-1127.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4412751227/W4412751227.p04.L1128-1496.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4412751227/W4412751227.p05.L1497-1845.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4412751227/W4412751227.p06.L1846-2187.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W4412751227/W4412751227.p07.L2188-2313.txt"
+   ]
+  },
+  {
+   "id": "W7151606460",
+   "title": "Analyzing Code Injection Attacks on LLM-based Multi-Agent Systems in Software Development",
+   "date": "2025-12-03",
+   "cites": 0,
+   "type": "conference-paper",
+   "words": 5342,
+   "arxiv_id": "2512.21818v1",
+   "decisions": [
+    [
+     "D-0547",
+     "How is safety and security enforced against malicious inputs or outputs?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7151606460.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151606460/W7151606460.p01.L0001-0292.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7151606460/W7151606460.p02.L0293-0385.txt"
+   ]
+  },
+  {
+   "id": "W7117541488",
+   "title": "Towards Responsible and Explainable AI Agents with Consensus-Driven Reasoning",
+   "date": "2025-12-25",
+   "cites": 0,
+   "type": "preprint",
+   "words": 8670,
+   "arxiv_id": "2512.21699v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7117541488.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7117541488/W7117541488.p01.L0001-0574.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7117541488/W7117541488.p02.L0575-1154.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7117541488/W7117541488.p03.L1155-1248.txt"
+   ]
+  },
+  {
+   "id": "W7123403230",
+   "title": "CHASE: LLM Agents for Dissecting Malicious PyPI Packages",
+   "date": "2026-01-11",
+   "cites": 0,
+   "type": "preprint",
+   "words": 7431,
+   "arxiv_id": "2601.06838v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7123403230.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7123403230/W7123403230.p01.L0001-0304.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7123403230/W7123403230.p02.L0305-0616.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7123403230/W7123403230.p03.L0617-0714.txt"
+   ]
+  },
+  {
+   "id": "W7127201536",
+   "title": "SORA-ATMAS: Adaptive trust management and multi-LLM aligned governance for future smart cities",
+   "date": "2026-02-02",
+   "cites": 0,
+   "type": "article",
+   "words": 11674,
+   "arxiv_id": "2510.19327v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7127201536.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7127201536/W7127201536.p01.L0001-0293.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7127201536/W7127201536.p02.L0294-0637.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7127201536/W7127201536.p03.L0638-0977.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7127201536/W7127201536.p04.L0978-1112.txt"
+   ]
+  },
+  {
+   "id": "W7131663503",
+   "title": "A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives",
+   "date": "2026-02-24",
+   "cites": 0,
+   "type": "preprint",
+   "words": 13216,
+   "arxiv_id": "2602.21351v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7131663503.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131663503/W7131663503.p01.L0001-0465.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131663503/W7131663503.p02.L0466-0988.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131663503/W7131663503.p03.L0989-1445.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7131663503/W7131663503.p04.L1446-1658.txt"
+   ]
+  },
+  {
+   "id": "W7133555979",
+   "title": "Contextualized Privacy Defense for LLM Agents",
+   "date": "2026-03-03",
+   "cites": 0,
+   "type": "preprint",
+   "words": 13812,
+   "arxiv_id": "2603.02983v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7133555979.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133555979/W7133555979.p01.L0001-0320.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133555979/W7133555979.p02.L0321-0683.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133555979/W7133555979.p03.L0684-1128.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7133555979/W7133555979.p04.L1129-1491.txt"
+   ]
+  },
+  {
+   "id": "W7139935683",
+   "title": "Toward Reliable, Safe, and Secure LLMs for Scientific Applications",
+   "date": "2026-03-18",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9627,
+   "arxiv_id": "2603.18235v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7139935683.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139935683/W7139935683.p01.L0001-0359.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139935683/W7139935683.p02.L0360-0752.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7139935683/W7139935683.p03.L0753-0894.txt"
+   ]
+  },
+  {
+   "id": "W7154262578",
+   "title": "Toward Explanatory Equilibrium: Verifiable Reasoning as a Coordination Mechanism under Asymmetric Information",
+   "date": "2026-04-10",
+   "cites": 0,
+   "type": "preprint",
+   "words": 6886,
+   "arxiv_id": "2604.09917v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7154262578.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7154262578/W7154262578.p01.L0001-0546.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7154262578/W7154262578.p02.L0547-0959.txt"
+   ]
+  },
+  {
+   "id": "W7155995016",
+   "title": "Sovereign Agentic Loops: Decoupling AI Reasoning from Execution in Real-World Systems",
+   "date": "2026-04-24",
+   "cites": 0,
+   "type": "preprint",
+   "words": 6199,
+   "arxiv_id": "2604.22136v1",
+   "decisions": [
+    [
+     "D-0508",
+     "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7155995016.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7155995016/W7155995016.p01.L0001-0519.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7155995016/W7155995016.p02.L0520-0842.txt"
+   ]
+  },
+  {
+   "id": "W7160539043",
+   "title": "AgentTrust: Runtime Safety Evaluation and Interception for AI Agent Tool Use",
+   "date": "2026-05-06",
+   "cites": 0,
+   "type": "preprint",
+   "words": 13660,
+   "arxiv_id": "2605.04785v1",
+   "decisions": [
+    [
+     "D-0508",
+     "How are safety, security, and reliability constraints enforced and monitored during agent execution and tool use?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7160539043.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160539043/W7160539043.p01.L0001-0504.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160539043/W7160539043.p02.L0505-1036.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160539043/W7160539043.p03.L1037-1594.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7160539043/W7160539043.p04.L1595-1643.txt"
+   ]
+  },
+  {
+   "id": "W7162783883",
+   "title": "Training Deliberative Monitors for Black-Box Scheming Detection",
+   "date": "2026-05-28",
+   "cites": 0,
+   "type": "preprint",
+   "words": 34030,
+   "arxiv_id": "2605.29601v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7162783883.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p01.L0001-0431.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p02.L0432-0838.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p03.L0839-1304.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p04.L1305-1851.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p05.L1852-2327.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p06.L2328-2791.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p07.L2792-3198.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p08.L3199-3681.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7162783883/W7162783883.p09.L3682-3952.txt"
+   ]
+  },
+  {
+   "id": "W7167884064",
+   "title": "SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets",
+   "date": "2026-07-09",
+   "cites": 0,
+   "type": "preprint",
+   "words": 9211,
+   "arxiv_id": "2607.08681v1",
+   "decisions": [
+    [
+     "D-0507",
+     "How are safety, policy, and behavioral constraints enforced on agent actions?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7167884064.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7167884064/W7167884064.p01.L0001-0242.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7167884064/W7167884064.p02.L0243-0549.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7167884064/W7167884064.p03.L0550-0842.txt",
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7167884064/W7167884064.p04.L0843-1001.txt"
+   ]
+  },
+  {
+   "id": "W7171619975",
+   "title": "Evaluating VLMs for Autonomous Agent-Driven Geometry Clipping Detection in Video Game QA",
+   "date": "2026-07-28",
+   "cites": 0,
+   "type": "preprint",
+   "words": 3128,
+   "arxiv_id": "2607.25921v1",
+   "decisions": [
+    [
+     "D-0547",
+     "How is safety and security enforced against malicious inputs or outputs?"
+    ]
+   ],
+   "text": "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/W7171619975.txt",
+   "parts": [
+    "$SURVEY_STORE/deep-dives/targeted/aiwild-cr/arxiv/text/parts/W7171619975/W7171619975.p01.L0001-0260.txt"
+   ]
+  }
+ ]
+}
